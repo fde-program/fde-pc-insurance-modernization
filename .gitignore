@@ -7,3 +7,11 @@ __pycache__/
 *.pyc
 coverage.xml
 htmlcov/
+
+# Secrets: never commit keys. Keep them in .env (ignored below).
+.env
+.env.*
+!.env.example
+*.pem
+.aws/
+aws-credentials*
