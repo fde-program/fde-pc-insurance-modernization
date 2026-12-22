@@ -71,17 +71,14 @@ jobs:
           uv run pytest -q -p no:warnings -rf > ../after.txt || true
           tail -2 ../after.txt
           diff <(grep '^FAILED' ../before.txt | cut -d' ' -f2 | sort) <(grep '^FAILED' ../after.txt | cut -d' ' -f2 | sort) && echo 'the same tests pass and fail as before the packs'
-          uv run ruff check . && { uv run ruff format --check . | tail -1 || echo "NEEDS A FIX: layout check"; }
+          uv run ruff check . && uv run ruff format --check .
           git add -A 2>/dev/null && git commit -qm packs && rm -rf fixtures/claims_set scripts tests && git checkout -q -- .
           file fixtures/claims_set/past_claims.jsonl || true
           uv run python -m scripts.claims_set check
           uv run python -m scripts.records_bulk | tail -1
           uv run --script tools/storm/mask_photos.py | grep -A1 '"masked"'
-          uv run --script tools/storm/tests/run_tests.py | tail -2 || echo "NEEDS A FIX: storm tool tests"
-          cp tools/storm/job_runner.py /tmp/keep.py; cp ../test/packs/job_runner_windows_fix.py tools/storm/job_runner.py
-          echo "with the fix:"; uv run --script tools/storm/tests/run_tests.py | tail -4
+          uv run --script tools/storm/tests/run_tests.py | tail -2
           python -c "import subprocess,sys; sys.path.insert(0,'tools/storm'); import job_runner as j, socket; p=subprocess.Popen([sys.executable,'-c','import time;time.sleep(60)']); w=f'{socket.gethostname()}:{p.pid}'; print('running worker counted as gone:', j._worker_gone(w)); p.kill(); p.wait(); print('stopped worker counted as gone:', j._worker_gone(w))"
-          cp /tmp/keep.py tools/storm/job_runner.py
           uv run python "$HOME/Downloads/juniper-week-4-v0.3.zip" --look
           git fetch -q origin claude/claims-set-2 && git merge -q --no-edit FETCH_HEAD && echo "later sync: clean"
           uv run python "$HOME/Downloads/juniper-week-4-v0.3.zip" --undo
