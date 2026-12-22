@@ -41,7 +41,7 @@ jobs:
           Start-Sleep 12
           (Invoke-WebRequest http://127.0.0.1:8123/ -UseBasicParsing).StatusCode
           foreach ($n in 1,2) {
-            uv run python "$HOME\Downloads\juniper-week-4-v0.3.zip"
+            uv run python "$HOME\Downloads\juniper-week-4-v0.4.zip"
             if ($LASTEXITCODE) { exit 1 }
             uv run python "$HOME\Downloads\juniper-week-5-v0.3.zip"
             if ($LASTEXITCODE) { exit 1 }
@@ -56,7 +56,7 @@ jobs:
           uv run uvicorn app.main:app --port 8123 & sleep 8
           curl -sf -o /dev/null -w "%{http_code}\n" http://127.0.0.1:8123/
           for n in 1 2; do
-            uv run python ~/Downloads/juniper-week-4-v0.3.zip
+            uv run python ~/Downloads/juniper-week-4-v0.4.zip
             uv run python ~/Downloads/juniper-week-5-v0.3.zip
           done
           curl -sf -o /dev/null -w "%{http_code}\n" http://127.0.0.1:8123/
@@ -79,9 +79,9 @@ jobs:
           uv run --script tools/storm/mask_photos.py | grep -A1 '"masked"'
           uv run --script tools/storm/tests/run_tests.py | tail -2
           python -c "import subprocess,sys; sys.path.insert(0,'tools/storm'); import job_runner as j, socket; p=subprocess.Popen([sys.executable,'-c','import time;time.sleep(60)']); w=f'{socket.gethostname()}:{p.pid}'; print('running worker counted as gone:', j._worker_gone(w)); p.kill(); p.wait(); print('stopped worker counted as gone:', j._worker_gone(w))"
-          uv run python "$HOME/Downloads/juniper-week-4-v0.3.zip" --look
+          uv run python "$HOME/Downloads/juniper-week-4-v0.4.zip" --look
           git fetch -q origin claude/claims-set-2 && git merge -q --no-edit FETCH_HEAD && echo "later sync: clean"
-          uv run python "$HOME/Downloads/juniper-week-4-v0.3.zip" --undo
+          uv run python "$HOME/Downloads/juniper-week-4-v0.4.zip" --undo
       - name: Neo4j through Docker
         if: runner.os == 'Linux'
         shell: bash
