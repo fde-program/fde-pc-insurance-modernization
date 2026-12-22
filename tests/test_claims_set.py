@@ -65,16 +65,25 @@ def test_every_photo_was_checked_by_a_person_and_belongs_to_a_claim():
     photos = DEFAULT_SET / "photos"
     names = {file.stem for file in photos.glob("*.jpg")}
     listed = json.loads((photos / "photos.manifest.json").read_text())["photos"]
-    claims = {
-        json.loads(line)["submissionId"]
-        for line in (DEFAULT_SET / "storm" / "first_12.jsonl").read_text().splitlines()
-    }
+    first, all_claims = (
+        {
+            json.loads(line)["submissionId"]
+            for name in names_of_files
+            for line in (DEFAULT_SET / "storm" / name).read_text().splitlines()
+        }
+        for names_of_files in (
+            ["first_12.jsonl"],
+            ["first_12.jsonl", "practice_28.jsonl", "rest_60.jsonl"],
+        )
+    )
     replies = (DEFAULT_SET / "storm" / "customer_replies.jsonl").read_text().splitlines()
     attached = {json.loads(line).get("attach") for line in replies} - {None}
-    assert len(names) == 30
+    assert len(names) == 83
     assert set(json.loads((photos / "masks.json").read_text())) == names
     assert {photo["photo"] for photo in listed} == names
-    assert {photo["claim_submission"] for photo in listed} == claims
+    with_photos = {photo["claim_submission"] for photo in listed}
+    assert first <= with_photos <= all_claims
+    assert len(with_photos) == 40
     assert {photo["photo"] for photo in listed if photo["comes_with"] == "reply"} == attached
 
 

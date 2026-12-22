@@ -18,13 +18,13 @@ It only adds. It copies your database to `.local/backups/` first, never edits or
 
 | Size | Command | Use it for |
 | --- | --- | --- |
-| 12 claims | `storm` | Your everyday run. The only ones with photos. |
-| 40 claims | `storm --practice` | Measuring your agents. Full papers. |
-| 100 claims | `storm --all` | Lookups, the queue and the graph. |
+| 12 claims | `storm` | Your everyday run. All 12 have photos. |
+| 40 claims | `storm --practice` | Measuring your agents. Full papers, and photos on 20 of the 40. |
+| 100 claims | `storm --all` | Lookups, the queue and the graph. Photos on 40 of them. |
 
 Add `--papers` to file each claim's papers as evidence at once. Leave it off if your own system takes papers in as they arrive.
 
-A claim takes roughly 8 model calls, so 40 claims is about 320 of your 1,000 a day. Run the 12 while you build.
+A claim takes roughly 8 model calls, so 40 claims is about 320 of your 1,000 a day. Run the 12 while you build. Photos cost tokens too, so send an agent only the photos for the claim it's on.
 
 ## What is in it
 
@@ -40,7 +40,7 @@ A claim takes roughly 8 model calls, so 40 claims is about 320 of your 1,000 a d
 | `storm/intake.jsonl` | the day each report reached the partner, and through whom |
 | `storm/documents.jsonl` | estimates, invoices, notes and messages, in the order they arrived |
 | `storm/papers/` | the estimates, invoices and receipts of the first 40 claims as page images, named by document id |
-| `photos/` | the photos sent with the first 12 claims, with `masks.json` for the masking tool in `tools/storm/`. `photos.manifest.json` says which claim each photo came with, and where the pictures are from |
+| `photos/` | 83 photos sent with 40 of the claims, 1 to 4 each, with `masks.json` for the masking tool in `tools/storm/`. `photos.manifest.json` says which claim each photo came with, and where the pictures are from |
 | `storm/customer_replies.jsonl` | what a customer answers when asked for more |
 
 The `records/` folder, older files for a graph, comes with Week 5. It has its own README.

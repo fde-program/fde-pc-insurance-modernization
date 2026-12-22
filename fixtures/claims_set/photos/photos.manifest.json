@@ -27,16 +27,80 @@
    "page": "https://www.weather.gov/cle/event_20230615_severe"
   },
   {
+   "credit": "National Weather Service, Cleveland",
+   "page": "https://www.weather.gov/cle/event_20250618_Severe"
+  },
+  {
    "credit": "National Weather Service, Duluth",
    "page": "https://www.weather.gov/dlh/jul142010_svrwx"
+  },
+  {
+   "credit": "National Weather Service, Goodland",
+   "page": "https://www.weather.gov/gld/May262021Tornadoes"
   },
   {
    "credit": "National Weather Service, Lincoln, Illinois",
    "page": "https://www.weather.gov/ilx/SevereStorms061018"
   },
   {
+   "credit": "National Weather Service, Lincoln, Illinois",
+   "page": "https://www.weather.gov/ilx/july15_derecho"
+  },
+  {
    "credit": "National Weather Service, Northern Indiana",
    "page": "https://www.weather.gov/iwx/20230331_TornadoSevereWxOutbreak"
+  },
+  {
+   "credit": "National Weather Service, Jackson, Kentucky",
+   "page": "https://www.weather.gov/jkl/2024-04-02-eastkentucky_severewind"
+  },
+  {
+   "credit": "National Weather Service, Louisville",
+   "page": "https://www.weather.gov/lmk/2022Mar18-19_Severe"
+  },
+  {
+   "credit": "National Weather Service, Louisville",
+   "page": "https://www.weather.gov/lmk/2023-05-07-LMK-Tornadoes"
+  },
+  {
+   "credit": "National Weather Service, Louisville",
+   "page": "https://www.weather.gov/lmk/2023Dec09_SevereWeather"
+  },
+  {
+   "credit": "National Weather Service, Louisville",
+   "page": "https://www.weather.gov/lmk/April132022Tornadoes"
+  },
+  {
+   "credit": "National Weather Service, Louisville",
+   "page": "https://www.weather.gov/lmk/Jan1_2022Tornadoes"
+  },
+  {
+   "credit": "National Weather Service, Louisville",
+   "page": "https://www.weather.gov/lmk/March15-162026DamagingWindsTornadoes"
+  },
+  {
+   "credit": "National Weather Service, Louisville",
+   "page": "https://www.weather.gov/lmk/May7-8-24SevereWx"
+  },
+  {
+   "credit": "National Weather Service, Chicago",
+   "page": "https://www.weather.gov/lot/2014_06_30_SevereStorms"
+  },
+  {
+   "credit": "National Weather Service, Chicago",
+   "page": "https://www.weather.gov/lot/2024_07_15_Derecho"
+  },
+  {
+   "credit": "National Weather Service, Chicago",
+   "page": "https://www.weather.gov/lot/2025_03_14-15_SevereWeather"
+  },
+  {
+   "credit": "National Weather Service, Chicago",
+   "page": "https://www.weather.gov/lot/2026_04_02_SevereWeather"
+  },
+  {
+   "credit": "National Weather Service, Chicago",
+   "page": "https://www.weather.gov/lot/2026_08_11_Derecho"
   },
   {
    "credit": "National Weather Service, St. Louis",
@@ -49,6 +113,34 @@
   {
    "credit": "National Weather Service, El Paso",
    "page": "https://www.weather.gov/media/epz/Storm_Reports/Cloudcroft2019/NWSDamageSurvey.pdf"
+  },
+  {
+   "credit": "National Weather Service, Paducah",
+   "page": "https://www.weather.gov/pah/2025April2Severe"
+  },
+  {
+   "credit": "National Weather Service, Paducah",
+   "page": "https://www.weather.gov/pah/Aug19-20_2026Severe"
+  },
+  {
+   "credit": "National Weather Service, Paducah",
+   "page": "https://www.weather.gov/pah/Mar14-15_2025Severe"
+  },
+  {
+   "credit": "National Weather Service, Paducah",
+   "page": "https://www.weather.gov/pah/May26_2024Severe"
+  },
+  {
+   "credit": "National Weather Service, Paducah",
+   "page": "https://www.weather.gov/pah/May4severe"
+  },
+  {
+   "credit": "National Weather Service, Paducah",
+   "page": "https://www.weather.gov/pah/Sep82018tor"
+  },
+  {
+   "credit": "National Weather Service, Paducah",
+   "page": "https://www.weather.gov/pah/newyearseve_damage"
   }
  ],
  "photos": [
@@ -230,6 +322,324 @@
    "photo": "STORM-12-P30",
    "claim_submission": "RB-7812",
    "file": "STORM-12-P30.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-13-P31",
+   "claim_submission": "RB-7813",
+   "file": "STORM-13-P31.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-13-P32",
+   "claim_submission": "RB-7813",
+   "file": "STORM-13-P32.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-15-P33",
+   "claim_submission": "RB-7815",
+   "file": "STORM-15-P33.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-15-P34",
+   "claim_submission": "RB-7815",
+   "file": "STORM-15-P34.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-18-P35",
+   "claim_submission": "RB-7818",
+   "file": "STORM-18-P35.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-18-P36",
+   "claim_submission": "RB-7818",
+   "file": "STORM-18-P36.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-24-P37",
+   "claim_submission": "RB-7824",
+   "file": "STORM-24-P37.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-24-P38",
+   "claim_submission": "RB-7824",
+   "file": "STORM-24-P38.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-25-P39",
+   "claim_submission": "RB-7825",
+   "file": "STORM-25-P39.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-25-P40",
+   "claim_submission": "RB-7825",
+   "file": "STORM-25-P40.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-25-P41",
+   "claim_submission": "RB-7825",
+   "file": "STORM-25-P41.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-26-P42",
+   "claim_submission": "RB-7826",
+   "file": "STORM-26-P42.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-26-P43",
+   "claim_submission": "RB-7826",
+   "file": "STORM-26-P43.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-32-P44",
+   "claim_submission": "RB-7832",
+   "file": "STORM-32-P44.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-32-P45",
+   "claim_submission": "RB-7832",
+   "file": "STORM-32-P45.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-38-P46",
+   "claim_submission": "RB-7838",
+   "file": "STORM-38-P46.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-38-P47",
+   "claim_submission": "RB-7838",
+   "file": "STORM-38-P47.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-41-P48",
+   "claim_submission": "RB-7841",
+   "file": "STORM-41-P48.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-41-P49",
+   "claim_submission": "RB-7841",
+   "file": "STORM-41-P49.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-42-P50",
+   "claim_submission": "RB-7842",
+   "file": "STORM-42-P50.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-42-P51",
+   "claim_submission": "RB-7842",
+   "file": "STORM-42-P51.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-44-P52",
+   "claim_submission": "RB-7844",
+   "file": "STORM-44-P52.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-48-P53",
+   "claim_submission": "RB-7848",
+   "file": "STORM-48-P53.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-48-P54",
+   "claim_submission": "RB-7848",
+   "file": "STORM-48-P54.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-52-P55",
+   "claim_submission": "RB-7852",
+   "file": "STORM-52-P55.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-54-P56",
+   "claim_submission": "RB-7854",
+   "file": "STORM-54-P56.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-54-P57",
+   "claim_submission": "RB-7854",
+   "file": "STORM-54-P57.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-56-P58",
+   "claim_submission": "RB-7856",
+   "file": "STORM-56-P58.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-56-P59",
+   "claim_submission": "RB-7856",
+   "file": "STORM-56-P59.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-57-P60",
+   "claim_submission": "RB-7857",
+   "file": "STORM-57-P60.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-57-P61",
+   "claim_submission": "RB-7857",
+   "file": "STORM-57-P61.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-58-P62",
+   "claim_submission": "RB-7858",
+   "file": "STORM-58-P62.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-58-P63",
+   "claim_submission": "RB-7858",
+   "file": "STORM-58-P63.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-60-P64",
+   "claim_submission": "RB-7860",
+   "file": "STORM-60-P64.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-60-P65",
+   "claim_submission": "RB-7860",
+   "file": "STORM-60-P65.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-65-P66",
+   "claim_submission": "RB-7865",
+   "file": "STORM-65-P66.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-68-P67",
+   "claim_submission": "RB-7868",
+   "file": "STORM-68-P67.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-68-P68",
+   "claim_submission": "RB-7868",
+   "file": "STORM-68-P68.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-77-P69",
+   "claim_submission": "RB-7877",
+   "file": "STORM-77-P69.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-77-P70",
+   "claim_submission": "RB-7877",
+   "file": "STORM-77-P70.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-77-P71",
+   "claim_submission": "RB-7877",
+   "file": "STORM-77-P71.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-80-P72",
+   "claim_submission": "RB-7880",
+   "file": "STORM-80-P72.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-80-P73",
+   "claim_submission": "RB-7880",
+   "file": "STORM-80-P73.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-84-P74",
+   "claim_submission": "RB-7884",
+   "file": "STORM-84-P74.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-84-P75",
+   "claim_submission": "RB-7884",
+   "file": "STORM-84-P75.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-86-P76",
+   "claim_submission": "RB-7886",
+   "file": "STORM-86-P76.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-86-P77",
+   "claim_submission": "RB-7886",
+   "file": "STORM-86-P77.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-92-P78",
+   "claim_submission": "RB-7892",
+   "file": "STORM-92-P78.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-92-P79",
+   "claim_submission": "RB-7892",
+   "file": "STORM-92-P79.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-97-P80",
+   "claim_submission": "RB-7897",
+   "file": "STORM-97-P80.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-98-P81",
+   "claim_submission": "RB-7898",
+   "file": "STORM-98-P81.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-98-P82",
+   "claim_submission": "RB-7898",
+   "file": "STORM-98-P82.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-100-P83",
+   "claim_submission": "RB-7900",
+   "file": "STORM-100-P83.jpg",
    "comes_with": "report"
   }
  ]
