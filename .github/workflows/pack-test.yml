@@ -1,0 +1,96 @@
+# Test only, never merged: adds the weekly packs to a clean copy of main on real Windows, Mac and Linux machines.
+name: pack-test
+on:
+  push:
+    branches: [claude/pack-test]
+permissions:
+  contents: read
+jobs:
+  packs:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash } }
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with: { path: test }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install uv
+      - name: A learner's clone, with this system's usual Git settings
+        shell: bash
+        run: |
+          echo "autocrlf: $(git config core.autocrlf || echo unset)"
+          git clone -q --branch main https://github.com/${{ github.repository }}.git "My Project"
+          cd "My Project" && git config user.name t && git config user.email t@example.invalid
+          uv sync --locked --group dev
+          uv run pytest -q -p no:warnings -rf > ../before.txt || true
+          grep -E '^FAILED|passed|failed' ../before.txt | cut -c1-200 || true
+      - name: Download folder
+        shell: bash
+        run: mkdir -p "$HOME/Downloads" && cp test/packs/*.zip "$HOME/Downloads/"
+      - name: Windows, PowerShell, with the app open
+        if: runner.os == 'Windows'
+        shell: pwsh
+        working-directory: My Project
+        run: |
+          $app = Start-Process uv -ArgumentList "run","uvicorn","app.main:app","--port","8123" -PassThru
+          Start-Sleep 12
+          (Invoke-WebRequest http://127.0.0.1:8123/ -UseBasicParsing).StatusCode
+          foreach ($n in 1,2) {
+            uv run python "$HOME\Downloads\juniper-week-4-v0.3.zip"
+            if ($LASTEXITCODE) { exit 1 }
+            uv run python "$HOME\Downloads\juniper-week-5-v0.3.zip"
+            if ($LASTEXITCODE) { exit 1 }
+          }
+          (Invoke-WebRequest http://127.0.0.1:8123/ -UseBasicParsing).StatusCode
+          taskkill /T /F /PID $app.Id
+      - name: Mac and Linux, with the app open
+        if: runner.os != 'Windows'
+        shell: bash
+        working-directory: My Project
+        run: |
+          uv run uvicorn app.main:app --port 8123 & sleep 8
+          curl -sf -o /dev/null -w "%{http_code}\n" http://127.0.0.1:8123/
+          for n in 1 2; do
+            uv run python ~/Downloads/juniper-week-4-v0.3.zip
+            uv run python ~/Downloads/juniper-week-5-v0.3.zip
+          done
+          curl -sf -o /dev/null -w "%{http_code}\n" http://127.0.0.1:8123/
+          kill %1
+      - name: Only new files, and the checks still pass after Git has changed line endings
+        shell: bash
+        working-directory: My Project
+        run: |
+          set -e
+          test -z "$(git status --porcelain -uall | grep -v '^??')" && echo "only new files: $(git status --porcelain -uall | wc -l)"
+          uv run python -m scripts.claims_set storm --all --papers
+          uv run pytest -q -p no:warnings -rf > ../after.txt || true
+          tail -2 ../after.txt
+          diff <(grep '^FAILED' ../before.txt | cut -d' ' -f2 | sort) <(grep '^FAILED' ../after.txt | cut -d' ' -f2 | sort) && echo 'the same tests pass and fail as before the packs'
+          uv run ruff check . && uv run ruff format --check .
+          git add -A 2>/dev/null && git commit -qm packs && rm -rf fixtures/claims_set scripts tests && git checkout -q -- .
+          file fixtures/claims_set/past_claims.jsonl || true
+          uv run python -m scripts.claims_set check
+          uv run python -m scripts.records_bulk | tail -1
+          uv run --script tools/storm/mask_photos.py | grep -A1 '"masked"'
+          uv run --script tools/storm/tests/run_tests.py | tail -2
+          uv run python "$HOME/Downloads/juniper-week-4-v0.3.zip" --look
+          git fetch -q origin claude/claims-set-2 && git merge -q --no-edit FETCH_HEAD && echo "later sync: clean"
+          uv run python "$HOME/Downloads/juniper-week-4-v0.3.zip" --undo
+      - name: Neo4j through Docker
+        if: runner.os == 'Linux'
+        shell: bash
+        working-directory: My Project
+        run: |
+          set -e
+          docker compose -f graph/compose.yaml up -d --wait
+          time uv run --with neo4j python -m scripts.graph_load load | tail -3
+          uv run --with neo4j python -m scripts.graph_load load | tail -1
+          uv run --with neo4j python -m scripts.graph_load check
+          docker stats --no-stream; docker system df -v | grep juniper-graph; docker images | grep neo4j
+          docker compose -f graph/compose.yaml stop
+          uv run --with neo4j python -m scripts.graph_load check || echo "says so plainly when Neo4j is off"
