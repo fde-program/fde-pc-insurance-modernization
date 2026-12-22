@@ -1,0 +1,40 @@
+part,part_of
+house,
+roof,house
+roof covering,roof
+shingles,roof covering
+ridge,roof covering
+flashing,roof covering
+roof opening,roof
+skylight,roof opening
+roof vent,roof opening
+chimney,roof opening
+roof frame,roof
+decking,roof frame
+rafters,roof frame
+roof edge,roof
+gutter,roof edge
+soffit and fascia,roof edge
+walls,house
+siding,walls
+window,walls
+door,walls
+trim,walls
+inside,house
+ceiling,inside
+floor,inside
+cabinets,inside
+insulation,inside
+plumbing,inside
+supply line,plumbing
+drain,plumbing
+water heater,plumbing
+other structures,
+garage,other structures
+garage door,garage
+shed,other structures
+carport,other structures
+fence,other structures
+porch,house
+patio cover,other structures
+contents,

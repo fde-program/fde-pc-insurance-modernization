@@ -1,0 +1,38 @@
+batch_id,product,maker,made_on,made_from
+SH-4417,roof shingles,Corvane Roofing Products,2019-08-12,
+SH-4417R,roof shingles,Corvane Roofing Products,2020-01-20,SH-4417
+SH-5102,roof shingles,Corvane Roofing Products,2020-11-03,SH-4417R
+SH-5138,roof shingles,Corvane Roofing Products,2021-06-17,SH-5102
+SH-4460,roof shingles,Corvane Roofing Products,2020-02-02,SH-4417
+SK-210,skylight unit,Lumenholt Skylights,2020-03-09,
+SK-221,skylight unit,Lumenholt Skylights,2021-04-26,SK-210
+SK-233,skylight unit,Lumenholt Skylights,2022-02-14,SK-221
+PL-880,water supply connector,Tessaly Fittings,2021-05-05,
+PL-880B,water supply connector,Tessaly Fittings,2021-09-30,PL-880
+SD-061,vinyl siding,Orrinval Siding,2020-07-01,
+SD-061B,vinyl siding,Orrinval Siding,2020-12-11,SD-061
+SH-3900,roof shingles,Corvane Roofing Products,2018-05-15,
+SH-6020,roof shingles,Corvane Roofing Products,2022-08-08,
+SH-6031,roof shingles,Corvane Roofing Products,2023-01-19,SH-6020
+SH-7001,roof shingles,Corvane Roofing Products,2022-03-03,
+VT-300,roof vent,Lumenholt Skylights,2019-02-02,
+SH-810,roof shingles,Corvane Roofing Products,2017-03-01,
+SD-811,vinyl siding,Orrinval Siding,2017-06-06,
+PL-812,water supply connector,Tessaly Fittings,2017-09-11,
+SK-813,skylight unit,Lumenholt Skylights,2017-12-17,
+VT-814,roof vent,Lumenholt Skylights,2018-03-24,
+SH-815,roof shingles,Corvane Roofing Products,2018-06-29,
+SD-816,vinyl siding,Orrinval Siding,2018-10-04,
+PL-817,water supply connector,Tessaly Fittings,2019-01-09,
+SK-818,skylight unit,Lumenholt Skylights,2019-04-16,
+VT-819,roof vent,Lumenholt Skylights,2019-07-22,
+SH-820,roof shingles,Corvane Roofing Products,2019-10-27,SH-815
+SD-821,vinyl siding,Orrinval Siding,2020-02-01,
+PL-822,water supply connector,Tessaly Fittings,2020-05-08,
+SK-823,skylight unit,Lumenholt Skylights,2020-08-13,
+VT-824,roof vent,Lumenholt Skylights,2020-11-18,
+SH-825,roof shingles,Corvane Roofing Products,2021-02-23,
+SD-826,vinyl siding,Orrinval Siding,2021-05-31,
+PL-827,water supply connector,Tessaly Fittings,2021-09-05,PL-822
+SK-828,skylight unit,Lumenholt Skylights,2021-12-11,
+VT-829,roof vent,Lumenholt Skylights,2022-03-18,

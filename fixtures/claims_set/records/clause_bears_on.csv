@@ -1,0 +1,38 @@
+clause,kind,ref
+A@07/19,part,house
+B@07/19,part,other structures
+C@07/19,part,contents
+PERIL@07/19,cause,weather
+PERIL@07/19,cause,sudden discharge
+PERIL@07/19,cause,fire
+OPENING@07/19,cause,wind-driven rain
+LIMB@07/19,cause,wind-thrown limb
+SEEP@07/19,cause,slow leak
+FLOOD@07/19,cause,surface water
+WEAR@07/19,cause,wear
+SETTLE@07/19,part,house
+SETTLE@07/19,part,other structures
+MATCH@07/19,part,siding
+MATCH@07/19,part,shingles
+E208@07/19,cause,drain backup
+E312@07/19,cause,wind
+E312@07/19,cause,hail
+A@01/24,part,house
+B@01/24,part,other structures
+C@01/24,part,contents
+PERIL@01/24,cause,weather
+PERIL@01/24,cause,sudden discharge
+PERIL@01/24,cause,fire
+OPENING@01/24,cause,wind-driven rain
+LIMB@01/24,cause,wind-thrown limb
+SEEP@01/24,cause,slow leak
+FLOOD@01/24,cause,surface water
+WEAR@01/24,cause,wear
+SETTLE@01/24,part,house
+SETTLE@01/24,part,other structures
+ROOF@01/24,part,roof covering
+MATCH@01/24,part,siding
+MATCH@01/24,part,shingles
+E208@01/24,cause,drain backup
+E312@01/24,cause,wind
+E312@01/24,cause,hail
