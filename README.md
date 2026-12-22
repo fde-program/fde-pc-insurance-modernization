@@ -77,6 +77,8 @@ Each pressure, its trigger/masking/symptom breakdown, and where its evidence lan
 
 Declarations pages and policy wording, as plain-text Markdown, are in [fixtures/policy_documents](fixtures/policy_documents/README.md). The app does not read them yet.
 
+Juniper Vale's fuller claims set, for when several parts work on each claim together, is in [fixtures/claims_set](fixtures/claims_set/README.md). It is not loaded unless you ask for it, and loading it only adds rows. The Neo4j setup for the records that go with it is in [graph](graph/README.md).
+
 ## Inspect state
 
 The local SQLite file is `.local/loss-desk.db` and is ignored by Git.

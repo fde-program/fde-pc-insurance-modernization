@@ -1,0 +1,236 @@
+{
+ "about": "Real storm photos by U.S. government survey teams, cropped, resized and given new dates for this made-up set. Some have made-up details added. The homes, people and claims in the set have nothing to do with the places in the photos.",
+ "license": "Public domain (U.S. government work)",
+ "taken_from": [
+  {
+   "credit": "FEMA",
+   "page": "https://www.fema.gov/sites/default/files/2020-07/mat-report_hurricane-irma_florida.pdf"
+  },
+  {
+   "credit": "FEMA",
+   "page": "https://www.fema.gov/sites/default/files/2020-08/fema_548_summary_report_building_performance_hurricane_katrina_2005.pdf"
+  },
+  {
+   "credit": "FEMA",
+   "page": "https://www.fema.gov/sites/default/files/2020-08/hurricane_ike_ras_09rev.pdf"
+  },
+  {
+   "credit": "FEMA",
+   "page": "https://www.fema.gov/sites/default/files/documents/fema_mat-report_hurricane-irma-maria_virgin-islands.pdf"
+  },
+  {
+   "credit": "FEMA",
+   "page": "https://www.fema.gov/sites/default/files/documents/fema_p_938_isaac_mat.pdf"
+  },
+  {
+   "credit": "National Weather Service, Cleveland",
+   "page": "https://www.weather.gov/cle/event_20230615_severe"
+  },
+  {
+   "credit": "National Weather Service, Duluth",
+   "page": "https://www.weather.gov/dlh/jul142010_svrwx"
+  },
+  {
+   "credit": "National Weather Service, Lincoln, Illinois",
+   "page": "https://www.weather.gov/ilx/SevereStorms061018"
+  },
+  {
+   "credit": "National Weather Service, Northern Indiana",
+   "page": "https://www.weather.gov/iwx/20230331_TornadoSevereWxOutbreak"
+  },
+  {
+   "credit": "National Weather Service, St. Louis",
+   "page": "https://www.weather.gov/lsx/3_14_25"
+  },
+  {
+   "credit": "National Weather Service, St. Louis",
+   "page": "https://www.weather.gov/lsx/May192022Tornadoes"
+  },
+  {
+   "credit": "National Weather Service, El Paso",
+   "page": "https://www.weather.gov/media/epz/Storm_Reports/Cloudcroft2019/NWSDamageSurvey.pdf"
+  }
+ ],
+ "photos": [
+  {
+   "photo": "STORM-01-P01",
+   "claim_submission": "RB-7801",
+   "file": "STORM-01-P01.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-01-P02",
+   "claim_submission": "RB-7801",
+   "file": "STORM-01-P02.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-01-P03",
+   "claim_submission": "RB-7801",
+   "file": "STORM-01-P03.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-02-P04",
+   "claim_submission": "RB-7802",
+   "file": "STORM-02-P04.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-02-P05",
+   "claim_submission": "RB-7802",
+   "file": "STORM-02-P05.jpg",
+   "comes_with": "reply"
+  },
+  {
+   "photo": "STORM-03-P06",
+   "claim_submission": "RB-7803",
+   "file": "STORM-03-P06.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-03-P07",
+   "claim_submission": "RB-7803",
+   "file": "STORM-03-P07.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-04-P08",
+   "claim_submission": "RB-7804",
+   "file": "STORM-04-P08.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-04-P09",
+   "claim_submission": "RB-7804",
+   "file": "STORM-04-P09.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-05-P10",
+   "claim_submission": "RB-7805",
+   "file": "STORM-05-P10.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-05-P11",
+   "claim_submission": "RB-7805",
+   "file": "STORM-05-P11.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-06-P12",
+   "claim_submission": "RB-7806",
+   "file": "STORM-06-P12.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-06-P13",
+   "claim_submission": "RB-7806",
+   "file": "STORM-06-P13.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-06-P14",
+   "claim_submission": "RB-7806",
+   "file": "STORM-06-P14.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-07-P15",
+   "claim_submission": "RB-7807",
+   "file": "STORM-07-P15.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-07-P16",
+   "claim_submission": "RB-7807",
+   "file": "STORM-07-P16.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-08-P17",
+   "claim_submission": "RB-7808",
+   "file": "STORM-08-P17.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-08-P18",
+   "claim_submission": "RB-7808",
+   "file": "STORM-08-P18.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-09-P19",
+   "claim_submission": "RB-7809",
+   "file": "STORM-09-P19.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-09-P20",
+   "claim_submission": "RB-7809",
+   "file": "STORM-09-P20.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-10-P21",
+   "claim_submission": "RB-7810",
+   "file": "STORM-10-P21.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-10-P22",
+   "claim_submission": "RB-7810",
+   "file": "STORM-10-P22.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-10-P23",
+   "claim_submission": "RB-7810",
+   "file": "STORM-10-P23.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-11-P24",
+   "claim_submission": "RB-7811",
+   "file": "STORM-11-P24.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-11-P25",
+   "claim_submission": "RB-7811",
+   "file": "STORM-11-P25.jpg",
+   "comes_with": "reply"
+  },
+  {
+   "photo": "STORM-11-P26",
+   "claim_submission": "RB-7811",
+   "file": "STORM-11-P26.jpg",
+   "comes_with": "reply"
+  },
+  {
+   "photo": "STORM-12-P27",
+   "claim_submission": "RB-7812",
+   "file": "STORM-12-P27.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-12-P28",
+   "claim_submission": "RB-7812",
+   "file": "STORM-12-P28.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-12-P29",
+   "claim_submission": "RB-7812",
+   "file": "STORM-12-P29.jpg",
+   "comes_with": "report"
+  },
+  {
+   "photo": "STORM-12-P30",
+   "claim_submission": "RB-7812",
+   "file": "STORM-12-P30.jpg",
+   "comes_with": "report"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+cause,kind_of
+weather,
+wind,weather
+gust,wind
+wind-thrown limb,wind
+wind-driven rain,wind
+hail,weather
+surface water,weather
+water inside,
+sudden discharge,water inside
+supply line break,sudden discharge
+appliance hose,sudden discharge
+water heater split,sudden discharge
+slow leak,water inside
+drain backup,water inside
+fire,
+cooking fire,fire
+dryer fire,fire
+wear,
+rot,wear
+sun and age,wear
