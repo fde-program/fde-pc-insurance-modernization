@@ -127,7 +127,7 @@ class Review(JobInput, total=False):
     evidence_notes: list[str]
 ```
 
-Each job runs on its own thread, `job-<id>`, with a SqliteSaver checkpointer in the same file. If you keep a claim's history across events, keep it in your own store and read it in your first step.
+Each job runs on its own thread, `job-<id>`, with a SqliteSaver checkpointer in the same file, and with `durability="sync"`, so each step's checkpoint is saved before the next step starts. (LangGraph's default saves in the background; a crash right after a step can then lose that step's checkpoint and redo it. The tests caught exactly that.) If you keep a claim's history across events, keep it in your own store and read it in your first step.
 
 **Crash and resume.** If the process dies, the job stays "running". The next `run` sees that the process holding it is gone (or its 15 minute lease ran out) and runs it again on the same thread. LangGraph picks up after the last step that finished, so finished steps are not redone. A job whose graph already finished is just marked done.
 

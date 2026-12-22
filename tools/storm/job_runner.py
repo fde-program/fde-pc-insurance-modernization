@@ -23,7 +23,10 @@ How it works:
     "reply:" + the reply's id, for a timed wake-up "wake:" + the day. Queueing the same
     evidence again adds nothing, so the same evidence never runs twice.
   * `run` claims one job at a time (status queued -> running) and runs YOUR LangGraph graph
-    with thread_id "job-<id>" and a SqliteSaver checkpointer on the same file.
+    with thread_id "job-<id>" and a SqliteSaver checkpointer on the same file. It runs with
+    durability="sync": each step's checkpoint is written before the next step starts, so a
+    crash cannot lose a step that finished. (LangGraph's default writes them in the
+    background, which is faster but can redo a finished step after a crash.)
   * After a crash, a job left "running" by a process that is gone (or whose lease ran out) is
     run again on the same thread. LangGraph resumes after the last finished node, so steps
     that finished are not redone. A job whose graph had already finished is marked done
@@ -619,14 +622,18 @@ class JobRunner:
                 self._finish(job["id"], "capped", f"{claim}: {reason}")
                 return "capped"
             if job.get("resume_value") is not None:
-                self.app.invoke(Command(resume=json.loads(job["resume_value"])), config)
+                self.app.invoke(
+                    Command(resume=json.loads(job["resume_value"])), config, durability="sync"
+                )
                 self.conn.execute(
                     "UPDATE storm_jobs SET resume_value = NULL WHERE id = ?", (job["id"],)
                 )
             elif snap.next:
-                self.app.invoke(None, config)  # resume after the last finished node
+                self.app.invoke(
+                    None, config, durability="sync"
+                )  # resume after the last finished node
             else:
-                self.app.invoke(self.make_input(job), config)
+                self.app.invoke(self.make_input(job), config, durability="sync")
         except ClaimOverBudget as exc:
             self._finish(job["id"], "capped", str(exc))
             return "capped"

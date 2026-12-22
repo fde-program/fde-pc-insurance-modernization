@@ -52,10 +52,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from storage import (  # noqa: E402
     MASKED_DIR,
     ORIGINALS_DIR,
+    PHOTO_SUFFIXES,
     STORM_DB,
     NotAllowedForAgent,
     adjuster_photo,
     agent_photo,
+    load_agent_inputs,
     open_storm_db,
 )
 
@@ -658,6 +660,33 @@ def render_index(rows: list[dict], nonce: str) -> str:
 # --------------------------------------------------------------------------- local server
 
 
+def _listed_masked(requested: str, masked_dir: Path):
+    """A masked copy by id, matched against agent_inputs.json; the URL never builds a path."""
+    for photo_id in load_agent_inputs(masked_dir):
+        if photo_id == requested:
+            return agent_photo(photo_id, masked_dir)
+    raise FileNotFoundError(requested)
+
+
+def _listed_original(requested: str, originals_dir: Path) -> Path:
+    """An original by id, matched against the folder's own listing."""
+    if Path(originals_dir).is_dir():
+        for entry in sorted(Path(originals_dir).iterdir()):
+            if entry.stem == requested and entry.suffix.lower() in PHOTO_SUFFIXES:
+                return adjuster_photo(entry.stem, originals_dir)
+    raise FileNotFoundError(requested)
+
+
+def _stored_ref(claim: str, finding_id: str, db: Path) -> tuple[str, str]:
+    """The claim and finding id as stored, for the redirect after a decision."""
+    conn = connect(db)
+    try:
+        row = _get(conn, claim, finding_id)
+        return row["claim"], row["id"]
+    finally:
+        conn.close()
+
+
 def make_handler(
     db: Path,
     adjuster: str,
@@ -713,10 +742,10 @@ def make_handler(
                         HTTPStatus.OK, page.encode(), "text/html; charset=utf-8", nonce
                     )
                 if parts[0] == "masked" and len(parts) == 2:
-                    photo = agent_photo(parts[1], masked_dir)
+                    photo = _listed_masked(parts[1], masked_dir)
                     return self._send(HTTPStatus.OK, photo.data, photo.media_type)
                 if parts[0] == "original" and len(parts) == 2:
-                    path = adjuster_photo(parts[1], originals_dir)
+                    path = _listed_original(parts[1], originals_dir)
                     ctype = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
                     return self._send(HTTPStatus.OK, path.read_bytes(), ctype)
             except (FileNotFoundError, NotAllowedForAgent, ValueError):
@@ -748,8 +777,9 @@ def make_handler(
                     raise ValueError("unknown action")
             except (KeyError, ValueError) as exc:
                 return self._send(HTTPStatus.BAD_REQUEST, str(exc).encode(), "text/plain")
+            stored_claim, stored_id = _stored_ref(claim, finding_id, db)
             self.send_response(HTTPStatus.SEE_OTHER)
-            where = f"/claim/{quote(claim, safe='')}#f-{quote(finding_id, safe='')}"
+            where = f"/claim/{quote(stored_claim, safe='')}#f-{quote(stored_id, safe='')}"
             self.send_header("Location", where)
             self.send_header("Content-Length", "0")
             self.end_headers()
