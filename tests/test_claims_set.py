@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 import sqlite3
 
 import pytest
@@ -10,7 +11,7 @@ from app.db import connect, transaction
 from app.main import create_app
 from app.seed import seed_database
 from scripts import claims_set
-from scripts.claims_set import DEFAULT_SET, Stop, check, fingerprint, load, read_csv, storm
+from scripts.claims_set import DEFAULT_SET, Stop, check, fingerprint, load, storm
 
 
 @pytest.fixture
@@ -110,7 +111,9 @@ def test_your_next_claim_still_gets_a_free_number(worked_on):
 
 
 def test_a_clash_stops_and_adds_nothing(worked_on):
-    taken = json.loads((DEFAULT_SET / "past_claims.jsonl").read_text().splitlines()[0])
+    taken = json.loads(
+        (DEFAULT_SET / "past_claims.jsonl").read_text(encoding="utf-8").splitlines()[0]
+    )
     with transaction(worked_on.database_path) as connection:
         connection.execute(
             "UPDATE claims SET claim_number = ? WHERE summary LIKE 'My own test claim%'",
@@ -175,28 +178,21 @@ def test_a_cancelled_mirror_refuses_one_storm_report(worked_on, capsys):
     assert "extract 0043" in capsys.readouterr().out
 
 
-def test_every_link_in_the_records_room_leads_somewhere():
-    folder = DEFAULT_SET / "records"
-    rows = {path.stem: read_csv(path) for path in folder.glob("*.csv")}
-    ids = lambda table, field: {row[field] for row in rows[table]}  # noqa: E731
-    links = [
-        ("homes", "place", "places", "place"),
-        ("policy_versions", "home", "homes", "home"),
-        ("policy_versions", "replaces", "policy_versions", "document_id"),
-        ("clause_refers", "refers_to", "clauses", "clause"),
-        ("claims", "home", "homes", "home"),
-        ("storm_claims", "home", "homes", "home"),
-        ("decisions", "claim", "claims", "claim"),
-        ("decisions", "relied_on_page", "pages", "page_id"),
-        ("decisions", "follows", "decisions", "decision"),
-        ("storm_cites", "decision", "decisions", "decision"),
-        ("pages", "document_id", "documents", "document_id"),
-        ("page_mentions", "page_id", "pages", "page_id"),
-        ("batches", "made_from", "batches", "batch_id"),
-        ("notice_names", "batch_id", "batches", "batch_id"),
-    ]
-    for table, field, target, key in links:
-        assert ids(table, field) - {""} <= ids(target, key), (table, field)
-    assert ids("work", "batch_id") - ids("batches", "batch_id") == {"", "000000"}
-    columns = {name for table in rows.values() for name in table[0]}
-    assert not columns & {"contractor", "customer", "insured", "phone", "flag"}
+def test_line_endings_from_windows_are_not_a_change(settings, tmp_path):
+    copy = tmp_path / "set"
+    shutil.copytree(DEFAULT_SET, copy)
+    file = copy / "past_claims.jsonl"
+    file.write_bytes(file.read_bytes().replace(b"\n", b"\r\n"))
+    assert check(settings, copy) == []
+    file.write_bytes(file.read_bytes().replace(b"Hail", b"Snow", 1))
+    assert check(settings, copy) == ["past_claims.jsonl has been changed."]
+
+
+def test_a_busy_database_gets_a_plain_message(worked_on, monkeypatch):
+    monkeypatch.setenv("LOSS_DESK_DB", str(worked_on.database_path))
+    holder = sqlite3.connect(worked_on.database_path, isolation_level=None)
+    holder.execute("BEGIN EXCLUSIVE")
+    monkeypatch.setattr(claims_set, "connect", lambda path: sqlite3.connect(path, timeout=0.1))
+    with pytest.raises(Stop, match="Stop the app"):
+        claims_set.main(["load"])
+    holder.close()

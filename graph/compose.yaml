@@ -1,0 +1,26 @@
+# Neo4j on this computer only, beside the app. Nothing in the app needs it.
+#   docker compose -f graph/compose.yaml up -d --wait
+#   docker compose -f graph/compose.yaml stop
+# "stop" keeps your graph. "down -v" throws it away.
+name: juniper-graph
+services:
+  neo4j:
+    image: neo4j:2026.11.0-community
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-juniper-on-this-laptop}
+      NEO4J_server_memory_heap_initial__size: 1g
+      NEO4J_server_memory_heap_max__size: 1g
+      NEO4J_server_memory_pagecache_size: 512m
+      NEO4J_dbms_usage__report_enabled: "false"
+    volumes:
+      - graph:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:7474 || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+volumes:
+  graph:

@@ -66,12 +66,22 @@ class Stop(SystemExit):
 
 
 def read_jsonl(path: Path) -> list[dict]:
-    return [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+    return [
+        json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()
+    ]
 
 
 def read_csv(path: Path) -> list[dict]:
-    with path.open(newline="") as handle:
+    with path.open(encoding="utf-8", newline="") as handle:
         return list(csv.DictReader(handle))
+
+
+def digest_of(path: Path) -> str:
+    """Git on Windows can turn line endings into CRLF. That isn't a change to the file."""
+    data = path.read_bytes()
+    if path.suffix not in (".png", ".jpg"):
+        data = data.replace(b"\r\n", b"\n")
+    return hashlib.sha256(data).hexdigest()
 
 
 def ready_database(settings: Settings) -> Path:
@@ -85,7 +95,9 @@ def ready_database(settings: Settings) -> Path:
             row = connection.execute(
                 "SELECT value FROM app_meta WHERE key = 'seed_version'"
             ).fetchone()
-        except sqlite3.OperationalError:
+        except sqlite3.OperationalError as error:
+            if "locked" in str(error):
+                raise
             row = None
     if row is None or row["value"] != SEED_VERSION:
         raise Stop(
@@ -363,7 +375,7 @@ def storm(settings: Settings, folder: Path, which: str, papers: bool) -> list[tu
     files = (
         [folder / "storm" / name for name in names]
         if names
-        else sorted((folder / "storm").glob("heldback_*.jsonl"))
+        else sorted((folder / "storm").glob("*_[0-9]*.jsonl"))
     )
     reports = [report for file in files for report in read_jsonl(file)]
     with connect(path) as connection:
@@ -408,12 +420,12 @@ def storm(settings: Settings, folder: Path, which: str, papers: bool) -> list[tu
 def check(settings: Settings, folder: Path) -> list[str]:
     """Problems with the files, as plain sentences. An empty list means they are whole."""
     problems = []
-    manifest = json.loads((folder / "manifest.json").read_text())
+    manifest = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
     for name, digest in manifest["files"].items():
         file = folder / name
         if not file.exists():
             problems.append(f"{name} is missing.")
-        elif hashlib.sha256(file.read_bytes()).hexdigest() != digest:
+        elif digest_of(file) != digest:
             problems.append(f"{name} has been changed.")
     homes = {row["policy_number"] for row in read_jsonl(folder / "policies.jsonl")}
     homes |= {"JVM-HO-20481", "JVM-HO-19307", "JVM-HO-17254"}
@@ -479,13 +491,18 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--from", dest="folder", type=Path, default=DEFAULT_SET)
     args = parser.parse_args(argv)
     settings = Settings.from_env()
-    if args.command == "load":
-        load(settings, args.folder)
-    elif args.command == "storm":
-        which = "all" if args.all else "practice" if args.practice else "first"
-        storm(settings, args.folder, which, args.papers)
-    else:
-        return 1 if check(settings, args.folder) else 0
+    try:
+        if args.command == "load":
+            load(settings, args.folder)
+        elif args.command == "storm":
+            which = "all" if args.all else "practice" if args.practice else "first"
+            storm(settings, args.folder, which, args.papers)
+        else:
+            return 1 if check(settings, args.folder) else 0
+    except sqlite3.OperationalError as error:
+        if "locked" not in str(error):
+            raise
+        raise Stop("Something else is using the database. Stop the app, then try again.") from error
     return 0
 
 
