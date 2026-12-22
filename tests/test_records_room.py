@@ -65,3 +65,30 @@ def test_the_full_records_room_never_replaces_a_folder_it_did_not_make(tmp_path)
 def test_the_loader_knows_every_table_or_leaves_it_to_you():
     named = {table for table, *_ in graph_load.NODES} | {table for table, *_ in graph_load.LINKS}
     assert named | set(graph_load.YOURS) == {path.stem for path in SOURCE.glob("*.csv")}
+
+
+def test_the_contractor_list_uses_places_and_parts_that_exist():
+    network = SOURCE.parent / "network"
+    names = {
+        table: {row[column] for row in rows_of(folder / f"{table}.csv")}
+        for folder, table, column in (
+            (SOURCE, "places", "place"),
+            (SOURCE, "parts", "part"),
+            (network, "firms", "firm"),
+            (network, "trades", "trade"),
+            (network, "approvals", "approval"),
+        )
+    }
+    for table, column, target in (
+        ("firm_areas", "firm", "firms"),
+        ("firm_areas", "place", "places"),
+        ("trade_repairs", "trade", "trades"),
+        ("trade_repairs", "part", "parts"),
+        ("approvals", "firm", "firms"),
+        ("approvals", "trade", "trades"),
+        ("approval_pauses", "approval", "approvals"),
+    ):
+        assert {row[column] for row in rows_of(network / f"{table}.csv")} <= names[target], table
+    jobs = rows_of(SOURCE.parent / "work_records.csv")
+    firms = {row["name"] for row in rows_of(network / "firms.csv")}
+    assert not firms & {row["contractor"] for row in jobs}
