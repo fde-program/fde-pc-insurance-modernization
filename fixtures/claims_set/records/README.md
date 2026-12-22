@@ -15,4 +15,4 @@ This is Juniper Vale's older filing, put into linked tables: about 2,000 past de
 
 For the full room, about five times as many rows, run `uv run python -m scripts.records_bulk`. It writes to `.local/records/` from a seed, so everyone gets the same files, and it stays out of git.
 
-There are no customers' names and no contractors in these tables. Devon Price's line still holds: do not create relationships that imply fraud, identity, or real-world household membership.
+There are no customers' names and no contractors in these tables. Use them only to look things up. Do not create relationships that imply fraud, identity, or real-world household membership.
