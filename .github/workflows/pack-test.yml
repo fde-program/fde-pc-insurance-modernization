@@ -95,6 +95,8 @@ jobs:
           time uv run --with neo4j python -m scripts.graph_load load | tail -3
           uv run --with neo4j python -m scripts.graph_load load | tail -1
           uv run --with neo4j python -m scripts.graph_load check
+          uv run --with neo4j python ../test/packs/lookup_check.py
           docker stats --no-stream; docker system df -v | grep juniper-graph; docker images | grep neo4j
           docker compose -f graph/compose.yaml stop
           uv run --with neo4j python -m scripts.graph_load check || echo "says so plainly when Neo4j is off"
+          uv run --with neo4j python ../test/packs/lookup_check.py off
