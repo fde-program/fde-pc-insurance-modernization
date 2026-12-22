@@ -28,7 +28,7 @@ What it does:
   4. Writes agent_inputs.json next to the masked copies: the SHA-256 of each one. The loader
      in storage.py lets an agent read a file only if its hash is on that list.
 
-masks.json: {"STORM-01-P01": [[x0, y0, x1, y1], ...], "STORM-01-P02": [], ...}
+masks.json: {"STORM-91-P01": [[x0, y0, x1, y1], ...], "STORM-91-P02": [], ...}
 A box may also be {"box": [x0, y0, x1, y1], "why": "card"}. Coordinates are pixels in the
 photo as a viewer shows it (after the camera's rotation flag is applied), left/top inclusive.
 

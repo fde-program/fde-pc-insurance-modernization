@@ -31,7 +31,7 @@ This file uses only the Python standard library, so your app can import it as is
 
 Command line:
     uv run --script tools/storm/storage.py list
-    uv run --script tools/storm/storage.py check .local/storm/masked/STORM-01-P01.jpg
+    uv run --script tools/storm/storage.py check .local/storm/masked/STORM-91-P01.jpg
 """
 
 from __future__ import annotations
@@ -127,7 +127,7 @@ def _check_agent_file(
 def agent_photo(photo: str | Path, masked_dir: Path = MASKED_DIR) -> AgentPhoto:
     """The only way a photo should reach a model: a listed masked copy, or an error.
 
-    `photo` is a photo id such as "STORM-01-P01" or a path to a file in the masked folder.
+    `photo` is a photo id such as "STORM-91-P01" or a path to a file in the masked folder.
     Use the returned `data` (for example, base64 it for the model call) rather than opening
     the path again, so the bytes you send are the bytes that were checked.
     """

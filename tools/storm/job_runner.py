@@ -10,10 +10,10 @@
 # ///
 """Background job runner for storm claims: new evidence wakes a claim's review.
 
-    uv run --script tools/storm/job_runner.py enqueue --claim RB-7811 --photo STORM-11-P25
+    uv run --script tools/storm/job_runner.py enqueue --claim RB-0001 --photo STORM-90-P02
     uv run --script tools/storm/job_runner.py enqueue \
         --replies fixtures/claims_set/storm/customer_replies.jsonl
-    uv run --script tools/storm/job_runner.py enqueue --claim RB-7810 --wake 2026-11-04
+    uv run --script tools/storm/job_runner.py enqueue --claim RB-0002 --wake 2026-11-04
     uv run --script tools/storm/job_runner.py run --graph my_review.graph:build
     uv run --script tools/storm/job_runner.py status
 
@@ -467,6 +467,8 @@ def _worker_gone(worker: str | None) -> bool:
         return False
     if int(pid) == os.getpid():
         return False
+    if sys.platform == "win32":
+        return _windows_process_gone(int(pid))
     try:
         os.kill(int(pid), 0)
     except ProcessLookupError:
@@ -474,6 +476,27 @@ def _worker_gone(worker: str | None) -> bool:
     except PermissionError:
         return False
     return False
+
+
+def _windows_process_gone(pid: int) -> bool:
+    """On Windows os.kill(pid, 0) sends Ctrl+C instead of checking, so ask the system directly."""
+    import ctypes
+    from ctypes import wintypes
+
+    synchronize, access_denied, wait_timeout = 0x00100000, 5, 0x102
+    kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+    kernel32.OpenProcess.argtypes = (wintypes.DWORD, wintypes.BOOL, wintypes.DWORD)
+    kernel32.OpenProcess.restype = wintypes.HANDLE
+    kernel32.WaitForSingleObject.argtypes = (wintypes.HANDLE, wintypes.DWORD)
+    kernel32.WaitForSingleObject.restype = wintypes.DWORD
+    kernel32.CloseHandle.argtypes = (wintypes.HANDLE,)
+    handle = kernel32.OpenProcess(synchronize, False, pid)
+    if not handle:
+        return ctypes.get_last_error() != access_denied
+    try:
+        return kernel32.WaitForSingleObject(handle, 0) != wait_timeout
+    finally:
+        kernel32.CloseHandle(handle)
 
 
 @dataclass

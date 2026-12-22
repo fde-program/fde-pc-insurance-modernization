@@ -23,6 +23,7 @@ uv run --script tools/storm/<tool>.py --help
 
 ```python
 import sys
+
 sys.path.insert(0, "tools/storm")
 from storage import agent_photo
 from report import save_findings
@@ -33,7 +34,7 @@ Pinned versions: Pillow 13.0.0 (masking), LangGraph 1.3.5 and langgraph-checkpoi
 
 ## 1. Masking photos
 
-The storm photos will arrive in `fixtures/claims_set/photos/` with `photos.manifest.json` and `masks.json`. They are not in the repo yet; until then the tool says so and stops.
+The storm photos are in `fixtures/claims_set/photos/` with `photos.manifest.json` and `masks.json`, from the Week 4 pack. If they're missing, the tool says so and stops.
 
 ```bash
 uv run --script tools/storm/mask_photos.py
@@ -45,9 +46,9 @@ Defaults: originals from `fixtures/claims_set/photos/`, boxes from `masks.json` 
 
 ```json
 {
-  "STORM-01-P01": [[300, 200, 380, 250]],
-  "STORM-01-P02": [],
-  "STORM-02-P01": [{"box": [10, 40, 200, 120], "why": "car plate"}]
+  "STORM-91-P01": [[300, 200, 380, 250]],
+  "STORM-91-P02": [],
+  "STORM-92-P01": [{"box": [10, 40, 200, 120], "why": "car plate"}]
 }
 ```
 
@@ -76,9 +77,9 @@ Two ideas are notes for the second project, not this week: masking with a manage
 ```python
 from storage import agent_photo, adjuster_photo
 
-photo = agent_photo("STORM-01-P01")   # masked copy only
-photo.data, photo.media_type          # the exact bytes that were checked; base64 these
-adjuster_photo("STORM-01-P01")        # path to the original, for the adjuster's view
+photo = agent_photo("STORM-91-P01")  # masked copy only
+photo.data, photo.media_type  # the exact bytes that were checked; base64 these
+adjuster_photo("STORM-91-P01")  # path to the original, for the adjuster's view
 ```
 
 `agent_photo` refuses (raises `NotAllowedForAgent`) an original, a file outside the masked folder, a path that climbs out of it, a link, a file not listed in `agent_inputs.json`, and a masked copy changed after masking. Send the model `photo.data`, not a file you open again, so what the model sees is what was checked.
@@ -94,9 +95,9 @@ Your test for "an unmasked original can't reach an agent" should call your own a
 
 ```bash
 # queue evidence (photos must be masked copies)
-uv run --script tools/storm/job_runner.py enqueue --claim RB-7811 --photo STORM-11-P25
+uv run --script tools/storm/job_runner.py enqueue --claim RB-0001 --photo STORM-90-P02
 uv run --script tools/storm/job_runner.py enqueue --replies fixtures/claims_set/storm/customer_replies.jsonl
-uv run --script tools/storm/job_runner.py enqueue --claim RB-7810 --wake 2026-11-04
+uv run --script tools/storm/job_runner.py enqueue --claim RB-0002 --wake 2026-11-04
 
 # run them through your graph, or the built-in example first
 uv run --script tools/storm/job_runner.py run --graph example
@@ -105,14 +106,14 @@ uv run --with langchain-anthropic==<your version> --script tools/storm/job_runne
 uv run --script tools/storm/job_runner.py status
 ```
 
-Use the submission id (`RB-7811`) as the claim, since your app's claim numbers differ from other forks.
+Use the submission id (`RB-0001`) as the claim, since your app's claim numbers differ from other forks.
 
 **Jobs.** One row per claim and event key, `UNIQUE(claim, event_key)`:
 
 | Event | Key |
 | --- | --- |
 | a photo | `photo:` + its masked copy's SHA-256 |
-| a customer reply | `reply:` + the reply's id (for the fixture file: `RB-7811:after-1`) |
+| a customer reply | `reply:` + the reply's id (for the fixture file: `RB-0001:after-1`) |
 | a timed wake-up | `wake:` + the day, once per claim per day |
 | a finding the adjuster sent back | `return:` + finding id + which return (from `report.py`) |
 
@@ -121,7 +122,8 @@ Queueing the same evidence again adds nothing.
 **Your graph.** `--graph module.path:name` points at either an uncompiled `StateGraph` or a function that takes a checkpointer and returns a compiled graph. Each job starts with this input; add the keys to your state:
 
 ```python
-from job_runner import JobInput   # job_id, claim, event_kind, event_key, payload
+from job_runner import JobInput  # job_id, claim, event_kind, event_key, payload
+
 
 class Review(JobInput, total=False):
     evidence_notes: list[str]
@@ -153,12 +155,20 @@ Your steps write typed findings; the report lays them out. It never calls a mode
 ```python
 from report import save_findings, add_timeline, add_photos
 
-save_findings("RB-7811", [
-    {"id": "photo-dark", "kind": "evidence", "step": "evidence",
-     "text": "STORM-11-P24 is too dark to show the roof.", "source": "STORM-11-P24"},
-])
-add_timeline("RB-7811", [{"at": "2026-10-30T09:12", "text": "Report received", "source": "intake"}])
-add_photos("RB-7811", ["STORM-11-P24"])
+save_findings(
+    "RB-0001",
+    [
+        {
+            "id": "photo-dark",
+            "kind": "evidence",
+            "step": "evidence",
+            "text": "STORM-90-P01 doesn't show the damaged area.",
+            "source": "STORM-90-P01",
+        },
+    ],
+)
+add_timeline("RB-0001", [{"at": "2026-10-30T09:12", "text": "Report received", "source": "intake"}])
+add_photos("RB-0001", ["STORM-90-P01"])
 ```
 
 - `kind` is `evidence`, `fraud_flag` or `policy_note`. `source` is the photo, paper or clause the finding rests on. `step` is the step that wrote it.
@@ -167,8 +177,8 @@ add_photos("RB-7811", ["STORM-11-P24"])
 
 ```bash
 uv run --script tools/storm/report.py serve --adjuster "Eli Brooks"   # http://127.0.0.1:8777/
-uv run --script tools/storm/report.py render --claim RB-7811 --out .local/storm/RB-7811.html
-uv run --script tools/storm/report.py show --claim RB-7811
+uv run --script tools/storm/report.py render --claim RB-0001 --out .local/storm/RB-0001.html
+uv run --script tools/storm/report.py show --claim RB-0001
 ```
 
 `serve` listens on 127.0.0.1 only. `render` writes a read-only copy without forms.

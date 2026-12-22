@@ -7,8 +7,8 @@
     uv run --script tools/storm/report.py load my_claim_findings.json
     uv run --script tools/storm/report.py serve --adjuster "Eli Brooks"
     # then open http://127.0.0.1:8777/ in your browser
-    uv run --script tools/storm/report.py render --claim RB-7811 --out .local/storm/RB-7811.html
-    uv run --script tools/storm/report.py show --claim RB-7811
+    uv run --script tools/storm/report.py render --claim RB-0001 --out .local/storm/RB-0001.html
+    uv run --script tools/storm/report.py show --claim RB-0001
 
 Your own steps (the evidence, fraud and policy steps you build) write typed findings here with
 save_findings(). This file never calls a model; it lays out what your steps found.

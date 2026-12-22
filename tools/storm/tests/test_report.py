@@ -12,7 +12,7 @@ import pytest
 import report as rp
 from conftest import TOOLS
 
-CLAIM = "RB-7811"
+CLAIM = "RB-0001"
 
 
 def findings(text_suffix=""):
@@ -21,15 +21,15 @@ def findings(text_suffix=""):
             "id": "photo-blurry",
             "kind": "evidence",
             "step": "evidence",
-            "text": "STORM-11-P24 is too dark to show the roof." + text_suffix,
-            "source": "STORM-11-P24",
+            "text": "STORM-90-P01 doesn't show the damaged area." + text_suffix,
+            "source": "STORM-90-P01",
         },
         {
             "id": "date-check",
             "kind": "fraud_flag",
             "step": "fraud",
             "text": "Photo taken the day before the reported loss." + text_suffix,
-            "source": "photo_facts STORM-11-P24",
+            "source": "photo_facts STORM-90-P01",
         },
         {
             "id": "roof-age",
@@ -145,7 +145,7 @@ def test_page_escapes_untrusted_text_and_has_labeled_controls(db):
         [{"at": "2026-10-30T09:12", "text": "Report received <b>bold</b>", "source": "intake"}],
         db,
     )
-    rp.add_photos(CLAIM, ["STORM-11-P24"], db)
+    rp.add_photos(CLAIM, ["STORM-90-P01"], db)
     page = rp.render_page(rp.claim_view(CLAIM, db), token="t0ken", nonce="n0nce")  # noqa: S106
     assert "<script>" not in page and "&lt;script&gt;" in page
     assert "<img src=x" not in page and "<b>bold</b>" not in page
@@ -170,7 +170,7 @@ def test_report_has_no_way_to_reach_anyone():
 def server(masked_env):
     db = masked_env["db"]
     rp.save_findings(CLAIM, findings(), db)
-    rp.add_photos(CLAIM, ["STORM-01-P01"], db)
+    rp.add_photos(CLAIM, ["STORM-91-P01"], db)
     srv = rp.serve(
         db,
         port=0,
@@ -241,11 +241,11 @@ def test_server_refuses_forged_posts_and_other_hosts(server):
 
 def test_server_shows_masked_copies_and_originals_apart(server):
     srv, _, env = server
-    resp, data = request(srv, "GET", "/masked/STORM-01-P01")
+    resp, data = request(srv, "GET", "/masked/STORM-91-P01")
     assert resp.status == 200
-    assert data == Path(env["masked"] / "STORM-01-P01.jpg").read_bytes()
-    resp, data = request(srv, "GET", "/original/STORM-01-P01")
+    assert data == Path(env["masked"] / "STORM-91-P01.jpg").read_bytes()
+    resp, data = request(srv, "GET", "/original/STORM-91-P01")
     assert resp.status == 200
-    assert data == Path(env["originals"] / "STORM-01-P01.jpg").read_bytes()
-    resp, _ = request(srv, "GET", "/masked/..%2F..%2Fphotos%2FSTORM-01-P01")
+    assert data == Path(env["originals"] / "STORM-91-P01.jpg").read_bytes()
+    resp, _ = request(srv, "GET", "/masked/..%2F..%2Fphotos%2FSTORM-91-P01")
     assert resp.status == 404
