@@ -1,0 +1,40 @@
+clause,edition,title,page,is_endorsement
+A@07/19,07/19,"Coverage A, Dwelling",2,0
+B@07/19,07/19,"Coverage B, Other structures",2,0
+C@07/19,07/19,"Coverage C, Personal property",2,0
+PERIL@07/19,07/19,Perils insured against,3,0
+OPENING@07/19,07/19,Wind and hail damage inside a building,3,0
+LIMB@07/19,07/19,"Damage by a tree, limb or branch",3,0
+SEEP@07/19,07/19,Seepage exclusion,4,0
+FLOOD@07/19,07/19,Flood and surface water exclusion,4,0
+WEAR@07/19,07/19,"Wear, rot and age exclusion",4,0
+NEGLECT@07/19,07/19,Neglect exclusion,4,0
+NOTICE@07/19,07/19,Duties after a loss,5,0
+PROTECT@07/19,07/19,Protect the property,5,0
+DED@07/19,07/19,Deductible,5,0
+SETTLE@07/19,07/19,Loss settlement,6,0
+MATCH@07/19,07/19,Matching undamaged material,6,0
+E208@07/19,07/19,Water backup and sump discharge,9,1
+E312@07/19,07/19,Windstorm or hail deductible,10,1
+E54@07/19,07/19,Earthquake,11,1
+E61@07/19,07/19,Scheduled personal property,12,1
+A@01/24,01/24,"Coverage A, Dwelling",2,0
+B@01/24,01/24,"Coverage B, Other structures",2,0
+C@01/24,01/24,"Coverage C, Personal property",2,0
+PERIL@01/24,01/24,Perils insured against,3,0
+OPENING@01/24,01/24,Wind and hail damage inside a building,3,0
+LIMB@01/24,01/24,"Damage by a tree, limb or branch",3,0
+SEEP@01/24,01/24,Seepage exclusion,4,0
+FLOOD@01/24,01/24,Flood and surface water exclusion,4,0
+WEAR@01/24,01/24,"Wear, rot and age exclusion",4,0
+NEGLECT@01/24,01/24,Neglect exclusion,4,0
+NOTICE@01/24,01/24,Duties after a loss,5,0
+PROTECT@01/24,01/24,Protect the property,5,0
+DED@01/24,01/24,Deductible,5,0
+SETTLE@01/24,01/24,Loss settlement,6,0
+ROOF@01/24,01/24,Roof surfaces and age,6,0
+MATCH@01/24,01/24,Matching undamaged material,6,0
+E208@01/24,01/24,Water backup and sump discharge,9,1
+E312@01/24,01/24,Windstorm or hail deductible,10,1
+E54@01/24,01/24,Earthquake,11,1
+E61@01/24,01/24,Scheduled personal property,12,1

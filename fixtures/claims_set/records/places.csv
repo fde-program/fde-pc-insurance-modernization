@@ -1,0 +1,222 @@
+place,kind,within
+East,region,
+North coast,region,
+South coast,region,
+Hollin County,county,South coast
+Vesper County,county,South coast
+Marrin County,county,North coast
+Osprey County,county,North coast
+Tarn County,county,East
+Ashlar County,county,East
+Alder Fork,town,Hollin County
+Fernwick,town,Hollin County
+Tamsin Ridge,town,Hollin County
+Larchmere Hollow,town,Vesper County
+Coppervale,town,Vesper County
+Cedar Reach,town,Marrin County
+Kestrel Bay,town,Marrin County
+Mistral Point,town,Marrin County
+Halden Cove,town,Osprey County
+Sorrel Flats,town,Osprey County
+Bellwether,town,Tarn County
+Marrow Glen,town,Tarn County
+Quillan Falls,town,Tarn County
+Thistledown,town,Ashlar County
+Ambergate,town,Ashlar County
+"Grey Saddle Court, Alder Fork",street,Alder Fork
+"Moss Harbor Avenue, Cedar Reach",street,Cedar Reach
+"Lantern Pine Road, Alder Fork",street,Alder Fork
+"Owl Hill Avenue, Sorrel Flats",street,Sorrel Flats
+"Foxglove Court, Sorrel Flats",street,Sorrel Flats
+"Whistle Creek Drive, Sorrel Flats",street,Sorrel Flats
+"Moss Harbor Road, Tamsin Ridge",street,Tamsin Ridge
+"Fieldfare Lane, Ambergate",street,Ambergate
+"Lantern Pine Lane, Sorrel Flats",street,Sorrel Flats
+"Tidewell Bend, Ambergate",street,Ambergate
+"Foxglove Place, Thistledown",street,Thistledown
+"Foxglove Row, Larchmere Hollow",street,Larchmere Hollow
+"Maple Weir Place, Marrow Glen",street,Marrow Glen
+"Ember Hollow Court, Sorrel Flats",street,Sorrel Flats
+"Old Orchard Bend, Coppervale",street,Coppervale
+"Birchlight Road, Bellwether",street,Bellwether
+"Stonebridge Court, Fernwick",street,Fernwick
+"Grey Saddle Drive, Mistral Point",street,Mistral Point
+"Lantern Pine Avenue, Quillan Falls",street,Quillan Falls
+"Tidewell Road, Halden Cove",street,Halden Cove
+"Heron Wake Road, Kestrel Bay",street,Kestrel Bay
+"Grey Saddle Lane, Marrow Glen",street,Marrow Glen
+"Larkfield Road, Alder Fork",street,Alder Fork
+"Copper Kettle Place, Fernwick",street,Fernwick
+"Owl Hill Road, Marrow Glen",street,Marrow Glen
+"Juniper Bend Row, Thistledown",street,Thistledown
+"Quarry Row, Fernwick",street,Fernwick
+"Birchlight Avenue, Fernwick",street,Fernwick
+"Larkfield Lane, Cedar Reach",street,Cedar Reach
+"Moss Harbor Road, Mistral Point",street,Mistral Point
+"Fieldfare Lane, Quillan Falls",street,Quillan Falls
+"Quarry Way, Coppervale",street,Coppervale
+"Grey Saddle Way, Thistledown",street,Thistledown
+"Fieldfare Bend, Mistral Point",street,Mistral Point
+"Juniper Bend Row, Ambergate",street,Ambergate
+"Old Orchard Lane, Halden Cove",street,Halden Cove
+"Heron Wake Way, Cedar Reach",street,Cedar Reach
+"Tidewell Way, Thistledown",street,Thistledown
+"Tidewell Way, Tamsin Ridge",street,Tamsin Ridge
+"Tidewell Place, Halden Cove",street,Halden Cove
+"Whistle Creek Court, Marrow Glen",street,Marrow Glen
+"Lantern Pine Drive, Coppervale",street,Coppervale
+"Bramble Gate Road, Kestrel Bay",street,Kestrel Bay
+"Foxglove Drive, Marrow Glen",street,Marrow Glen
+"Stonebridge Lane, Bellwether",street,Bellwether
+"Slate Meadow Row, Marrow Glen",street,Marrow Glen
+"Copper Kettle Lane, Cedar Reach",street,Cedar Reach
+"Maple Weir Bend, Bellwether",street,Bellwether
+"Lantern Pine Court, Tamsin Ridge",street,Tamsin Ridge
+"Copper Kettle Row, Larchmere Hollow",street,Larchmere Hollow
+"Lantern Pine Row, Halden Cove",street,Halden Cove
+"Heron Wake Avenue, Kestrel Bay",street,Kestrel Bay
+"Stonebridge Way, Tamsin Ridge",street,Tamsin Ridge
+"Maple Weir Way, Marrow Glen",street,Marrow Glen
+"Moss Harbor Court, Bellwether",street,Bellwether
+"Grey Saddle Avenue, Cedar Reach",street,Cedar Reach
+"Moss Harbor Lane, Ambergate",street,Ambergate
+"Moss Harbor Row, Thistledown",street,Thistledown
+"Slate Meadow Way, Tamsin Ridge",street,Tamsin Ridge
+"Copper Kettle Row, Kestrel Bay",street,Kestrel Bay
+"Moss Harbor Court, Kestrel Bay",street,Kestrel Bay
+"Owl Hill Road, Quillan Falls",street,Quillan Falls
+"Copper Kettle Row, Coppervale",street,Coppervale
+"Old Orchard Road, Kestrel Bay",street,Kestrel Bay
+"Tidewell Road, Tamsin Ridge",street,Tamsin Ridge
+"Copper Kettle Road, Cedar Reach",street,Cedar Reach
+"Copper Kettle Drive, Larchmere Hollow",street,Larchmere Hollow
+"Ember Hollow Row, Alder Fork",street,Alder Fork
+"Grey Saddle Lane, Mistral Point",street,Mistral Point
+"Ember Hollow Avenue, Tamsin Ridge",street,Tamsin Ridge
+"Quarry Bend, Coppervale",street,Coppervale
+"Juniper Bend Lane, Bellwether",street,Bellwether
+"Whistle Creek Drive, Mistral Point",street,Mistral Point
+"Quarry Bend, Larchmere Hollow",street,Larchmere Hollow
+"Birchlight Row, Larchmere Hollow",street,Larchmere Hollow
+"Copper Kettle Court, Cedar Reach",street,Cedar Reach
+"Grey Saddle Way, Tamsin Ridge",street,Tamsin Ridge
+"Whistle Creek Drive, Cedar Reach",street,Cedar Reach
+"Grey Saddle Place, Tamsin Ridge",street,Tamsin Ridge
+"Stonebridge Drive, Halden Cove",street,Halden Cove
+"Juniper Bend Place, Cedar Reach",street,Cedar Reach
+"Birchlight Bend, Sorrel Flats",street,Sorrel Flats
+"Tidewell Row, Halden Cove",street,Halden Cove
+"Grey Saddle Place, Larchmere Hollow",street,Larchmere Hollow
+"Moss Harbor Place, Ambergate",street,Ambergate
+"Owl Hill Row, Sorrel Flats",street,Sorrel Flats
+"Grey Saddle Court, Larchmere Hollow",street,Larchmere Hollow
+"Maple Weir Road, Alder Fork",street,Alder Fork
+"Fieldfare Road, Bellwether",street,Bellwether
+"Larkfield Place, Alder Fork",street,Alder Fork
+"Foxglove Bend, Tamsin Ridge",street,Tamsin Ridge
+"Ember Hollow Bend, Tamsin Ridge",street,Tamsin Ridge
+"Maple Weir Court, Tamsin Ridge",street,Tamsin Ridge
+"Heron Wake Place, Larchmere Hollow",street,Larchmere Hollow
+"Ember Hollow Court, Coppervale",street,Coppervale
+"Old Orchard Row, Fernwick",street,Fernwick
+"Old Orchard Drive, Mistral Point",street,Mistral Point
+"Lantern Pine Row, Ambergate",street,Ambergate
+"Whistle Creek Place, Halden Cove",street,Halden Cove
+"Slate Meadow Road, Kestrel Bay",street,Kestrel Bay
+"Juniper Bend Drive, Sorrel Flats",street,Sorrel Flats
+"Copper Kettle Court, Larchmere Hollow",street,Larchmere Hollow
+"Maple Weir Road, Mistral Point",street,Mistral Point
+"Ember Hollow Avenue, Marrow Glen",street,Marrow Glen
+"Fieldfare Road, Cedar Reach",street,Cedar Reach
+"Foxglove Drive, Coppervale",street,Coppervale
+"Bramble Gate Avenue, Cedar Reach",street,Cedar Reach
+"Quarry Row, Ambergate",street,Ambergate
+"Owl Hill Row, Quillan Falls",street,Quillan Falls
+"Juniper Bend Place, Tamsin Ridge",street,Tamsin Ridge
+"Maple Weir Court, Thistledown",street,Thistledown
+"Foxglove Place, Bellwether",street,Bellwether
+"Grey Saddle Place, Bellwether",street,Bellwether
+"Copper Kettle Court, Sorrel Flats",street,Sorrel Flats
+"Maple Weir Drive, Tamsin Ridge",street,Tamsin Ridge
+"Bramble Gate Way, Thistledown",street,Thistledown
+"Old Orchard Road, Coppervale",street,Coppervale
+"Tidewell Place, Fernwick",street,Fernwick
+"Stonebridge Row, Larchmere Hollow",street,Larchmere Hollow
+"Quarry Road, Alder Fork",street,Alder Fork
+"Ember Hollow Place, Alder Fork",street,Alder Fork
+"Maple Weir Row, Mistral Point",street,Mistral Point
+"Tidewell Row, Coppervale",street,Coppervale
+"Foxglove Court, Alder Fork",street,Alder Fork
+"Maple Weir Bend, Thistledown",street,Thistledown
+"Larkfield Way, Coppervale",street,Coppervale
+"Foxglove Row, Cedar Reach",street,Cedar Reach
+"Owl Hill Place, Alder Fork",street,Alder Fork
+"Moss Harbor Drive, Coppervale",street,Coppervale
+"Larkfield Drive, Kestrel Bay",street,Kestrel Bay
+"Bramble Gate Lane, Coppervale",street,Coppervale
+"Larkfield Row, Kestrel Bay",street,Kestrel Bay
+"Slate Meadow Avenue, Kestrel Bay",street,Kestrel Bay
+"Grey Saddle Road, Coppervale",street,Coppervale
+"Bramble Gate Row, Larchmere Hollow",street,Larchmere Hollow
+"Owl Hill Place, Coppervale",street,Coppervale
+"Moss Harbor Lane, Alder Fork",street,Alder Fork
+"Owl Hill Lane, Alder Fork",street,Alder Fork
+"Old Orchard Drive, Alder Fork",street,Alder Fork
+"Lantern Pine Way, Kestrel Bay",street,Kestrel Bay
+"Copper Kettle Drive, Kestrel Bay",street,Kestrel Bay
+"Larkfield Court, Alder Fork",street,Alder Fork
+"Slate Meadow Row, Alder Fork",street,Alder Fork
+"Whistle Creek Court, Alder Fork",street,Alder Fork
+"Juniper Bend Way, Alder Fork",street,Alder Fork
+"Larkfield Way, Alder Fork",street,Alder Fork
+"Moss Harbor Avenue, Alder Fork",street,Alder Fork
+"Slate Meadow Place, Tamsin Ridge",street,Tamsin Ridge
+"Larkfield Place, Cedar Reach",street,Cedar Reach
+"Whistle Creek Row, Kestrel Bay",street,Kestrel Bay
+"Tidewell Way, Cedar Reach",street,Cedar Reach
+"Whistle Creek Way, Larchmere Hollow",street,Larchmere Hollow
+"Whistle Creek Place, Larchmere Hollow",street,Larchmere Hollow
+"Heron Wake Way, Alder Fork",street,Alder Fork
+"Tidewell Avenue, Larchmere Hollow",street,Larchmere Hollow
+"Owl Hill Way, Coppervale",street,Coppervale
+"Juniper Bend Road, Cedar Reach",street,Cedar Reach
+"Old Orchard Drive, Tamsin Ridge",street,Tamsin Ridge
+"Owl Hill Place, Cedar Reach",street,Cedar Reach
+"Foxglove Way, Tamsin Ridge",street,Tamsin Ridge
+"Tidewell Drive, Cedar Reach",street,Cedar Reach
+"Copper Kettle Lane, Kestrel Bay",street,Kestrel Bay
+"Juniper Bend Road, Alder Fork",street,Alder Fork
+"Fieldfare Avenue, Tamsin Ridge",street,Tamsin Ridge
+"Ember Hollow Drive, Larchmere Hollow",street,Larchmere Hollow
+"Larkfield Row, Alder Fork",street,Alder Fork
+"Fieldfare Lane, Tamsin Ridge",street,Tamsin Ridge
+"Larkfield Avenue, Tamsin Ridge",street,Tamsin Ridge
+"Old Orchard Way, Kestrel Bay",street,Kestrel Bay
+"Birchlight Road, Kestrel Bay",street,Kestrel Bay
+"Birchlight Avenue, Cedar Reach",street,Cedar Reach
+"Moss Harbor Row, Coppervale",street,Coppervale
+"Grey Saddle Place, Alder Fork",street,Alder Fork
+"Tidewell Drive, Kestrel Bay",street,Kestrel Bay
+"Lantern Pine Drive, Alder Fork",street,Alder Fork
+"Slate Meadow Place, Alder Fork",street,Alder Fork
+"Old Orchard Court, Alder Fork",street,Alder Fork
+"Lantern Pine Road, Kestrel Bay",street,Kestrel Bay
+"Bramble Gate Drive, Larchmere Hollow",street,Larchmere Hollow
+"Lantern Pine Avenue, Larchmere Hollow",street,Larchmere Hollow
+"Tidewell Drive, Larchmere Hollow",street,Larchmere Hollow
+"Ember Hollow Avenue, Kestrel Bay",street,Kestrel Bay
+"Lantern Pine Road, Cedar Reach",street,Cedar Reach
+"Tidewell Lane, Tamsin Ridge",street,Tamsin Ridge
+"Whistle Creek Way, Cedar Reach",street,Cedar Reach
+"Moss Harbor Row, Tamsin Ridge",street,Tamsin Ridge
+"Tidewell Court, Alder Fork",street,Alder Fork
+"Whistle Creek Road, Cedar Reach",street,Cedar Reach
+"Larkfield Way, Cedar Reach",street,Cedar Reach
+"Foxglove Place, Alder Fork",street,Alder Fork
+"Bramble Gate Avenue, Larchmere Hollow",street,Larchmere Hollow
+"Foxglove Lane, Coppervale",street,Coppervale
+"Moss Harbor Drive, Alder Fork",street,Alder Fork
+"Birchlight Way, Cedar Reach",street,Cedar Reach
+"Bramble Gate Drive, Kestrel Bay",street,Kestrel Bay
+"Grey Saddle Row, Cedar Reach",street,Cedar Reach
+"Moss Harbor Avenue, Tamsin Ridge",street,Tamsin Ridge
