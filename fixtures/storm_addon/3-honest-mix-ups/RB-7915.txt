@@ -1,0 +1,24 @@
+RB-7915. For you to read. Your assistants read the database, not this page.
+
+Reported: The cover over our main entrance is coming away and dripping.
+Where: Main entrance
+Loss date: 2026-10-29. Received: 2026-11-05.
+Policy JVM-HO-74185. 33 Tidewell Avenue, Halden Cove, WA
+
+Who is on this claim:
+- contractor: Penhallow Carpentry (entrance)
+- policyholder (the customer, who filed the report)
+
+On file, in the order it arrived:
+
+2026-11-05  JVM-EV-270086  Message from the customer
+  I wasn't sure the agency had managed to send anything, so I've done it myself.
+
+2026-11-06  JVM-EV-270094  Written record of a photo
+  A white canopy over a red door, left corner raised. Two posts, grey brick.
+
+2026-11-09  JVM-EV-270121  Estimate PC-633 (Penhallow Carpentry)
+  Estimate PC-633 from Penhallow Carpentry, dated 2026-11-09. Secure entrance canopy, left side: $960.00. Total: $960.00.
+
+2026-11-10  JVM-EV-270136  Adjuster file note
+  Two firms have now been out to look at it.

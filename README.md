@@ -15,13 +15,17 @@ A fork does not copy the upstream repository's branch rules, so add them once be
 3. Turn on **Restrict deletions**, **Block force pushes** and **Require a pull request before merging** with 0 required approvals. Press **Create**.
 4. Make a second ruleset the same way, named `dev`, targeting **Include by pattern** `dev`.
 
-To pick up upstream changes later, press **Sync fork** on your fork's main page, or run:
+You have everything for Weeks 1 to 5 from the start, so you don't need to sync. If your trainer asks you to, press **Sync fork** on your fork's main page and choose **Update branch**. If it offers to discard your commits, say no: that throws away the work on that branch. The same update from the command line:
 
 ```bash
 git remote add upstream https://github.com/fde-program/fde-pc-insurance-modernization.git   # once
 git fetch upstream
 git merge upstream/main
 ```
+
+## Keep each pull request to its week
+
+Look ahead whenever you like, and build ahead if you want to. Keep that work on a branch of its own, and leave it out of `dev` until its week comes. Each week's pull request holds what that week's requirements ask for and nothing from another week, so the person reviewing it can see what was asked and what you did.
 
 ## Run locally
 
@@ -62,7 +66,7 @@ Every mutation is authorized on the server, recorded in `claim_events`, and appe
 
 ## Second journey: the inherited operations
 
-Open `JVM-CL-250871` and `JVM-CL-250902` to see pre-migration claims: generation-1 coverage snapshots, an unmigrated limit, the `AS400-000000` sentinel case reference, and evidence awaiting the paused checksum backfill. Then reproduce the three operational pressures:
+Some claims in the seed are from before the 2026-01 migration. Open a few of them beside newer ones and compare what each one holds. Then reproduce the three operational pressures:
 
 ```bash
 uv run python -m scripts.pressure surge                                      # duplicate + drifting bridge intake
@@ -73,11 +77,33 @@ uv run python -m scripts.dispatch_outbox                                     # r
 
 Each pressure, its trigger/masking/symptom breakdown, and where its evidence lands are documented in [docs/operations.md](docs/operations.md).
 
-## Policy documents
+## Policy documents and company guidelines
 
 Declarations pages and policy wording, as plain-text Markdown, are in [fixtures/policy_documents](fixtures/policy_documents/README.md). The app does not read them yet.
 
-Juniper Vale's fuller claims set, for when several parts work on each claim together, is in [fixtures/claims_set](fixtures/claims_set/README.md). It is not loaded unless you ask for it, and loading it only adds rows. The Neo4j setup for the records that go with it is in [graph](graph/README.md).
+Juniper Vale's own claims guidelines and bulletins are in [fixtures/company_guidelines](fixtures/company_guidelines/README.md). They are for staff, and each one says who may read it. The app does not read them yet either.
+
+## Files for each week
+
+Nothing here loads by itself. Each folder has a README with the commands to load it, and each load only adds to your database.
+
+| Week | Files |
+| --- | --- |
+| 1 | The app and its seed data |
+| 2 | [Policy documents](fixtures/policy_documents/README.md) and [company guidelines](fixtures/company_guidelines/README.md) |
+| 3 | [Practice claims](fixtures/practice_claims/README.md) and the paper lists that go with them |
+| 4 | [The storm claims](fixtures/claims_set/README.md), [more storm files to test with](fixtures/storm_addon/README.md), [the storm tools](tools/storm/README.md), and the papers in `fixtures/company_guidelines/week-4/` |
+| 5 | [The records room](fixtures/claims_set/records/README.md), [Neo4j](graph/README.md), [six more storm files](fixtures/storm_week5/README.md), a starter for your look-ups in `app/claim_lookups.py`, and the papers in `fixtures/company_guidelines/week-5/` |
+
+Load them in the order of the table: Week 4's storm claims, then its extra storm files, then Week 5's. Some of these READMEs mention a pack that you download. You already have those files. The storm README also says 1,000 requests a day, and the limit is now 3,000.
+
+Mask the photos in the extra storm files into a folder of their own, because each run of the tool writes a new list of the photos your agents may see:
+
+```bash
+uv run --script tools/storm/mask_photos.py --photos fixtures/storm_addon/data/photos --out .local/storm/masked-addon --facts .local/storm/photo_facts-addon.json
+```
+
+It refuses one photo, `STORM-123-P91`, because nobody has checked it yet. In your code, read these with `agent_photo(photo_id, masked_dir=...)` and `adjuster_photo(photo_id, originals_dir=...)`, since both look in the first set's folders unless you say otherwise. To see how a partner answers, try `uv run python -m scripts.storm_addon reply RB-7905 partner`.
 
 ## Inspect state
 
@@ -107,7 +133,7 @@ The tests cover business behavior, direct authorization failures, CSRF, escaped 
 | --- | --- |
 | Built | policy/claim/evidence journey, role authorization, CSRF, audit log, deterministic mixed-generation seed, same-origin UI/API, sequenced Polaris mirror import, pinned FNOL v1 bridge with dedupe/drift conflicts, transactional payment outbox with at-least-once dispatcher |
 | Local stand-ins | extractive summary fallback, keyword evidence retrieval, recorded surge replay, extract fixtures, file-ledger dispatch |
-| Inherited legacy | generation-1 coverage snapshots and the unmigrated-limit sentinel, paused evidence-checksum backfill, AS400 case references, the v1 wire dialect |
+| Inherited legacy | generation-1 coverage snapshots, paused evidence-checksum backfill, AS400 case references, the v1 wire dialect |
 | Not built yet | model provider gateway, semantic retrieval and evaluation, agent tooling, durable orchestration, graph store, cloud deployment |
 
 SQLite is not PostgreSQL. The keyword retriever is not semantic retrieval. The relationship export is not a graph database. The outbox ledger file is not Kafka. The mirror import reads committed fixtures, not a live feed. The role picker is not production authentication. See [docs/architecture.md](docs/architecture.md).

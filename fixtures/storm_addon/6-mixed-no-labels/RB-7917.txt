@@ -1,0 +1,31 @@
+RB-7917. For you to read. Your assistants read the database, not this page.
+
+Reported: The chimney top fell and cracked the roof beside it.
+Where: Chimney and roof
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74288. 204 Foxglove Court, Kestrel Bay, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Sallowfield Exteriors (chimney)
+- partner: Saddle Creek Home Assist (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-30  JVM-EV-270008  Invoice S-771 (Sallowfield Exteriors)
+  Invoice S-771 from Sallowfield Exteriors, dated 2026-10-30. Tarp and make safe: $290.00. Total: $290.00.
+
+2026-11-02  JVM-EV-270020  Written record of a photo
+  Chimney with its top courses missing. Bricks on the roof and a cracked area beside it.
+
+2026-11-05  JVM-EV-270067  Adjuster file note
+  That bill is for the tarp. We have nothing for the repair itself.
+
+2026-11-09  JVM-EV-270116  Message from the customer
+  The builder says they've already sent you the price for the work. I don't use email, so I haven't seen it.
+
+2026-11-10  JVM-EV-270135  Message from the partner (Saddle Creek Home Assist)
+  Our office is closed until the 12th for a move.
+
+2026-11-10  JVM-EV-270137  Report from Sallowfield Exteriors
+  Estimate for the chimney and roof went out on November 6, to the address on the job form. That's Saddle Creek's, not yours.

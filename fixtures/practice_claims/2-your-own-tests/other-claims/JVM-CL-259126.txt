@@ -1,0 +1,12 @@
+JVM-CL-259126. Car: something else hit it. Closed, paid.
+
+Policy JVM-PA-77131. Loss date 2025-06-14. Opened 2025-06-14.
+A stone cracked the windshield on the highway.
+
+On file:
+
+2025-06-17  JVM-EV-245018  Invoice (Invoice, Marbeck Auto Body)
+  Invoice MA-402, Marbeck Auto Body, dated 2025-06-17. Windshield.
+  1. Windshield: $460
+  2. Fit: $150
+  Total: $610

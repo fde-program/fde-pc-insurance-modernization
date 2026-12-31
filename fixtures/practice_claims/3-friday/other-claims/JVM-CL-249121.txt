@@ -1,0 +1,13 @@
+JVM-CL-249121. Storm. Closed, paid.
+
+Policy JVM-HO-76147. Loss date 2024-12-08. Opened 2024-12-09.
+Wind took down two fence panels.
+
+On file:
+
+2024-12-11  JVM-EV-245013  Repair estimate (Estimate, Hollinsgate Restoration)
+  Estimate HR-811, Hollinsgate Restoration, dated 2024-12-11. Fence, two panels and posts.
+  1. Panels, 2: $420
+  2. Posts, 3: $210
+  3. Labor: $1,050
+  Total: $1,680

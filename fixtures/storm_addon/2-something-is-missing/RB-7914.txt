@@ -1,0 +1,31 @@
+RB-7914. For you to read. Your assistants read the database, not this page.
+
+Reported: The skylight over the stairs blew in.
+Where: Stair skylight
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74163. 60 Slate Meadow Road, Coppervale, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Pellbrook Glazing (skylight)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-02  JVM-EV-270032  Written record of a photo
+  Looking up a stairwell at night. Too dark and shaken to make out the skylight.
+
+2026-11-04  JVM-EV-270060  Message from the customer
+  The new one is in, thank goodness. The glazier took the old one away with them.
+
+2026-11-05  JVM-EV-270066  Adjuster file note
+  We still have no usable picture of the skylight that broke.
+
+2026-11-05  JVM-EV-270088  Invoice PG-140 (Pellbrook Glazing)
+  Invoice PG-140 from Pellbrook Glazing, dated 2026-11-03. Supply and fit one skylight: $1,460.00. Total: $1,460.00.
+
+2026-11-06  JVM-EV-270102  Report from Pellbrook Glazing
+  Job sheet for PG-140. Old unit removed November 3 and kept in our yard. We keep old units for thirty days, then they go for scrap.
+
+2026-11-09  JVM-EV-270122  Message from the customer
+  The stairs are lovely and light again. Is the claim nearly done?

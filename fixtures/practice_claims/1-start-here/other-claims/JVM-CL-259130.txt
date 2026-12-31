@@ -1,0 +1,13 @@
+JVM-CL-259130. Car: something else hit it. Closed, paid.
+
+Policy JVM-PA-77169. Loss date 2025-03-09. Opened 2025-03-10.
+A garage door came down on the tailgate.
+
+On file:
+
+2025-03-12  JVM-EV-245020  Repair estimate (Estimate, Marbeck Auto Body)
+  Estimate MA-377, Marbeck Auto Body, dated 2025-03-12. Tailgate.
+  1. Tailgate, repair: $440
+  2. Paint: $390
+  3. Labor: $370
+  Total: $1,200

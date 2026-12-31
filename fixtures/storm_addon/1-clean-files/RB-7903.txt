@@ -1,0 +1,25 @@
+RB-7903. For you to read. Your assistants read the database, not this page.
+
+Reported: The side gate and two fence panels blew over.
+Where: Side fence line
+Loss date: 2026-10-29. Received: 2026-10-31.
+Policy JVM-HO-74131. 8 Whistle Creek Way, Fernwick, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Penhallow Carpentry (fence)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-02  JVM-EV-270024  Written record of a photo
+  Side yard. The gate and two panels are flat on the path. Both posts snapped at the ground, clean pale wood at the break.
+
+2026-11-02  JVM-EV-270025  Message from the customer
+  It's only the gate and the two panels next to it. The dog is staying with friends until it's fixed.
+
+2026-11-04  JVM-EV-270061  Estimate PC-611 (Penhallow Carpentry)
+  Estimate PC-611 from Penhallow Carpentry, dated 2026-11-04. Two fence panels and two posts: $1,180.00. Rehang side gate: $240.00. Total: $1,420.00.
+
+2026-11-05  JVM-EV-270078  Adjuster file note
+  Photo, report and estimate agree. Nothing further needed from the policyholder.

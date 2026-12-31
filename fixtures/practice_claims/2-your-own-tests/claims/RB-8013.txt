@@ -1,0 +1,30 @@
+RB-8013. For you to read. Your assistant reads the data files, not this page.
+
+Reported: The bit at the back of the machine let go this morning. The vinyl's lifting and the lights below have tripped.
+Where: Utility room, upstairs
+Loss date on the form: 2026-10-05. Received: 2026-10-05.
+Policy number on the form: JVM-HO-76163. 3 Lantern Pine Close, Mistral Point, WA
+Claim type picked: Not sure. Code from the partner bridge or form: none.
+Typed answers: first noticed: 2026-10-05, about 8 AM; failed part: kept by the policyholder; moved out: no.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+
+How it was filed:
+- 2026-10-05 09:00  accepted. Filed on the customer form
+
+On file, 3 papers, in the order they arrived:
+
+2026-10-05  JVM-EV-240160  What happened (Message from the customer)  [filed under: Customer's statement. Verified]
+  I'd started a load and gone down for breakfast. Heard a pop and the kitchen lights went. When I got up there it was all over the floor. I've turned it off at the wall and kept the piece that broke.
+
+2026-10-05  JVM-EV-240161  Photos, 5 pictures (Photos, written up, policyholder)  [filed under: Photos. Verified]
+  Sent by the policyholder. October 5.
+  1. Utility room floor, vinyl lifting
+  2. Behind the washer, valve off
+  3. The piece that broke, on a towel
+  4. Kitchen ceiling below, one damp patch
+  5. Kitchen light, off
+
+2026-10-05  JVM-EV-240162  First call (Call note, service rep)
+  Customer picked 'Not sure' on the form. Lights are off at the breaker. Told them to call an electrician before turning them back on.

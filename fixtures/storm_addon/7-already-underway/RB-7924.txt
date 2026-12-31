@@ -1,0 +1,30 @@
+RB-7924. For you to read. Your assistants read the database, not this page.
+
+Reported: Rain came in through the side porch roof after the storm.
+Where: Side porch roof
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74357. 9 Copper Beech Close, Larchmere Hollow, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Thistlewick Home Repair (porch)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-02  JVM-EV-270034  Written record of a photo
+  Side porch roof from below. Brown stain on the boards. The shingles above look worn.
+
+2026-11-04  JVM-EV-270056  Estimate E-231 (Thistlewick Home Repair)
+  Estimate E-231 from Thistlewick Home Repair, dated 2026-11-04. Replace side porch roof boards and shingles: $2,380.00. Total: $2,380.00.
+
+2026-11-12  JVM-EV-270145  Message from the customer
+  I've had your letter. It never leaked before that night.
+
+2026-11-17  JVM-EV-270177  Report from Thistlewick Home Repair
+  Took the porch shingles off today. One board underneath is split end to end, fresh pale wood, and the metal strip along the wall is torn up. You can't see it from the ground.
+
+Status in the app: DENIED
+
+What has happened so far:
+- 2026-11-11  decided: Turned down. No opening made by wind was found, and worn shingles aren't covered.

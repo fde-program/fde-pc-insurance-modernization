@@ -1,0 +1,46 @@
+RB-7902. For you to read. Your assistants read the database, not this page.
+
+Reported: Siding and two shutters torn off the front of the house.
+Where: Front elevation
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74170. 14 Fieldfare Row, Fernwick, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Castleway Siding (siding)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-30  JVM-EV-270005  Message from the customer
+  The siding to the left of the front door is gone, and both shutters from that window.
+
+2026-10-30  STORM-102-P86  Photo sent with the claim
+  Picture: data/photos/STORM-102-P86.jpg
+
+2026-11-03  JVM-EV-270039  Estimate CS-2207 (Castleway Siding)
+  Estimate CS-2207 from Castleway Siding, dated 2026-11-03. Front siding, 6 panels: $1,980.00. Two shutters: $340.00. Total: $2,320.00.
+
+2026-11-06  JVM-EV-270092  Message from the customer
+  They came yesterday and it's all done. One day's work and very tidy.
+
+2026-11-09  JVM-EV-270117  Invoice CS-2270 (Castleway Siding)
+  Invoice CS-2270 from Castleway Siding, dated 2026-11-06. Siding, front and left side, 21 panels: $6,930.00. Gable vent: $210.00. Total: $7,140.00.
+
+2026-11-09  STORM-102-P89  Photo sent with the claim (Castleway Siding)
+  Picture: data/photos/STORM-102-P89.jpg
+
+2026-11-10  JVM-EV-270127  Adjuster file note  [the desk side may not read this]
+  The invoice is three times the estimate. What are we being asked to pay for?
+
+2026-11-11  JVM-EV-270139  Report from Castleway Siding
+  Completion sheet, job 2207. Finished November 5. Front only, 6 panels, 2 shutters.
+
+2026-11-11  JVM-EV-270144  Message from the customer
+  The same firm is at number 41 now, with a lot of scaffolding, if you want to see their work.
+
+2026-11-12  JVM-EV-270148  Adjuster file note
+  Explained the deductible by phone.
+
+2026-11-16  JVM-EV-270167  Report from Castleway Siding
+  Open invoices this month. Job 2207: $2,320.00. Job 2270: $7,140.00. Job 2281: $640.00.

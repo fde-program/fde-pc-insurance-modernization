@@ -1,0 +1,19 @@
+{"submission_id": "RB-7919", "step": "to", "value": "UNDER_REVIEW", "note": "Checking what's on file."}
+{"submission_id": "RB-7919", "step": "to", "value": "EVIDENCE_REQUIRED", "note": "Waiting for a daylight photo."}
+{"submission_id": "RB-7920", "step": "to", "value": "UNDER_REVIEW", "note": "Checking what's on file."}
+{"submission_id": "RB-7920", "step": "to", "value": "EVIDENCE_REQUIRED", "note": "Waiting for a clear photo."}
+{"submission_id": "RB-7921", "step": "to", "value": "UNDER_REVIEW", "note": "Checking what's on file."}
+{"submission_id": "RB-7921", "step": "to", "value": "EVIDENCE_REQUIRED", "note": "Waiting for a photo of the window."}
+{"submission_id": "RB-7922", "step": "to", "value": "UNDER_REVIEW", "note": "An adjuster is looking at this file."}
+{"submission_id": "RB-7923", "step": "to", "value": "UNDER_REVIEW", "note": "Checking what's on file."}
+{"submission_id": "RB-7924", "step": "verify", "value": "JVM-EV-270034", "note": "Checked against the report."}
+{"submission_id": "RB-7924", "step": "verify", "value": "JVM-EV-270056", "note": "Checked against the report."}
+{"submission_id": "RB-7924", "step": "to", "value": "UNDER_REVIEW", "note": "Checking what's on file."}
+{"submission_id": "RB-7924", "step": "to", "value": "READY_DECISION", "note": "Photo and estimate are in."}
+{"submission_id": "RB-7924", "step": "decide", "value": "DENIED", "note": "No opening made by wind was found, and worn shingles aren't covered."}
+{"submission_id": "RB-7925", "step": "verify", "value": "JVM-EV-270022", "note": "Checked against the report."}
+{"submission_id": "RB-7925", "step": "verify", "value": "JVM-EV-270070", "note": "Checked against the report."}
+{"submission_id": "RB-7925", "step": "to", "value": "UNDER_REVIEW", "note": "Checking what's on file."}
+{"submission_id": "RB-7925", "step": "to", "value": "READY_DECISION", "note": "Photo and estimate are in."}
+{"submission_id": "RB-7926", "step": "to", "value": "UNDER_REVIEW", "note": "Checking what's on file."}
+{"submission_id": "RB-7926", "step": "to", "value": "EVIDENCE_REQUIRED", "note": "Waiting for a repair estimate."}

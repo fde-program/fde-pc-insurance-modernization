@@ -1,0 +1,28 @@
+RB-8021. Storm. Open.
+
+Policy JVM-HO-76125. Loss date 2026-10-07. Opened 2026-10-07.
+The bathroom ceiling came down next to the landing, about six in the morning. Same roof leak as during the night.
+
+On file:
+
+2026-10-07  JVM-EV-245008  Night line message (Message, Saddle Creek Home Assist)
+  Customer called again at 6:10 AM. The bathroom ceiling has come down over the tub. Same leak as our first report from this morning, same address. Our second try under the first number was refused, so we've put it in under a new one. Nothing else has changed. Nobody hurt.
+
+2026-10-08  JVM-EV-245009  Bathroom, 4 pictures (Photos, written up, Applewhin Interiors)
+  Applewhin Interiors, bathroom. October 8.
+  1. Bathroom ceiling, plaster down over the tub, 5 by 4 feet
+  2. Plaster in the tub
+  3. Bathroom floor, dry
+  4. Joists above the tub, damp
+
+2026-10-09  JVM-EV-245010  Repair estimate, bathroom (Estimate, Applewhin Interiors)
+  Estimate AI-1202, Applewhin Interiors, dated 2026-10-09. Bathroom ceiling.
+  1. Clear plaster from bathroom: $60
+  2. Take down rest of ceiling, 35 square feet: $120
+  3. New ceiling, moisture board: $240
+  4. Tape and plaster: $170
+  5. Paint ceiling: $130
+  Total: $720
+
+2026-10-09  JVM-EV-245011  Tub (Message from the customer, policyholder)
+  Tub is cleared out and works. Nothing cracked.

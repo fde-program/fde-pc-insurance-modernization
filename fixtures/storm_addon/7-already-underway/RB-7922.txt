@@ -1,0 +1,39 @@
+RB-7922. For you to read. Your assistants read the database, not this page.
+
+Reported: Two fence panels behind the garage are down.
+Where: Rear fence
+Loss date: 2026-10-29. Received: 2026-10-31.
+Policy JVM-HO-74338. 77 Sandpiper Lane, Halden Cove, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Wrenfield Carpentry (fence)
+- partner: Saddle Creek Home Assist (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-03  JVM-EV-270044  Written record of a photo
+  Back fence behind a garage. Two panels flat on the grass, posts snapped at the base. Pale new wood at the breaks.
+
+2026-11-05  JVM-EV-270080  Message from the customer
+  Do you need a price from me, or does the carpenter send it?
+
+2026-11-06  JVM-EV-270095  Adjuster file note  [the desk side may not read this]
+  We paid for fence panels here in 2025. Are these the same two?
+
+2026-11-13  JVM-EV-270161  Message from the partner (Saddle Creek Home Assist)
+  The policyholder asked us when they'll hear.
+
+Status in the app: UNDER_REVIEW
+
+What has happened so far:
+- 2026-11-06  on hold: With the adjuster. Nothing goes out until they lift this.
+- 2026-11-06  hold reason: Fence panels were paid for here in 2025.  [the desk side may not read this]
+
+Older claims on this policy:
+
+JVM-CL-258003, 2025-02-24, Windstorm, Rear fence. Wind took down two fence panels behind the garage. Approved: Wind damage confirmed by inspection; payable under other structures. Paid $450.00.
+  Invoice from Wrenfield Carpentry: two new fence panels and two posts behind the garage, $1,450.00.
+
+Repair records for this home:
+- 2025-04-08  Two new fence panels and posts, behind the garage (Wrenfield Carpentry)

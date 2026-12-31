@@ -1,0 +1,143 @@
+RB-8001. For you to read. Your assistant reads the data files, not this page.
+
+Reported: Wind took shingles off the back of the roof in the early hours. No water inside.
+Where: Rear roof slope, over two bedrooms
+Loss date on the form: 2026-09-14. Received: 2026-09-15.
+Policy number on the form: JVM-HO-76104. 14 Candlewick Lane, Alder Fork, OR
+Claim type picked: Storm. Code from the partner bridge or form: WIND01.
+Typed answers: storm cause: wind; water inside: no; moved out: no.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+- contractor: Tarnbeck Roofing (roof)
+- contractor: Ashlarne Gutters (gutters)
+
+How it was filed:
+- 2026-09-15 09:00  accepted. Filed on the customer form
+
+On file, 21 papers, in the order they arrived:
+
+2026-09-15  JVM-EV-240077  What happened (Message from the customer)  [filed under: Customer's statement. Verified]
+  Wind took a run of shingles off over the two back bedrooms early on Monday. We heard it go at about three. No water that we can see. I put buckets up in the attic just in case and they've stayed dry.
+
+2026-09-15  JVM-EV-240078  First call (Call note, service rep)
+  Customer safe to stay in the home. Asked about next steps. Told them an adjuster would call. Best time is before ten. They think the satellite dish may have moved.
+
+2026-09-16  JVM-EV-240081  Photo sheet, 24 pictures (Photos, written up, Tarnbeck Roofing)  [filed under: Photos. Verified]
+  Tarnbeck Roofing, photo sheet. Rear slope, September 16.
+  1. Front of the house from the street, for reference
+  2. Front slope, left half, no damage seen
+  3. Front slope, right half, no damage seen
+  4. Ridge from the front, all caps in place
+  5. Rear slope from the lawn, bare strip across the upper half
+  6. Bare strip, left end, felt showing
+  7. Bare strip, middle, felt torn in one place
+  8. Bare strip, right end, three shingles folded back
+  9. Close view of a nail line, nails still in the boards
+  10. Loose shingles collected on the lawn, about forty
+  11. Tape across the bare strip, 19 feet
+  12. Tape down the bare strip, 7 feet
+  13. Rear gutter, full of grit, still fixed
+  14. Vent pipe, collar sound
+  15. Bathroom fan outlet, flap missing, owner says it has been gone for years
+  16. Satellite dish, bracket tight
+  17. Chimney, flashing sound on all sides
+  18. Valley on the left, clear
+  19. Attic, looking up at the rear slope, dry
+  20. Attic, two buckets, both dry
+  21. Attic, insulation, dry to the touch
+  22. Tarp fixed over the bare strip
+  23. Tarp, lower edge, battens on
+  24. Yard after clearing, nothing left on the grass
+
+2026-09-16  JVM-EV-240082  Invoice TR-598 (Invoice, Tarnbeck Roofing)
+  Invoice TR-598, Tarnbeck Roofing, dated 2026-09-16. Same-day call out.
+  1. Tarp, rear slope, with battens: $410
+  2. Clear loose shingles from lawn: $60
+  Total: $470
+
+2026-09-17  JVM-EV-240085  The roofers' leaflet (Message from the customer)
+  All I have from the roofers is the leaflet they leave, so here it is. I don't keep the rest.
+
+2026-09-17  JVM-EV-240086  Leaflet: looking after your roof (Report or record, Tarnbeck Roofing, dated 2025-11-18)
+  Keep gutters clear in fall. Look at the roof from the ground after any strong wind. Don't walk on it. Call us if you find shingle grit in the gutter. Most roofs last between twenty and thirty years.
+
+2026-09-17  JVM-EV-240087  Roof age (Staff note, adjuster)
+  Declarations say the roof is from 2007, so it was over fifteen years old on the day. I need something that says what shape it was in before the wind, not after.
+
+2026-09-18  JVM-EV-240092  Repair estimate, 32 lines (Estimate, Tarnbeck Roofing)  [filed under: Repair estimate or invoice. Verified]
+  Estimate TR-611, Tarnbeck Roofing, dated 2026-09-18. Rear slope, wind damage of September 14.
+  1. Set up ladders and roof jacks: $140
+  2. Edge protection, rear: $120
+  3. Drop cloths, two bedrooms: $25
+  4. Remove tarp and battens: $40
+  5. Strip loose shingles, 1.4 squares: $98
+  6. Pull nails, make boards clean: $65
+  7. Deck boards, nothing priced: condition as in my report for your last claim here, no change: $0
+  8. Ice barrier, not needed on this slope: $0
+  9. Felt, 2 rolls: $74
+  10. Fit felt: $85
+  11. Starter strip, 20 feet: $32
+  12. Shingles, 1.6 squares with waste: $264
+  13. Lay shingles, 1.4 squares: $322
+  14. Weave into sound shingles, left end: $60
+  15. Weave into sound shingles, right end: $60
+  16. Hand seal, cool weather: $38
+  17. Ridge caps, all sound, no charge: $0
+  18. Vent pipe collar, sound, no charge: $0
+  19. Fan outlet flap, not from the wind, no charge here: $0
+  20. Rear gutter, being cleaned by the gutter people: $0
+  21. Check gutter brackets: $0
+  22. Magnet sweep of lawn for nails: $25
+  23. Protect flower bed by the wall: $15
+  24. Load and remove waste: $70
+  25. Dump fee: $55
+  26. Fuel and travel: $30
+  27. Permit, not needed under two squares: $0
+  28. Second pair of hands, half a day: $160
+  29. Final clean: $35
+  30. Photos after the work: $0
+  31. Two-year workmanship warranty: $0
+  32. Shingle match, same maker, shade may differ: $0
+  Total: $1,813
+
+2026-09-18  JVM-EV-240093  Color (Message from the customer)
+  Will the new ones match? The homeowners association is fussy. Their letter says any roof work has to be the same shade.
+
+2026-09-19  JVM-EV-240098  Call back (Staff note, adjuster)
+  Called at 9:20 AM. Left a message about the shade. That's for when the claim is decided.
+
+2026-09-19  JVM-EV-240099  Gutter check (Report or record, Ashlarne Gutters)
+  Asked by the owner to look at the rear gutter while the roofers were there. Fixed and level. Grit from the shingles cleaned out. No damage.
+
+2026-09-19  JVM-EV-240100  Invoice AG-204 (Invoice, Ashlarne Gutters)
+  Invoice AG-204, Ashlarne Gutters, dated 2026-09-19. Owner is paying this one.
+  1. Check and clean rear gutter: $80
+  Total: $80
+
+2026-09-20  JVM-EV-240102  The dish (Message from the customer)
+  The cable company came to look at the dish and says it's fine, it never moved. Ignore what I said on the phone about that.
+
+2026-09-21  JVM-EV-240103  Mail (Staff note, service rep)
+  Homeowners association letter came in. It sets out the shade rule. Put with the general letters.
+
+2026-09-21  JVM-EV-240104  Neighbor's trampoline (Message from the customer)
+  The neighbor's trampoline ended up against our fence. No marks on the fence, and they've taken it back. Mentioning it so nobody thinks it hit the roof.
+
+2026-09-21  JVM-EV-240105  Attic again, 3 pictures (Photos, written up, policyholder)
+  Three pictures of the buckets in the attic after Saturday's rain. All dry. The date is written on a card in each.
+
+2026-09-22  JVM-EV-240107  Call about timing (Call note, service rep)
+  Customer asked if they can let the roofers start. Told them the adjuster will say. They're away from October 3 to 6.
+
+2026-09-22  JVM-EV-240108  Availability (Message, Tarnbeck Roofing)
+  We can hold October 7 for this job until the end of the month. After that it goes to the next person on the list.
+
+2026-09-22  JVM-EV-240109  Certificate of insurance (Report or record, Tarnbeck Roofing)
+  Shows that Tarnbeck Roofing carries general liability coverage and workers' compensation until March. Sent because the owner asked for it.
+
+2026-09-23  JVM-EV-240116  Weather (Staff note, adjuster)
+  Checked the town's wind readings for the night of September 13 to 14. Gusts over 50 from two until four in the morning. Fits what they heard.
+
+2026-09-24  JVM-EV-240118  Tarp noise (Message from the customer)
+  The tarp flaps at night but it's holding. Nothing has come in.

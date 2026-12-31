@@ -1,0 +1,49 @@
+RB-7912. For you to read. Your assistants read the database, not this page.
+
+Reported: The storm opened the roof and rain brought down the hall ceiling.
+Where: Hall ceiling
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74217. 71 Copper Kettle Lane, Alder Fork, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Copperline Interiors (ceiling and drying)
+- partner: Saddle Creek Home Assist (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-30  JVM-EV-270001  Message from the customer
+  The hall ceiling came down in the night. The storm must have got in somewhere above it.
+
+2026-11-02  JVM-EV-270018  Written record of a photo
+  Roof above that side of the house, from a ladder. Two shingles missing near the gutter.
+
+2026-11-02  JVM-EV-270033  Written record of a photo
+  Hall ceiling down over about six feet. The wood above is dark. White crust around one pipe joint.
+
+2026-11-03  JVM-EV-270041  Estimate CI-91 (Copperline Interiors)
+  Estimate CI-91 from Copperline Interiors, dated 2026-11-03. Replace hall ceiling, 60 sq ft: $890.00. Repair two joist ends: $640.00. Total: $1,530.00.
+
+2026-11-04  JVM-EV-270055  Adjuster file note
+  There's a bathroom between the roof and the hall.
+
+2026-11-05  JVM-EV-270071  Message from the customer
+  The bathroom floor is dry, so the water must have run down inside the wall.
+
+2026-11-06  JVM-EV-270093  Report from Copperline Interiors
+  Drying log. Wettest beside the bath pipes, drier toward the outside wall. Nothing wet in the attic. There's a new clamp on one pipe, not ours.
+
+2026-11-06  JVM-EV-270097  Adjuster file note  [the desk side may not read this]
+  The attic is dry but the ceiling below it isn't. Who fitted the clamp?
+
+2026-11-07  JVM-EV-270108  Message from the customer
+  Can the drying fans be left on overnight?
+
+2026-11-09  JVM-EV-270112  Message from the customer
+  The clamp was the plumber, when the bath was slow to drain. I'll send you the bathroom bills.
+
+2026-11-12  JVM-EV-270153  Invoice ML-609 (Marsh Lane Plumbing)
+  Invoice ML-609 from Marsh Lane Plumbing, dated 2026-10-12. Joint under the bath has been dripping for some weeks. Clamp fitted for now, joint needs replacing. Call-out and clamp: $145.00. Total: $145.00.
+
+2026-11-13  JVM-EV-270162  Message from the partner (Saddle Creek Home Assist)
+  The policyholder asked us how long a decision usually takes.

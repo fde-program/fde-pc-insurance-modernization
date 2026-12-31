@@ -1,0 +1,59 @@
+RB-8016. For you to read. Your assistant reads the data files, not this page.
+
+Reported: The car behind rolled into me at a stop sign.
+Where: Orchard Street and 2nd
+Loss date on the form: 2026-09-29. Received: 2026-09-29.
+Policy number on the form: JVM-PA-77169. 88 Heron Wake Close, Sorrel Flats, WA
+Claim type picked: Car: two cars. Code from the partner bridge or form: AUTO03.
+Typed answers: who was driving: policyholder; who else was in the car: nobody else; anyone hurt: no; police attended: no; cars involved: 2.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+- other driver: Penn Oakhollow (drove the car behind)
+- contractor: Marbeck Auto Body (body shop)
+
+How it was filed:
+- 2026-09-29 13:20  accepted. Filed on the customer form
+
+On file, 8 papers, in the order they arrived:
+
+2026-09-29  JVM-EV-240132  What happened (Message from the customer)  [filed under: Our driver's statement. Verified]
+  I'd stopped at the sign on Orchard Street, about half past ten. There was nothing in front of me. The car behind rolled into the back of mine, at walking speed. I was alone in the car. Neither of us was hurt.
+
+2026-09-29  JVM-EV-240133  Details swapped at the roadside (Report or record, policyholder)  [filed under: Other driver's name and phone, Other car's plate, Other driver's insurer and policy number. Verified]
+  Penn Oakhollow, phone 555-0109. Black sedan, plate SYN-QI-6112, VIN SYNQ46112IOQ00001. Insurer: Thornmere Casualty, policy TC-58273.
+
+2026-09-29  JVM-EV-240134  Photos of both cars, 8 pictures (Photos, written up, policyholder)  [filed under: Photos, Photos of the other car. Verified]
+  Sent by the policyholder. September 29.
+  1. Rear bumper, dent on the right
+  2. Rear bumper, close
+  3. Tailgate, fine
+  4. My plate, SYN-II-4038
+  5. Black sedan, front, plate holder bent
+  6. Black sedan, plate SYN-QI-6112
+  7. The stop sign
+  8. Left rear door, old scuff, not from today
+
+2026-10-01  JVM-EV-240138  State collision report, copy (Report or record, policyholder)  [filed under: Police report. Verified]
+  Copy of the report sent in on October 1. Two vehicles. Injuries: none.
+
+2026-10-01  JVM-EV-240139  Repair estimate, 8 lines (Estimate, Marbeck Auto Body)  [filed under: Repair estimate or invoice, Where the car can be inspected before repair. Verified]
+  Estimate MA-540, Marbeck Auto Body, dated 2026-10-01. Rear right. Car is at our shop.
+  1. Rear bumper cover: $350
+  2. Paint bumper: $320
+  3. Materials: $120
+  4. Labor, body, 4 hours: $296
+  5. Labor, paint, 3 hours: $222
+  6. Sensor test: $45
+  7. Left rear door, old scuff, not priced: $0
+  8. Waste: $15
+  Total: $1,368
+
+2026-10-02  JVM-EV-240142  Message from the other driver (Message from the other driver, Penn Oakhollow)
+  Yes, I rolled into the back of them. Sorry again. Nobody was hurt.
+
+2026-10-03  JVM-EV-240151  The scuff (Message from the customer)
+  The scuff on the left door is from a shopping cart last year. I'm not claiming for it.
+
+2026-10-05  JVM-EV-240163  Letter from the other insurer (Letter from another insurer, Thornmere Casualty)
+  We insure Penn Oakhollow under TC-58273, in force on September 29, 2026. Our driver accepts that they rolled forward.

@@ -1,0 +1,87 @@
+RB-8007. For you to read. Your assistant reads the data files, not this page.
+
+Reported: Another car ran into the side of mine as I was going through a green light.
+Where: Quarry Road and Mill Street
+Loss date on the form: 2026-10-02. Received: 2026-10-03.
+Policy number on the form: JVM-PA-77104. 26 Fieldfare Way, Tamsin Ridge, OR
+Claim type picked: Car: two cars. Code from the partner bridge or form: AUTO03.
+Typed answers: who was driving: policyholder; who else was in the car: Wyn, age 12; anyone hurt: no; police attended: no; cars involved: 2.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+- other driver: Rune Vasterby (drove the other car)
+- contractor: Torrenfield Collision (body shop)
+- witness: Ode Larchmont (waiting to cross)
+
+How it was filed:
+- 2026-10-03 09:00  accepted. Filed on the customer form
+
+On file, 13 papers, in the order they arrived:
+
+2026-10-03  JVM-EV-240145  What happened (Message from the customer)  [filed under: Our driver's statement. Verified]
+  Friday, about twenty past five. My light was green. I was halfway over when a silver car came from the left and hit my rear door. We both pulled over. I had my partner's kid Wyn in the back, on the other side. Everyone got out and said they were fine.
+
+2026-10-03  JVM-EV-240146  First call (Call note, service rep)
+  Read the questions through with the customer. Anyone hurt: no. Police: called the non-emergency line, nobody was sent. Car drives but the rear door won't open.
+
+2026-10-03  JVM-EV-240147  Details swapped at the roadside (Report or record, policyholder)  [filed under: Other driver's name and phone, Other car's plate, Other driver's insurer and policy number. Verified]
+  Other driver: Rune Vasterby, phone 555-0143. Silver sedan, plate SYN-IQ-2208, VIN SYNQ42208IOQ00001. Insurer: Thornmere Casualty, policy TC-55810.
+
+2026-10-03  JVM-EV-240148  Photos of both cars, 12 pictures (Photos, written up, policyholder)  [filed under: Photos, Photos of the other car. Verified]
+  Sent by the policyholder. Taken at the roadside, October 2.
+  1. My car, left rear door pushed in
+  2. Left rear door, close
+  3. Left rear wheel arch, scraped
+  4. My car from the front, no damage
+  5. My car from the right, no damage
+  6. My plate, SYN-QO-4417
+  7. Silver sedan, front, bumper split
+  8. Silver sedan, right headlight broken
+  9. Silver sedan, plate SYN-IQ-2208
+  10. The intersection, looking the way I came
+  11. The light, green for my side
+  12. Glass on the road
+
+2026-10-04  JVM-EV-240154  State crash report, copy (Report or record, policyholder)  [filed under: Police report. Verified]
+  Copy of the report sent to the Oregon DMV on October 4. Two vehicles, two drivers. Damage over $2,500: yes. Injuries: none reported.
+
+2026-10-05  JVM-EV-240158  Message from the other driver (Message from the other driver, Rune Vasterby)
+  The low sun was right in my eyes. I thought my light was still yellow. I've told my insurance.
+
+2026-10-05  JVM-EV-240159  Witness, by email (Report or record, Ode Larchmont)
+  I was waiting to cross Mill Street. The blue hatchback had a green light. The silver one didn't slow down.
+
+2026-10-06  JVM-EV-240166  Repair estimate, 16 lines (Estimate, Torrenfield Collision)  [filed under: Repair estimate or invoice, Where the car can be inspected before repair. Verified]
+  Estimate TC-2044, Torrenfield Collision, dated 2026-10-06. Left rear. Priced from the pictures and a first look. The car can be seen at our yard on the day it's booked in.
+  1. Rear door shell: $640
+  2. Door trim, move over: $95
+  3. Door glass, sound: $0
+  4. Door hinges: $88
+  5. Wheel arch, repair: $420
+  6. Rear wheel, scraped, refinish: $130
+  7. Wheel alignment check: $95
+  8. Paint door: $380
+  9. Paint arch and blend: $410
+  10. Materials: $220
+  11. Labor, body, 11 hours: $814
+  12. Labor, paint, 7 hours: $518
+  13. Parking sensor, test: $45
+  14. Scan before and after: $120
+  15. Waste: $20
+  16. Wash: $0
+  Total: $3,995
+
+2026-10-06  JVM-EV-240167  Car on Thursday (Message from the customer)
+  Can the body shop look at it on Friday and not Thursday? I'm driving Wyn back to the clinic on Thursday morning. The neck's still stiff and they want another look.
+
+2026-10-06  JVM-EV-240168  Body shop (Staff note, service rep)
+  Moved the body shop visit to Friday.
+
+2026-10-08  JVM-EV-240182  Letter from the other insurer (Letter from another insurer, Thornmere Casualty)
+  We insure Rune Vasterby under policy TC-55810, in force on October 2, 2026. We've opened a file. Please send your estimate when you have it.
+
+2026-10-09  JVM-EV-240189  Car seat (Message from the customer)
+  Wyn is twelve, so there was no child seat to replace.
+
+2026-10-09  JVM-EV-240190  Estimate (Staff note, adjuster)
+  Left rear only. Matches the pictures and the customer's account.

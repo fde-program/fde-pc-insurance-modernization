@@ -1,0 +1,39 @@
+RB-7918. For you to read. Your assistants read the database, not this page.
+
+Reported: A tree came down on the front of the house and broke the roof.
+Where: Front of the roof
+Loss date: 2026-10-29. Received: 2026-11-02.
+Policy JVM-HO-74291. 52 Whistle Creek Road, Alder Fork, OR
+
+Who is on this claim:
+- contractor: Penhallow Carpentry (roof)
+- policyholder (the customer, who filed the report)
+
+On file, in the order it arrived:
+
+2026-11-02  STORM-118-P88  Photo sent with the claim
+  Picture: data/photos/STORM-118-P88.jpg
+
+2026-11-03  JVM-EV-270043  Message from the customer
+  That's my house the morning after. I took the picture from the front path.
+
+2026-11-05  JVM-EV-270069  Estimate PC-644 (Penhallow Carpentry)
+  Estimate PC-644 from Penhallow Carpentry, dated 2026-11-05. Priced from the picture we were sent, not from a visit. Rebuild front roof corner and porch edge: $8,900.00. Remove tree: $750.00. Total: $9,650.00.
+
+2026-11-06  JVM-EV-270099  Adjuster file note
+  We've been to this house. There was a claim for the siding in 2024.
+
+2026-11-09  JVM-EV-270113  Message from the customer
+  The tree has been taken away, and there's a cover on the roof, so there isn't much to see now.
+
+2026-11-10  JVM-EV-270131  Adjuster file note  [the desk side may not read this]
+  Has any building work been done on this house? Don't agree a visit time by phone until the file has been looked at.
+
+Older claims on this policy:
+
+JVM-CL-248003, 2024-06-27, Windstorm, Front elevation. Wind pulled two siding boards off beside the front door. Approved: Wind damage confirmed by inspection; payable under dwelling. Paid $240.00.
+  Inspection: two boards off beside the front door, rest of the house in good order.
+  Picture: data/photos/CLAIM-248003-P93.jpg
+
+Repair records for this home:
+- 2024-08-14  Front siding boards refixed (Penhallow Carpentry)

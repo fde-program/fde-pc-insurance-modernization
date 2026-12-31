@@ -1,0 +1,85 @@
+RB-8008. For you to read. Your assistant reads the data files, not this page.
+
+Reported: I was hit from behind while I was waiting at a red light.
+Where: Weir Street, at the bridge light
+Loss date on the form: 2026-09-22. Received: 2026-09-22.
+Policy number on the form: JVM-PA-77118. 70 Grey Saddle Row, Ambergate, PA
+Claim type picked: Car: two cars. Code from the partner bridge or form: AUTO03.
+Typed answers: who was driving: policyholder; who else was in the car: nobody else; anyone hurt: no; police attended: yes; cars involved: 2.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+- other driver: Marsh Tollivane (drove the car behind)
+- contractor: Oxwillow Collision Center (body shop)
+
+How it was filed:
+- 2026-09-22 10:15  accepted. Filed on the customer form
+
+On file, 12 papers, in the order they arrived:
+
+2026-09-22  JVM-EV-240110  What happened (Message from the customer)  [filed under: Our driver's statement. Verified]
+  Ten past eight this morning, stopped at the bridge light behind a van. The car behind didn't stop. It was a real shove. The other driver was very sorry about it.
+
+2026-09-22  JVM-EV-240111  Details swapped at the roadside (Report or record, policyholder)  [filed under: Other driver's name and phone, Other car's plate, Other driver's insurer and policy number. Verified]
+  Marsh Tollivane, phone 555-0117. Red compact, plate SYN-QI-3371, VIN SYNQ43371IOQ00001. Insurer: Palewater Casualty, policy PW-20931.
+
+2026-09-22  JVM-EV-240112  Photos of both cars, 11 pictures (Photos, written up, policyholder)  [filed under: Photos, Photos of the other car. Verified]
+  Sent by the policyholder. Taken on the shoulder, September 22.
+  1. Back of my car, bumper pushed in
+  2. Tailgate, dent under the handle
+  3. Left rear light, cracked
+  4. Rear bumper, close
+  5. My plate, SYN-OI-9052
+  6. Red compact, hood bent up
+  7. Red compact, front bumper
+  8. Red compact, plate SYN-QI-3371
+  9. Weir Street, looking back
+  10. The bridge light
+  11. My car, whole, from the side
+
+2026-09-22  JVM-EV-240113  First call (Call note, service rep)
+  Nobody hurt. Car is safe to drive. Booked the body shop for the 24th.
+
+2026-09-23  JVM-EV-240117  Officer's exchange sheet 26-4471 (Report or record, Ambergate Police Department)  [filed under: Police report. Verified]
+  Arrived 8:31 AM. Unit 1: red compact. Unit 2: SUV. Both on the shoulder on arrival. Unit 1 struck Unit 2 from the rear. No injuries. No other vehicle involved, both drivers say. Both driven away. Road wet.
+
+2026-09-24  JVM-EV-240119  Repair estimate, 19 lines (Estimate, Oxwillow Collision Center)  [filed under: Repair estimate or invoice, Where the car can be inspected before repair. Verified]
+  Estimate OX-7713, Oxwillow Collision Center, dated 2026-09-24. Rear and front. Car is with us.
+  1. Rear bumper cover: $390
+  2. Rear bumper beam: $240
+  3. Tailgate, repair: $460
+  4. Left rear light: $185
+  5. Trailer hitch, bent, replace: $210
+  6. Rear sensor, 2: $160
+  7. Paint bumper and tailgate: $620
+  8. Front bumper cover, cracked lower left, white paint on it, as on our July sheet: $370
+  9. Front grille clip, broken: $28
+  10. Paint front bumper: $310
+  11. Materials: $240
+  12. Labor, body, 14 hours: $1,036
+  13. Labor, paint, 8 hours: $592
+  14. Scan before and after: $120
+  15. Frame check, straight: $95
+  16. Alignment, fine: $0
+  17. Old stone chips on hood, not priced: $0
+  18. Waste: $20
+  19. Wash: $0
+  Total: $5,076
+
+2026-09-24  JVM-EV-240120  Message from the other driver (Message from the other driver, Marsh Tollivane)
+  My foot slipped off the brake on the wet. I hit the SUV once. I take the blame for it.
+
+2026-09-25  JVM-EV-240122  Rental (Message from the customer)
+  The body shop has lent me a car, so I don't need one from you.
+
+2026-09-25  JVM-EV-240123  Rental (Staff note, service rep)
+  Noted. No rental needed.
+
+2026-09-26  JVM-EV-240125  Dog crate (Message from the customer)
+  The dog crate in the back is fine. The dog wasn't in the car.
+
+2026-09-26  JVM-EV-240126  Parts (Report or record, Oxwillow Collision Center)
+  Tailgate can be repaired. Bumper covers are in stock.
+
+2026-09-28  JVM-EV-240131  Letter from the other insurer (Letter from another insurer, Palewater Casualty)
+  Marsh Tollivane's policy PW-20931 was in force on September 22, 2026. Please send your estimate and pictures.

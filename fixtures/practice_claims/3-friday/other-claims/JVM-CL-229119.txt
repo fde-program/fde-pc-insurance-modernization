@@ -1,0 +1,13 @@
+JVM-CL-229119. Fire. Closed, paid.
+
+Policy JVM-HO-76139. Loss date 2022-07-02. Opened 2022-07-02.
+A grill scorched the back deck.
+
+On file:
+
+2022-07-06  JVM-EV-245012  Repair estimate (Estimate, Osmerby Roofing)
+  Estimate OS-12, Osmerby Roofing, dated 2022-07-06. Back deck boards.
+  1. Replace deck boards, 6: $390
+  2. Labor: $280
+  3. Railing, repair: $940
+  Total: $1,610

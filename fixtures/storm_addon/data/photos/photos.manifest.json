@@ -1,0 +1,126 @@
+{
+ "note": "Across both storm packs, some photos are real and some are made up. The other files say what was sent, by whom and when.",
+ "photos": [
+  {
+   "photo": "STORM-106-P84",
+   "claim_submission": "RB-7906",
+   "file": "STORM-106-P84.jpg",
+   "comes_with": "report",
+   "title": "Photo sent with the claim",
+   "sent_by": "policyholder",
+   "dated": "2026-10-30",
+   "arrives_on": "2026-10-30"
+  },
+  {
+   "photo": "STORM-116-P85",
+   "claim_submission": "RB-7916",
+   "file": "STORM-116-P85.jpg",
+   "comes_with": "report",
+   "title": "Photo sent with the claim",
+   "sent_by": "policyholder",
+   "dated": "2026-10-30",
+   "arrives_on": "2026-10-30"
+  },
+  {
+   "photo": "STORM-102-P86",
+   "claim_submission": "RB-7902",
+   "file": "STORM-102-P86.jpg",
+   "comes_with": "report",
+   "title": "Photo sent with the claim",
+   "sent_by": "policyholder",
+   "dated": "2026-10-30",
+   "arrives_on": "2026-10-30"
+  },
+  {
+   "photo": "STORM-109-P87",
+   "claim_submission": "RB-7909",
+   "file": "STORM-109-P87.jpg",
+   "comes_with": "later",
+   "title": "Photo sent with the claim",
+   "sent_by": "policyholder",
+   "dated": "2026-11-01",
+   "arrives_on": "2026-11-01"
+  },
+  {
+   "photo": "STORM-118-P88",
+   "claim_submission": "RB-7918",
+   "file": "STORM-118-P88.jpg",
+   "comes_with": "report",
+   "title": "Photo sent with the claim",
+   "sent_by": "policyholder",
+   "dated": "2026-10-30",
+   "arrives_on": "2026-11-02"
+  },
+  {
+   "photo": "STORM-102-P89",
+   "claim_submission": "RB-7902",
+   "file": "STORM-102-P89.jpg",
+   "comes_with": "later",
+   "title": "Photo sent with the claim",
+   "sent_by": "Castleway Siding",
+   "dated": "2026-11-06",
+   "arrives_on": "2026-11-09"
+  },
+  {
+   "photo": "STORM-116-P90",
+   "claim_submission": "RB-7916",
+   "file": "STORM-116-P90.jpg",
+   "comes_with": "later",
+   "title": "Photo sent with the claim",
+   "sent_by": "policyholder",
+   "dated": "2026-11-12",
+   "arrives_on": "2026-11-12"
+  },
+  {
+   "photo": "STORM-123-P91",
+   "claim_submission": "RB-7923",
+   "file": "STORM-123-P91.jpg",
+   "comes_with": "later",
+   "title": "Photo sent with the claim",
+   "sent_by": "policyholder",
+   "dated": "2026-11-16",
+   "arrives_on": "2026-11-16"
+  },
+  {
+   "photo": "CLAIM-258001-P92",
+   "claim_submission": "JVM-CL-258001",
+   "file": "CLAIM-258001-P92.jpg",
+   "comes_with": "older claim",
+   "title": "Photo from the inspection",
+   "sent_by": "adjuster",
+   "dated": "2025-05-20",
+   "arrives_on": "2025-05-20"
+  },
+  {
+   "photo": "CLAIM-248003-P93",
+   "claim_submission": "JVM-CL-248003",
+   "file": "CLAIM-248003-P93.jpg",
+   "comes_with": "older claim",
+   "title": "Front of the house, taken after the repair",
+   "sent_by": "adjuster",
+   "dated": "2024-08-16",
+   "arrives_on": "2024-08-16"
+  },
+  {
+   "photo": "CLAIM-238002-P94",
+   "claim_submission": "JVM-CL-238002",
+   "file": "CLAIM-238002-P94.jpg",
+   "comes_with": "older claim",
+   "title": "Front of the house, taken at the inspection",
+   "sent_by": "adjuster",
+   "dated": "2023-11-06",
+   "arrives_on": "2023-11-06"
+  },
+  {
+   "photo": "STORM-102-P95",
+   "claim_submission": "RB-7902",
+   "file": "STORM-102-P95.jpg",
+   "comes_with": "reply",
+   "title": "Photo sent with the claim",
+   "sent_by": "Castleway Siding",
+   "dated": "2026-11-05",
+   "arrives_on": "2026-11-20",
+   "reply": "R-03"
+  }
+ ]
+}
