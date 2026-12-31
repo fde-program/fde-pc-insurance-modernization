@@ -10,13 +10,14 @@
 │   ├── static/          # Local design tokens, application CSS, progressive JS
 │   ├── templates/       # Role-aware Jinja workbench
 │   ├── auth.py          # Actor, CSRF, and permission enforcement
+│   ├── claims_book.py   # Adds the claims book to the seed, and writes its policy documents
 │   ├── db.py            # SQLite schema and transaction helper
 │   ├── domain.py        # Roles, permissions, statuses, transition rules
 │   ├── main.py          # FastAPI application factory
 │   ├── repositories.py  # Joined reads, operations posture, transactional write facade
 │   └── seed.py          # Deterministic mixed-generation seed
 ├── docs/                # Architecture, security, operations, handoff, ADRs
-├── fixtures/            # Polaris extracts, FNOL v1 surge traffic, policy documents, company guidelines, each week's claims
+├── fixtures/            # Polaris extracts, FNOL v1 surge traffic, policy documents, company guidelines, the claims book, each week's claims
 ├── graph/               # Neo4j on your own computer
 ├── handoff/             # Producer evidence contract plus payments-compatible projection
 ├── scripts/             # Reset, pressure, mirror import, outbox dispatch, docs checks

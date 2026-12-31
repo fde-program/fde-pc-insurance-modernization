@@ -7,5 +7,5 @@ if __name__ == "__main__":
     # not preserved, and the dispatch ledger restarts with the seeded history.
     settings.database_path.unlink(missing_ok=True)
     settings.outbox_ledger_path.unlink(missing_ok=True)
-    seed_database(settings.database_path, force=True)
+    seed_database(settings.database_path, force=True, book=settings.claims_book)
     print(f"Reset local database at {settings.database_path}")

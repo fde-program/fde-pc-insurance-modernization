@@ -41,7 +41,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         if active_settings.seed_on_start:
-            seed_database(active_settings.database_path)
+            seed_database(active_settings.database_path, book=active_settings.claims_book)
         yield
 
     app = FastAPI(
