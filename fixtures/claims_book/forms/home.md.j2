@@ -48,16 +48,16 @@
 - JV-HO {{ policy.state }} AM ({{ term.form }}) {{ state }} Amendatory Endorsement
 {% for key in term.endorsements %}
 - {{ wording.endorsements[key].name }}
-{% endfor %}
-{% if "water_backup" in term.endorsements %}
+{% if key == "water_backup" %}
   - Water backup limit: {{ policy.water_backup_limit|money }}
-{% endif %}
-{% if "flood" in term.endorsements %}
+{% elif key == "flood" %}
   - Flood limit, buildings: {{ policy.flood.building|money }}
   - Flood limit, personal property: {{ policy.flood.contents|money }}
-{% endif %}
+{% elif key == "scheduled_property" %}
 {% for item in policy.scheduled_items or [] %}
   - Scheduled item: {{ item.name }}, {{ item.amount|money }}
+{% endfor %}
+{% endif %}
 {% endfor %}
 
 **Annual premium:** {{ term.premium|money }}
