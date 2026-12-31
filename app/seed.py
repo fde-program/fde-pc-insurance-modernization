@@ -13,6 +13,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from app.claims_book import add_book
 from app.config import FIXTURES_DIR
 from app.db import initialize, transaction
 
@@ -288,7 +289,11 @@ TABLES_IN_DELETE_ORDER = (
 )
 
 
-def seed_database(path: Path, *, force: bool = False) -> None:
+def seed_database(path: Path, *, force: bool = False, book: bool = False) -> None:
+    """Make a fresh database. A database that already has this seed is left as it is.
+
+    `book` adds the claims book: about 2,000 more claims, with their policies and papers.
+    """
     initialize(path)
     with transaction(path) as connection:
         existing = connection.execute(
@@ -485,3 +490,5 @@ def seed_database(path: Path, *, force: bool = False) -> None:
             "INSERT OR REPLACE INTO app_meta(key, value) VALUES ('seed_version', ?)",
             (SEED_VERSION,),
         )
+        if book:
+            add_book(connection)

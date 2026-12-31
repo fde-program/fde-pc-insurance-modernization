@@ -83,13 +83,15 @@ Declarations pages and policy wording, as plain-text Markdown, are in [fixtures/
 
 Juniper Vale's own claims guidelines and bulletins are in [fixtures/company_guidelines](fixtures/company_guidelines/README.md). They are for staff, and each one says who may read it. The app does not read them yet either.
 
+Policies in the claims book have documents too. `uv run python -m scripts.claims_book folder` writes them to `.local/policy_folder`.
+
 ## Files for each week
 
-Nothing here loads by itself. Each folder has a README with the commands to load it, and each load only adds to your database.
+Apart from the claims book, nothing here loads by itself. Each folder has a README with the commands to load it, and each load only adds to your database.
 
 | Week | Files |
 | --- | --- |
-| 1 | The app and its seed data |
+| 1 | The app and its seed data, with [the claims book](fixtures/claims_book/README.md): 400 open claims, 1,600 decided ones and the policies behind them |
 | 2 | [Policy documents](fixtures/policy_documents/README.md) and [company guidelines](fixtures/company_guidelines/README.md) |
 | 3 | [Practice claims](fixtures/practice_claims/README.md) and the paper lists that go with them |
 | 4 | [The storm claims](fixtures/claims_set/README.md), [more storm files to test with](fixtures/storm_addon/README.md), [the storm tools](tools/storm/README.md), and the papers in `fixtures/company_guidelines/week-4/` |
@@ -114,7 +116,7 @@ sqlite3 .local/loss-desk.db '.tables'
 sqlite3 -header -column .local/loss-desk.db 'select claim_number,status,legacy_case_ref from claims;'
 ```
 
-Reset it at any time with `uv run python -m scripts.reset_db`.
+Reset it at any time with `uv run python -m scripts.reset_db`. A database you made before the claims book was here keeps working as it is. To add the book to it without losing anything, run `uv run python -m scripts.claims_book load`.
 
 ## Tests and checks
 
