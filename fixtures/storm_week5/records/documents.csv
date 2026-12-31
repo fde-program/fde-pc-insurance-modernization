@@ -1,0 +1,27 @@
+document_id,kind,title,about,ref
+JVM-EV-280001,customer message,Message from the customer,storm claim,RB-7931
+JVM-EV-280002,customer message,Message from the customer,storm claim,RB-7933
+JVM-EV-280003,photo record,Written record of a photo,storm claim,RB-7935
+JVM-EV-280004,photo record,Written record of a photo,storm claim,RB-7933
+JVM-EV-280005,photo record,Written record of a photo,storm claim,RB-7931
+JVM-EV-280006,photo record,Written record of a photo,storm claim,RB-7934
+JVM-EV-280007,customer message,Message from the customer,storm claim,RB-7932
+JVM-EV-280008,photo record,Written record of a photo,storm claim,RB-7936
+JVM-EV-280009,customer message,Message from the customer,storm claim,RB-7935
+JVM-EV-280010,photo record,Written record of a photo,storm claim,RB-7931
+JVM-EV-280011,adjuster note,Adjuster file note,storm claim,RB-7934
+JVM-EV-280012,photo record,Written record of a photo,storm claim,RB-7932
+JVM-EV-280013,invoice,Invoice TH-1188,storm claim,RB-7932
+JVM-EV-280014,adjuster note,Adjuster file note,storm claim,RB-7936
+JVM-EV-280015,adjuster note,Adjuster file note,storm claim,RB-7931
+JVM-EV-280016,adjuster note,Adjuster file note,storm claim,RB-7933
+JVM-EV-280017,estimate,Estimate TH-1866,storm claim,RB-7935
+JVM-EV-280018,estimate,Estimate QU-1811,storm claim,RB-7931
+JVM-EV-280019,customer message,Message from the customer,storm claim,RB-7934
+JVM-EV-280020,estimate,Estimate SA-1790,storm claim,RB-7933
+JVM-EV-280021,receipt,Receipt R-18840,storm claim,RB-7934
+JVM-EV-280022,estimate,Estimate AL-1893,storm claim,RB-7936
+JVM-EV-280023,adjuster note,Adjuster file note,storm claim,RB-7935
+JVM-EV-280024,estimate,Estimate AL-1902,storm claim,RB-7932
+JVM-EV-280025,estimate,Estimate FG-512,storm claim,RB-7934
+JVM-EV-279001,estimate,Repair estimate,claim,JVM-CL-258901

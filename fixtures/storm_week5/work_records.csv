@@ -1,0 +1,6 @@
+work_id,policy_number,done_on,kind,contractor,batch_id,follows
+WR-9001,JVM-HO-74557,2019-03-19,New roof,Aldermoor Roofing,SH-3900,
+WR-9002,JVM-HO-74514,2020-06-30,New roof,Aldermoor Roofing,SH-4417R,
+WR-9003,JVM-HO-74501,2021-04-20,Rear slope reshingled,Quillan Restoration,,
+WR-9004,JVM-HO-74526,2021-09-02,New roof,Sallowfield Exteriors,SH-5138,
+WR-9005,JVM-HO-74557,2022-05-27,Garage roof section replaced,Aldermoor Roofing,SH-5138,
