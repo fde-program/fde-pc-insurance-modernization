@@ -16,10 +16,12 @@
 │   ├── repositories.py  # Joined reads, operations posture, transactional write facade
 │   └── seed.py          # Deterministic mixed-generation seed
 ├── docs/                # Architecture, security, operations, handoff, ADRs
-├── fixtures/            # Recorded Polaris extracts and FNOL v1 surge traffic
+├── fixtures/            # Polaris extracts, FNOL v1 surge traffic, policy documents, company guidelines, each week's claims
+├── graph/               # Neo4j on your own computer
 ├── handoff/             # Producer evidence contract plus payments-compatible projection
 ├── scripts/             # Reset, pressure, mirror import, outbox dispatch, docs checks
 ├── tests/               # Journey, security, fixture, page, seam, legacy-contract, handoff tests
+├── tools/storm/         # Photo masking, local storage, a job runner and the adjuster report
 ├── training/evaluation/ # Retrieval evaluation cases
 ├── pyproject.toml       # Runtime and validation dependencies
 └── run.py               # Loopback development entry point
