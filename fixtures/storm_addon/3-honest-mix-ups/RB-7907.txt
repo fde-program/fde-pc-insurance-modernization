@@ -1,0 +1,25 @@
+RB-7907. For you to read. Your assistants read the database, not this page.
+
+Reported: Porch roof lifted at the corner and leaking.
+Where: Front porch roof
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74185. 33 Tidewell Avenue, Halden Cove, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Thistlewick Home Repair (porch)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-02  JVM-EV-270029  Written record of a photo
+  A white canopy on two posts over a red front door. The left corner is raised about a hand's width. Grey brick wall.
+
+2026-11-03  JVM-EV-270048  Estimate E-214 (Thistlewick Home Repair)
+  Estimate E-214 from Thistlewick Home Repair, dated 2026-11-03. Refix porch roof at left corner and reflash: $890.00. Total: $890.00.
+
+2026-11-04  JVM-EV-270064  Message from the partner (Harbor Road Agency)
+  Our form was slow to go through on the 30th, so we told the policyholder it might not have reached you.
+
+2026-11-05  JVM-EV-270068  Message from the customer
+  There's only the one thing wrong, the bit over the front door.

@@ -1,0 +1,37 @@
+RB-7921. For you to read. Your assistants read the database, not this page.
+
+Reported: A branch broke the dining room window.
+Where: Dining room window
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74322. 18 Pewter Hollow Road, Coppervale, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Pellbrook Glazing (window)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-05  JVM-EV-270076  Estimate PG-144 (Pellbrook Glazing)
+  Estimate PG-144 from Pellbrook Glazing, dated 2026-11-05. Replace one pane, dining room, garden side: $620.00. Total: $620.00.
+
+2026-11-12  JVM-EV-270151  Message from the customer
+  Here you go, this is the window.
+
+2026-11-12  JVM-EV-270154  Written record of a photo
+  A bay window beside a front door, seen from the street. Tape across one pane, nothing broken.
+
+2026-11-13  JVM-EV-270158  Message from the customer
+  We'd taped the front ones the day before, just in case.
+
+2026-11-13  JVM-EV-270159  Adjuster file note
+  A reply with a photo came in on the 12th.
+
+2026-11-16  JVM-EV-270169  Message from the partner (Harbor Road Agency)
+  Happy to pass on a message to the policyholder if it helps.
+
+Status in the app: EVIDENCE_REQUIRED
+
+What has happened so far:
+- 2026-11-10  request sent, policyholder: Please send a daylight photo of the dining room window.
+- 2026-11-12  reply received, policyholder (see JVM-EV-270151)

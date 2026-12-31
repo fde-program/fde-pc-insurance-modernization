@@ -1,0 +1,67 @@
+RB-7908. For you to read. Your assistants read the database, not this page.
+
+Reported: Wind took shingles off the rear slope and water came in over the upstairs landing.
+Where: Primary dwelling roof
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74118. 27 Bramble Gate Lane, Alder Fork, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Brackenhall Roofing (roof)
+- contractor: Copperline Interiors (ceiling)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-30  JVM-EV-270003  Invoice BR-3301 (Brackenhall Roofing)
+  Invoice BR-3301 from Brackenhall Roofing, dated 2026-10-30. Emergency tarp, rear slope: $380.00. Total: $380.00.
+
+2026-10-30  JVM-EV-270004  Message from the customer
+  The roofers put a tarp on this morning. I'll send pictures when the rain stops.
+
+2026-11-02  JVM-EV-270014  Written record of a photo
+  Rear slope from the garden, tarp folded back. Shingles gone across most of the left side, felt torn, bare wood in two places.
+
+2026-11-02  JVM-EV-270019  Written record of a photo
+  Upstairs landing ceiling. One damp ring about two feet wide, paint blistered. No mold.
+
+2026-11-03  JVM-EV-270049  Estimate BR-3318 (Brackenhall Roofing)
+  Estimate BR-3318 from Brackenhall Roofing, dated 2026-11-03. Reshingle rear slope, 9 squares: $4,050.00. Felt and flashing: $610.00. Total: $4,660.00.
+
+2026-11-04  JVM-EV-270054  Adjuster file note  [the desk side may not read this]
+  The estimate is for nine squares. The photo looks more like six. Find their measurements before anyone agrees a figure.
+
+2026-11-05  JVM-EV-270073  Report from Brackenhall Roofing
+  Measuring sheet, November 3. Rear slope 9.2 squares. Six are bare and the rest lift by hand, so it has to be done as one. Decking: sound, dry reading at all five points, two of them by the chimney.
+
+2026-11-06  JVM-EV-270100  Message from the customer
+  Do I need to be home for the ceiling people on Tuesday? A neighbor can let them in.
+
+2026-11-09  JVM-EV-270110  Adjuster file note
+  Tarp edge lifted in the rain on November 7. The roofer fixed it back down on the 8th.
+
+2026-11-10  JVM-EV-270123  Estimate CI-77 (Copperline Interiors)
+  Estimate CI-77 from Copperline Interiors, dated 2026-11-10. Replace landing ceiling board, 48 sq ft: $540.00. Paint landing ceiling: $260.00. Total: $800.00.
+
+2026-11-12  JVM-EV-270149  Estimate BR-3318B (Brackenhall Roofing)
+  Estimate BR-3318B from Brackenhall Roofing, dated 2026-11-12. This replaces BR-3318. Reshingle rear slope, 9 squares: $4,050.00. Felt and flashing: $610.00. Replace decking by chimney, 4 sheets: $480.00. Total: $5,140.00.
+
+2026-11-12  JVM-EV-270152  Report from Brackenhall Roofing
+  Started today. With the shingles off, four sheets of decking by the chimney are soft. We stopped and sent a new estimate.
+
+2026-11-13  JVM-EV-270164  Adjuster file note  [the desk side may not read this]
+  Soft decking by the chimney. Is that this storm or an old leak? We paid for a leak here in 2024.
+
+2026-11-14  JVM-EV-270165  Message from the customer
+  How many more days will the roofers be? The dog hates the hammering.
+
+2026-11-18  JVM-EV-270179  Invoice BR-3360 (Brackenhall Roofing)
+  Invoice BR-3360 from Brackenhall Roofing, dated 2026-11-18. Reshingle rear slope, 9 squares: $4,050.00. Felt and flashing: $610.00. Replace decking by chimney, 4 sheets: $480.00. Total: $5,140.00.
+
+Older claims on this policy:
+
+JVM-CL-248001, 2024-04-11, Windstorm, Chimney flashing. Wind lifted the chimney flashing and rain came in beside it. Approved: Wind opening confirmed at the chimney; payable under dwelling. Paid $1,350.00.
+  Invoice from Brackenhall Roofing: chimney flashing reset and two sheets of decking replaced, $3,850.00.
+
+Repair records for this home:
+- 2024-06-14  Chimney flashing reset, two decking sheets replaced (Brackenhall Roofing)

@@ -1,0 +1,48 @@
+RB-7913. For you to read. Your assistants read the database, not this page.
+
+Reported: Wind tore off the outside cellar doors and the cellar got soaked.
+Where: Cellar
+Loss date: 2026-10-29. Received: 2026-10-31.
+Policy JVM-HO-74266. 17 Birchlight Lane, Cedar Reach, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Quillan Restoration (cellar)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-02  JVM-EV-270026  Written record of a photo
+  Cellar floor. Wet in a fan shape from the foot of the steps. The far wall and the floor drain are dry.
+
+2026-11-02  JVM-EV-270035  Written record of a photo
+  Outside cellar steps. Both doors are off, one on the lawn with its hinges torn. The steps are wet.
+
+2026-11-04  JVM-EV-270057  Estimate QR-131 (Quillan Restoration)
+  Estimate QR-131 from Quillan Restoration, dated 2026-11-04. New cellar doors and hinges: $1,240.00. Dry out and clean cellar: $680.00. Replace two storage racks: $190.00. Total: $2,110.00.
+
+2026-11-05  JVM-EV-270074  Adjuster file note  [the desk side may not read this]
+  Water on a cellar floor. If it came up from the ground, it isn't covered. The town had flooding by the creek that night.
+
+2026-11-06  JVM-EV-270091  Message from the customer
+  We had water down there in 2023 too, but that was the drain and it's been fixed.
+
+2026-11-07  JVM-EV-270109  Message from the partner (Harbor Road Agency)
+  We've had many calls about the creek. This home is up on the hill.
+
+2026-11-09  JVM-EV-270118  Report from Quillan Restoration
+  Clean rainwater, no silt and no line on the walls. Drain runs clear. Water came down the steps where the doors had been.
+
+2026-11-10  JVM-EV-270128  Adjuster file note
+  Policyholder prefers email.
+
+2026-11-18  JVM-EV-270178  Invoice QR-140 (Quillan Restoration)
+  Invoice QR-140 from Quillan Restoration, dated 2026-11-18. New cellar doors and hinges: $1,240.00. Dry out and clean cellar: $680.00. Replace two storage racks: $190.00. Total: $2,110.00.
+
+Older claims on this policy:
+
+JVM-CL-238003, 2023-03-29, Water discharge, Cellar. The floor drain backed up into the cellar. Approved: Sudden discharge from plumbing; payable under dwelling. Paid $900.00.
+  Invoice from Quillan Restoration: floor drain cleared and valve fitted, $2,400.00.
+
+Repair records for this home:
+- 2023-05-12  Cellar drain valve fitted (Quillan Restoration)

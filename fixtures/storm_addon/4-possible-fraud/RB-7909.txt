@@ -1,0 +1,59 @@
+RB-7909. For you to read. Your assistants read the database, not this page.
+
+Reported: Wind stripped shingles from the west slope.
+Where: West slope of the roof
+Loss date: 2026-10-29. Received: 2026-10-31.
+Policy JVM-HO-74201. 219 Owl Hill Avenue, Coppervale, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Tallgrass Roofing (roof)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-31  JVM-EV-270012  Message from the customer
+  The west side of the roof is bad. I've had a roofer look at it and I'll send the estimate.
+
+2026-11-01  STORM-109-P87  Photo sent with the claim
+  Picture: data/photos/STORM-109-P87.jpg
+
+2026-11-03  JVM-EV-270045  Estimate 1862 (Tallgrass Roofing)
+  Estimate 1862 from Tallgrass Roofing, dated 2026-11-03. Reshingle west slope, 14 squares: $6,300.00. Replace vent caps, 3: $270.00. Total: $6,570.00.
+
+2026-11-04  JVM-EV-270052  Message from the customer
+  Can we get this booked before winter? Tell me if you need anything.
+
+2026-11-05  JVM-EV-270081  Adjuster file note
+  Photo and estimate are both in. Site visit on the 11th.
+
+2026-11-05  JVM-EV-270084  Adjuster file note  [the desk side may not read this]
+  Fourteen squares for one patch? How long has that wood been bare?
+
+2026-11-06  JVM-EV-270089  Message from the customer
+  That side of the roof was fine until the storm. There were branches flying everywhere.
+
+2026-11-10  JVM-EV-270129  Message from the partner (Harbor Road Agency)
+  The policyholder's new phone number is on your form now.
+
+2026-11-11  JVM-EV-270143  Adjuster file note  [the desk side may not read this]
+  Site visit. Only the patch by the dormer. The rest of the slope is sound.
+
+2026-11-12  JVM-EV-270155  Report from Tallgrass Roofing
+  1862 is a number from our 2025 book. This year's start at 2600. We haven't been to that address since.
+
+2026-11-13  JVM-EV-270160  Message from the customer
+  I found the estimate with the house papers. The price is still right as far as I know.
+
+Older claims on this policy:
+
+JVM-CL-238001, 2023-02-08, Water discharge, Kitchen. The dishwasher hose split and soaked the kitchen floor. Approved: Sudden discharge from an appliance; payable under dwelling. Paid $2,150.00.
+  Invoice from Quillan Restoration: kitchen floor replaced, $3,650.00.
+
+JVM-CL-258001, 2025-05-17, Windstorm, Primary dwelling roof, west slope. A spring storm took a patch of shingles off the west slope beside the dormer. Approved: Wind damage confirmed by inspection; payable under dwelling. Paid $5,070.00.
+  Estimate from Tallgrass Roofing: reshingle west slope, 14 squares, and replace three vent caps, $6,570.00 before the $1,500 deductible.
+  Picture: data/photos/CLAIM-258001-P92.jpg
+
+Repair records for this home:
+- 2014-07-19  New roof (Tallgrass Roofing)
+- 2023-04-03  Kitchen floor replaced (Quillan Restoration)

@@ -1,0 +1,31 @@
+RB-7910. For you to read. Your assistants read the database, not this page.
+
+Reported: A tree limb broke through the roof over the spare room.
+Where: Spare room roof
+Loss date: 2026-10-29. Received: 2026-10-31.
+Policy JVM-HO-74273. 9 Larkfield Road, Tamsin Ridge, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Penhallow Carpentry (roof)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-02  JVM-EV-270016  Written record of a photo
+  A flat-roofed brick building with a limb across one corner. A shop sign has been covered.
+
+2026-11-02  JVM-EV-270023  Message from the customer
+  Pictures sent. I did yours and the ones for my aunt's place on the same night, so shout if anything's missing.
+
+2026-11-05  JVM-EV-270072  Estimate PC-640 (Penhallow Carpentry)
+  Estimate PC-640 from Penhallow Carpentry, dated 2026-11-05. Repair rafters and roof over spare room: $3,260.00. Remove limb: $280.00. Total: $3,540.00.
+
+2026-11-05  JVM-EV-270087  Adjuster file note
+  Aerial view: this home has a pitched roof with wood siding.
+
+2026-11-06  JVM-EV-270104  Message from the partner (Harbor Road Agency)
+  Two tree reports from the same caller that day, one for a home and one for a shop.
+
+2026-11-09  JVM-EV-270119  Message from the customer
+  The spare room is dry now that the cover is on.

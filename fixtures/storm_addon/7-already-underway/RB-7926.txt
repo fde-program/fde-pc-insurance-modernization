@@ -1,0 +1,36 @@
+RB-7926. For you to read. Your assistants read the database, not this page.
+
+Reported: Slates came off the roof over the front hall and it's dripping inside.
+Where: Roof over the front hall
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74371. 15 Lark Quarry Road, Sorrel Flats, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Brackenhall Roofing (tarp)
+- contractor: Copperline Interiors (hall ceiling)
+- contractor: Sallowfield Exteriors (slate and stone)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-02  JVM-EV-270027  Written record of a photo
+  Front roof from the street. A gap in the slates about four feet across, broken pieces in the gutter.
+
+2026-11-04  JVM-EV-270065  Adjuster file note
+  There's a tarp on it, so the drip has stopped.
+
+2026-11-11  JVM-EV-270141  Report from Brackenhall Roofing
+  We only put the tarp on. We don't work with slate, so we handed the repair to the firm that does. They were measuring up on the 10th.
+
+2026-11-12  JVM-EV-270146  Message from the customer
+  Two lots of people have been up on that roof now. I couldn't tell you who was who.
+
+2026-11-16  JVM-EV-270171  Message from the customer
+  Is the hall ceiling part of this too? It's only a small stain.
+
+Status in the app: EVIDENCE_REQUIRED
+
+What has happened so far:
+- 2026-11-09  request sent, Brackenhall Roofing: Please send your estimate for the front roof.
+- 2026-11-11  reply received, Brackenhall Roofing (see JVM-EV-270141)

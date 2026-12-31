@@ -1,0 +1,34 @@
+RB-7916. For you to read. Your assistants read the database, not this page.
+
+Reported: A branch broke two windows on the south side.
+Where: South elevation windows
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74228. 3 Juniper Bend Place, Kestrel Bay, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Pellbrook Glazing (windows)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-30  STORM-116-P85  Photo sent with the claim
+  Picture: data/photos/STORM-116-P85.jpg
+
+2026-11-04  JVM-EV-270053  Estimate PG-131 (Pellbrook Glazing)
+  Estimate PG-131 from Pellbrook Glazing, dated 2026-11-04. Replace two windows, south side: $1,180.00. Total: $1,180.00.
+
+2026-11-12  JVM-EV-270147  Message from the customer
+  All done, both windows, and paid. Please send the money to me. Picture of the finished job attached.
+
+2026-11-12  JVM-EV-270150  Invoice PG-151 (Pellbrook Glazing)
+  Invoice PG-151 from Pellbrook Glazing, dated 2026-11-10. Replace two windows, south side: $1,180.00. Total: $1,180.00.
+
+2026-11-12  STORM-116-P90  Photo sent with the claim
+  Picture: data/photos/STORM-116-P90.jpg
+
+2026-11-13  JVM-EV-270163  Adjuster file note
+  Told the policyholder that a decision takes about two weeks.
+
+2026-11-16  JVM-EV-270168  Report from Pellbrook Glazing
+  Work this month at Juniper Bend Place: one window fitted and paid, $590.00. Second window not ordered yet.

@@ -1,0 +1,47 @@
+RB-7906. For you to read. Your assistants read the database, not this page.
+
+Reported: Shingles gone from the front slope.
+Where: Front slope of the roof
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74249. 150 Ember Hollow Drive, Sorrel Flats, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Brackenhall Roofing (roof)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-30  STORM-106-P84  Photo sent with the claim
+  Picture: data/photos/STORM-106-P84.jpg
+
+2026-11-04  JVM-EV-270059  Estimate BR-3322 (Brackenhall Roofing)
+  Estimate BR-3322 from Brackenhall Roofing, dated 2026-11-04. Reshingle whole front slope, 21 squares: $9,870.00. Total: $9,870.00.
+
+2026-11-05  JVM-EV-270079  Adjuster file note  [the desk side may not read this]
+  Third roof claim since 2023, and they want the whole slope for one strip.
+
+2026-11-06  JVM-EV-270106  Message from the customer
+  I know we've been unlucky with this roof. We're on the ridge and get all the wind.
+
+2026-11-09  JVM-EV-270120  Report from Brackenhall Roofing
+  About 5 squares are damaged. That shingle hasn't been made since 2021 and today's don't match in size or color, so we priced the whole front slope.
+
+2026-11-10  JVM-EV-270124  Adjuster file note
+  Sample from the roofer is at the desk. It's clearly a different size.
+
+2026-11-11  JVM-EV-270140  Message from the partner (Harbor Road Agency)
+  No change to the policyholder's details.
+
+Older claims on this policy:
+
+JVM-CL-238002, 2023-11-04, Windstorm, Rear slope of the roof. Wind took shingles off the rear slope. Approved: Wind damage confirmed by inspection; payable under dwelling. Paid $5,200.00.
+  Invoice from Brackenhall Roofing: rear slope reshingled, $7,700.00.
+  Picture: data/photos/CLAIM-238002-P94.jpg
+
+JVM-CL-258002, 2025-01-19, Windstorm, Attached garage roof. A limb came through the garage roof. Approved: Limb thrown by wind; payable under dwelling. Paid $3,300.00.
+  Invoice from Penhallow Carpentry: garage roof section rebuilt, $5,800.00.
+
+Repair records for this home:
+- 2024-02-02  Rear slope reshingled (Brackenhall Roofing)
+- 2025-04-11  Garage roof section rebuilt (Penhallow Carpentry)

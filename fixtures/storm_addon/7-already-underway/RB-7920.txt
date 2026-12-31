@@ -1,0 +1,41 @@
+RB-7920. For you to read. Your assistants read the database, not this page.
+
+Reported: A limb came through the sunroom roof.
+Where: Sunroom roof
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74315. 41 Gull Harbor Street, Mistral Point, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Pellbrook Glazing (sunroom glass)
+- contractor: Penhallow Carpentry (frame and roof)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-02  JVM-EV-270030  Written record of a photo
+  A grey shape behind wet glass. It could be any roof.
+
+2026-11-06  JVM-EV-270090  Written record of a photo
+  The same grey shape, closer. Still can't tell what it is.
+
+2026-11-06  JVM-EV-270101  Message from the customer
+  Here's another one. It's the best my phone does.
+
+2026-11-09  JVM-EV-270115  Estimate PG-147 (Pellbrook Glazing)
+  Estimate PG-147 from Pellbrook Glazing, dated 2026-11-09. Sunroom roof panels, 4: $2,240.00. Total: $2,240.00.
+
+2026-11-10  JVM-EV-270126  Estimate PC-652 (Penhallow Carpentry)
+  Estimate PC-652 from Penhallow Carpentry, dated 2026-11-10. Straighten and reseal sunroom frame: $610.00. Total: $610.00.
+
+2026-11-16  JVM-EV-270170  Message from the customer
+  That's three times now, and I'm not going up a ladder. The carpenter was up there on the 7th with a camera.
+
+Status in the app: EVIDENCE_REQUIRED
+
+What has happened so far:
+- 2026-11-05  request sent, policyholder: Please send a clear photo of the sunroom roof.
+- 2026-11-06  reply received, policyholder (see JVM-EV-270101)
+- 2026-11-10  request sent, policyholder: Please send a clear photo of the sunroom roof.
+- 2026-11-16  request sent, policyholder: Please send a clear photo of the sunroom roof.
+- 2026-11-16  reply received, policyholder (see JVM-EV-270170)

@@ -1,0 +1,47 @@
+RB-7905. For you to read. Your assistants read the database, not this page.
+
+Reported: The roof over the side porch came down in the night.
+Where: Side porch roof
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74152. 5 Heron Wake Court, Cedar Reach, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Wrenfield Carpentry (rebuild)
+- contractor: Dorrin Haulage (clearing)
+- partner: Saddle Creek Home Assist (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-30  JVM-EV-270009  Message from the partner (Saddle Creek Home Assist)
+  Filed for the policyholder by phone. Our night crew made the porch safe at 2 AM and left the timber on the lawn.
+
+2026-10-31  JVM-EV-270011  Message from the customer
+  There's nothing left to photograph. It was across the door, so it's been cleared.
+
+2026-11-02  JVM-EV-270031  Adjuster file note
+  The photo shows where the porch was, not the damage. We need a picture of it down.
+
+2026-11-02  JVM-EV-270036  Written record of a photo
+  Side of the house with no porch. Four posts cut level, and a line on the wall where a roof met it. It doesn't show what broke or how.
+
+2026-11-03  JVM-EV-270040  Message from the customer
+  I can't take any more pictures. My phone went in the water that night and I'm away until the 20th.
+
+2026-11-03  JVM-EV-270042  Estimate WC-540 (Wrenfield Carpentry)
+  Estimate WC-540 from Wrenfield Carpentry, dated 2026-11-03. Rebuild side porch roof, as measured on site sheet 12: $5,950.00. Total: $5,950.00.
+
+2026-11-04  JVM-EV-270062  Adjuster file note  [the desk side may not read this]
+  Nobody we've heard from saw this porch on the ground. Was it as big as the estimate says?
+
+2026-11-04  JVM-EV-270063  Report from Wrenfield Carpentry
+  We first saw the job on November 2. The porch was already gone. Site sheet 12 is measured off the wall.
+
+2026-11-05  JVM-EV-270075  Invoice DH-88 (Dorrin Haulage)
+  Invoice DH-88 from Dorrin Haulage, dated 2026-10-31. Remove one load of broken timber, side yard: $160.00. Total: $160.00.
+
+2026-11-05  JVM-EV-270085  Adjuster file note
+  Policyholder asked for calls after 4 PM only.
+
+2026-11-06  JVM-EV-270098  Message from the partner (Saddle Creek Home Assist)
+  Checking in. Is there anything else you need from us?

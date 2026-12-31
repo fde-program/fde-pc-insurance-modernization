@@ -1,0 +1,43 @@
+RB-7901. For you to read. Your assistants read the database, not this page.
+
+Reported: The front window wall blew in and we couldn't stay in the house.
+Where: Living room window wall
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74254. 88 Grey Saddle Way, Larchmere Hollow, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Pellbrook Glazing (windows)
+- partner: Saddle Creek Home Assist (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-30  JVM-EV-270002  Message from the customer
+  The living room is open to the street. We'll keep the bills for somewhere to stay.
+
+2026-10-30  JVM-EV-270006  Invoice PG-126 (Pellbrook Glazing)
+  Invoice PG-126 from Pellbrook Glazing, dated 2026-10-30. Board up living room opening, 9 AM: $260.00. Total: $260.00.
+
+2026-11-02  JVM-EV-270021  Written record of a photo
+  Living room from the street. The big window is gone and boards cover the opening.
+
+2026-11-03  JVM-EV-270047  Estimate PG-133 (Pellbrook Glazing)
+  Estimate PG-133 from Pellbrook Glazing, dated 2026-11-03. Replace living room window wall: $4,380.00. Total: $4,380.00.
+
+2026-11-04  JVM-EV-270051  Message from the customer
+  Sorry it's noisy when you ring. My parents are over for the week.
+
+2026-11-06  JVM-EV-270107  Report from Pellbrook Glazing
+  Work log. November 3 to 6: let in at 7 each morning. Heating on, kitchen in use. We kept the hall clear for the family.
+
+2026-11-10  JVM-EV-270125  Invoice QI-2204 (Quarry Inn)
+  Invoice QI-2204 from Quarry Inn, dated 2026-11-09. Two guests, one room. Reserved October 14. Room, October 30 to November 8, 9 nights: $1,395.00. Total: $1,395.00.
+
+2026-11-10  JVM-EV-270134  Message from the customer
+  Here's the bill for where we stayed while the house was open.
+
+2026-11-11  JVM-EV-270142  Adjuster file note  [the desk side may not read this]
+  Boards went up the same morning. Why nine nights?
+
+2026-11-12  JVM-EV-270156  Adjuster file note
+  The window wall is in and looks good.

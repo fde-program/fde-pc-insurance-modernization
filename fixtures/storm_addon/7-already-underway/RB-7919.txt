@@ -1,0 +1,31 @@
+RB-7919. For you to read. Your assistants read the database, not this page.
+
+Reported: Wind tore the screen door off the back porch and bent the frame.
+Where: Back porch door
+Loss date: 2026-10-29. Received: 2026-10-31.
+Policy JVM-HO-74302. 6 Candlewick Lane, Cedar Reach, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Wrenfield Carpentry (door)
+- partner: Saddle Creek Home Assist (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-31  JVM-EV-270013  Message from the customer
+  The screen door ended up in the neighbor's hedge. I've leaned it by the shed.
+
+2026-11-03  JVM-EV-270038  Written record of a photo
+  The back of a house at night. Flash on the glass, nothing to make out.
+
+2026-11-06  JVM-EV-270105  Estimate WC-561 (Wrenfield Carpentry)
+  Estimate WC-561 from Wrenfield Carpentry, dated 2026-11-06. Replace screen door and frame: $640.00. Total: $640.00.
+
+2026-11-17  JVM-EV-270172  Message from the customer
+  I'm back home tonight. I'll take the picture when it's light.
+
+Status in the app: EVIDENCE_REQUIRED
+
+What has happened so far:
+- 2026-11-10  request sent, policyholder: Please send a daylight photo of the back porch door.
+- 2026-11-18  request sent, policyholder: Please send a daylight photo of the back porch door.

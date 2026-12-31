@@ -1,0 +1,42 @@
+{
+ "1-clean-files": [
+  "RB-7903",
+  "RB-7908"
+ ],
+ "2-something-is-missing": [
+  "RB-7905",
+  "RB-7911",
+  "RB-7914"
+ ],
+ "3-honest-mix-ups": [
+  "RB-7902",
+  "RB-7907",
+  "RB-7915"
+ ],
+ "4-possible-fraud": [
+  "RB-7909",
+  "RB-7912",
+  "RB-7916",
+  "RB-7918"
+ ],
+ "5-looks-wrong-but-fine": [
+  "RB-7904",
+  "RB-7906"
+ ],
+ "6-mixed-no-labels": [
+  "RB-7901",
+  "RB-7910",
+  "RB-7913",
+  "RB-7917"
+ ],
+ "7-already-underway": [
+  "RB-7919",
+  "RB-7920",
+  "RB-7921",
+  "RB-7922",
+  "RB-7923",
+  "RB-7924",
+  "RB-7925",
+  "RB-7926"
+ ]
+}

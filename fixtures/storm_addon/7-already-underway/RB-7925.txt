@@ -1,0 +1,30 @@
+RB-7925. For you to read. Your assistants read the database, not this page.
+
+Reported: The storm pulled a length of gutter and the downspout off the front.
+Where: Front gutter
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74363. 52 Tidemark Road, Kestrel Bay, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Rowan Eaves and Gutters (gutter)
+- partner: Saddle Creek Home Assist (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-02  JVM-EV-270022  Written record of a photo
+  Front of the house. Ten feet of gutter hanging, downspout on the ground.
+
+2026-11-05  JVM-EV-270070  Estimate RE-421 (Rowan Eaves and Gutters)
+  Estimate RE-421 from Rowan Eaves and Gutters, dated 2026-11-05. Refit front gutter, 10 ft: $580.00. New downspout: $190.00. Total: $770.00.
+
+2026-11-10  JVM-EV-270130  Message from the customer
+  Thank you, everyone's been very helpful.
+
+2026-11-17  JVM-EV-270173  Message from the customer
+  No rush at all, we're away until the 22nd.
+
+Status in the app: READY_DECISION
+
+What has happened so far:
+- 2026-11-11  file ready: Photo and estimate are in. Waiting for the adjuster's decision.

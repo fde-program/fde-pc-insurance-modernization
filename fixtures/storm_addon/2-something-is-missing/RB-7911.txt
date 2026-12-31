@@ -1,0 +1,37 @@
+RB-7911. For you to read. Your assistants read the database, not this page.
+
+Reported: Rain came in through the broken window in the back bedroom.
+Where: Back bedroom window
+Loss date: 2026-10-29. Received: 2026-10-31.
+Policy JVM-HO-74146. 112 Lantern Pine Drive, Tamsin Ridge, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Pellbrook Glazing (window)
+- partner: Saddle Creek Home Assist (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-31  JVM-EV-270010  Message from the customer
+  Three pictures sent with the form. I was half asleep when I named them, so ignore the names.
+
+2026-11-02  JVM-EV-270015  Written record of a photo
+  Sent as bathroom.jpg. A small room with green striped wallpaper. The lower pane is out, there's glass on the sill and the wall below is wet.
+
+2026-11-02  JVM-EV-270028  Written record of a photo
+  Sent as front.jpg. The house from the street. No damage to be seen.
+
+2026-11-02  JVM-EV-270037  Written record of a photo
+  Sent as kitchen.jpg. A window over a sink, closed and dry. Nothing broken.
+
+2026-11-03  JVM-EV-270046  Adjuster file note
+  The report is for the back bedroom. None of the pictures is named for it.
+
+2026-11-04  JVM-EV-270058  Estimate PG-118 (Pellbrook Glazing)
+  Estimate PG-118 from Pellbrook Glazing, dated 2026-11-04. Replace lower pane and cord: $310.00. Make good wall under window: $240.00. Total: $550.00.
+
+2026-11-05  JVM-EV-270082  Message from the partner (Saddle Creek Home Assist)
+  The policyholder rang to ask if you have everything you need.
+
+2026-11-05  JVM-EV-270083  Message from the customer
+  The wallpaper in the back bedroom is coming away now. It's the old green stripe, so we'll never match it.

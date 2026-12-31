@@ -1,0 +1,32 @@
+RB-7923. For you to read. Your assistants read the database, not this page.
+
+Reported: The wind took a strip of shingles off the front of the roof.
+Where: Front slope of the roof
+Loss date: 2026-10-29. Received: 2026-10-31.
+Policy JVM-HO-74346. 230 Old Orchard Way, Fernwick, OR
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Tallgrass Roofing (roof)
+- partner: Harbor Road Agency (filed the report)
+
+On file, in the order it arrived:
+
+2026-11-10  JVM-EV-270133  Estimate 2655 (Tallgrass Roofing)
+  Estimate 2655 from Tallgrass Roofing, dated 2026-11-10. Reshingle strip, front slope, 4 squares: $1,880.00. Total: $1,880.00.
+
+2026-11-16  JVM-EV-270166  Message from the customer
+  Picture attached at last. I haven't looked at what else is in it.
+
+2026-11-16  STORM-123-P91  Photo sent with the claim
+  Picture: data/photos/STORM-123-P91.jpg
+
+2026-11-17  JVM-EV-270176  Message from the partner (Harbor Road Agency)
+  The policyholder asks if the picture came through.
+
+Status in the app: UNDER_REVIEW
+
+What has happened so far:
+- 2026-11-12  request sent, policyholder: Please send a daylight photo of the front of the roof.
+- 2026-11-16  reply received, policyholder (see JVM-EV-270166)
+- 2026-11-16  photo waiting: Nobody has checked this photo for personal details yet. (see STORM-123-P91)

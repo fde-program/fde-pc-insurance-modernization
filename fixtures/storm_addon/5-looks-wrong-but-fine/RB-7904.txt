@@ -1,0 +1,60 @@
+RB-7904. For you to read. Your assistants read the database, not this page.
+
+Reported: The gutter and board along the back of the house came down.
+Where: Rear gutter and fascia
+Loss date: 2026-10-29. Received: 2026-10-30.
+Policy JVM-HO-74236. 46 Moss Harbor Road, Mistral Point, WA
+
+Who is on this claim:
+- policyholder (the customer)
+- contractor: Rowan Eaves and Gutters (gutter)
+- partner: Saddle Creek Home Assist (filed the report)
+
+On file, in the order it arrived:
+
+2026-10-30  JVM-EV-270007  Message from the customer
+  The whole back gutter is on the patio.
+
+2026-11-02  JVM-EV-270017  Written record of a photo
+  Back of the house. The gutter is on the patio in two pieces. The board behind it has split. Clean, pale wood at the break.
+
+2026-11-04  JVM-EV-270050  Estimate RE-415 (Rowan Eaves and Gutters)
+  Estimate RE-415 from Rowan Eaves and Gutters, dated 2026-11-04. New rear gutter, 38 ft: $1,140.00. Replace rear fascia board: $720.00. Total: $1,860.00.
+
+2026-11-05  JVM-EV-270077  Invoice RE-398 (Rowan Eaves and Gutters)
+  Invoice RE-398 from Rowan Eaves and Gutters, dated 2026-10-26. Call-out, rear gutter: $95.00. Total: $95.00.
+
+2026-11-06  JVM-EV-270096  Adjuster file note  [the desk side may not read this]
+  Someone was out to that gutter three days before the storm. Was it already coming off?
+
+2026-11-06  JVM-EV-270103  Message from the customer
+  The October bill is the yearly clean. They come every fall.
+
+2026-11-09  JVM-EV-270111  Report from Rowan Eaves and Gutters
+  Visit record for RE-398, October 26. Cleaned rear gutter, tightened two brackets. Gutter straight and sound when we left. Picture attached.
+
+2026-11-09  JVM-EV-270114  Written record of a photo
+  From the gutter firm, dated October 26. The rear gutter, straight and full length, with a bucket of leaves below.
+
+2026-11-10  JVM-EV-270132  Message from the partner (Saddle Creek Home Assist)
+  The policyholder will be at work on weekdays until 5.
+
+2026-11-11  JVM-EV-270138  Adjuster file note  [the desk side may not read this]
+  We turned down a claim here in 2024 because the back board was rotten. Is this the same board?
+
+2026-11-12  JVM-EV-270157  Message from the customer
+  Is it all right to let them put the new one up before the rain next week?
+
+2026-11-17  JVM-EV-270174  Invoice RE-430 (Rowan Eaves and Gutters)
+  Invoice RE-430 from Rowan Eaves and Gutters, dated 2026-11-17. New rear gutter, 38 ft: $1,140.00. Replace rear fascia board: $720.00. Total: $1,860.00.
+
+2026-11-17  JVM-EV-270175  Message from the customer
+  It's up and it looks smart. Thank you for being quick.
+
+Older claims on this policy:
+
+JVM-CL-248002, 2024-05-22, Windstorm, Rear gutter and fascia. The rear gutter pulled away in wind. Denied: Rotten fascia board, not wind, let the gutter go; wear and rot are excluded. Paid $0.00.
+  Inspection: rear fascia board rotten along most of its length. Screws pulled out of soft wood.
+
+Repair records for this home:
+- 2024-08-09  Rear gutter and fascia replaced (Rowan Eaves and Gutters)
