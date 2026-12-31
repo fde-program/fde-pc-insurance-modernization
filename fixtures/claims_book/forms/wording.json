@@ -1,0 +1,78 @@
+{
+  "note": "Synthetic training document. Juniper Vale Mutual is a fictional insurer, and every name, address, amount and clause below is invented. Nothing here reflects a real insurer, a real person or any state's actual requirements.",
+  "states": {
+    "OR": "Oregon",
+    "WA": "Washington",
+    "PA": "Pennsylvania"
+  },
+  "home_forms": {
+    "07/19": {
+      "form": "JV-HO 3 (07/19) Homeowners Special Form",
+      "seepage": "Continuous or repeated seepage or leakage of water or steam over a period of weeks, months or years from within a plumbing, heating or air conditioning system or a household appliance.",
+      "notice": "as soon as reasonably possible",
+      "sue": "within one year after the date of loss",
+      "matching": "We do not pay to replace undamaged material to match repaired or replaced material.",
+      "roof": "Roof surfaces are settled at replacement cost."
+    },
+    "01/24": {
+      "form": "JV-HO 3 (01/24) Homeowners Special Form",
+      "seepage": "Continuous or repeated seepage or leakage of water or steam that occurs over a period of 14 days or more from within a plumbing, heating or air conditioning system or a household appliance.",
+      "notice": "within 60 days after the loss",
+      "sue": "within two years after the date of loss",
+      "matching": "When repaired or replaced material does not reasonably match undamaged material on the same elevation, we pay to replace the undamaged material on that elevation only.",
+      "roof": "Roof surfaces more than 15 years old on the date of loss are settled at actual cash value."
+    }
+  },
+  "home_state_pages": {
+    "OR": [
+      "Cancellation for nonpayment of premium needs 10 days' written notice; any other cancellation after the first 60 days needs 30 days' written notice.",
+      "Wildfire smoke damage to the dwelling is covered under Coverage A when smoke from a fire within 25 miles enters the dwelling suddenly."
+    ],
+    "WA": [
+      "Cancellation for nonpayment of premium needs 10 days' written notice; any other cancellation after the first 60 days needs 45 days' written notice.",
+      "Earth movement remains excluded. Earthquake cover is available only by the separate JV-HO 54 endorsement."
+    ],
+    "PA": [
+      "Cancellation for nonpayment of premium needs 15 days' written notice; any other cancellation after the first 60 days needs 30 days' written notice.",
+      "Mine subsidence cover is not provided by this policy."
+    ]
+  },
+  "auto_state_pages": {
+    "PA": [
+      "The insured has selected the limited tort option shown on the declarations.",
+      "First-party medical benefits apply up to the limit shown on the declarations."
+    ],
+    "OR": [
+      "Personal injury protection applies up to the limit shown on the declarations."
+    ],
+    "WA": [
+      "Personal injury protection was offered and its selection or rejection is shown on the declarations."
+    ]
+  },
+  "endorsements": {
+    "water_backup": {
+      "name": "JV-HO 208 (01/24) Water Backup and Sump Discharge",
+      "text": "We pay up to the limit shown for direct physical loss caused by water that backs up through a sewer or drain, or overflows from a sump. A separate $1,000 deductible applies."
+    },
+    "scheduled_property": {
+      "name": "JV-HO 61 (01/24) Scheduled Personal Property",
+      "text": "Listed items are covered for the amount shown against direct physical loss, with no deductible."
+    },
+    "earthquake": {
+      "name": "JV-HO 54 (01/24) Earthquake",
+      "text": "We pay for direct physical loss caused by earthquake. A deductible of 10% of the Coverage A limit applies to each earthquake."
+    },
+    "home_business": {
+      "name": "JV-HO 42 (01/24) Permitted Incidental Occupancy",
+      "text": "Coverage B and Section II extend to the incidental business named in the schedule. Business property is covered up to $5,000."
+    },
+    "wind_hail_deductible": {
+      "name": "JV-HO 312 (01/24) Windstorm or Hail Deductible",
+      "text": "Loss caused by windstorm or hail is subject to the windstorm or hail deductible shown, in place of the all-perils deductible."
+    },
+    "flood": {
+      "name": "JV-HO 215 (01/24) Flood",
+      "text": "We pay up to the flood limits shown for direct physical loss to the dwelling, other structures and personal property caused by flood, surface water or the overflow of a river, stream or lake. Exclusion 2 does not apply to that loss. The flood deductible shown applies in place of the all-perils deductible. We do not pay for water that seeps through a basement wall or floor, or for land, fences or driveways."
+    }
+  }
+}
