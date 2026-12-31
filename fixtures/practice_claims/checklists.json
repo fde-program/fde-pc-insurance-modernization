@@ -1,0 +1,187 @@
+{
+ "Storm": [
+  {
+   "box": "statement",
+   "reads": "Customer's statement",
+   "when": "always"
+  },
+  {
+   "box": "photos",
+   "reads": "Photos of the damage",
+   "when": "always"
+  },
+  {
+   "box": "hail_marks",
+   "reads": "Photos of anything else the hail marked, if it was hail",
+   "when": "only if the typed answer 'storm cause' is hail"
+  },
+  {
+   "box": "tree_photos",
+   "reads": "Photos of the tree where it landed, if a tree came down",
+   "when": "only if the typed answer 'storm cause' is tree"
+  },
+  {
+   "box": "inside_photos",
+   "reads": "Photos of the rooms, if water came in",
+   "when": "only if the typed answer 'water inside' is yes"
+  },
+  {
+   "box": "estimate",
+   "reads": "Repair estimate or invoice",
+   "when": "always"
+  },
+  {
+   "box": "roof_report",
+   "reads": "Roof condition report, if the roof was over 15 years old",
+   "when": "only if the roof was over 15 years old on the day of the loss"
+  }
+ ],
+ "Water from a pipe or appliance": [
+  {
+   "box": "statement",
+   "reads": "Customer's statement",
+   "when": "always"
+  },
+  {
+   "box": "first_noticed",
+   "reads": "When it was first noticed",
+   "when": "always"
+  },
+  {
+   "box": "photos",
+   "reads": "Photos of the damage",
+   "when": "always"
+  },
+  {
+   "box": "plumber_report",
+   "reads": "Plumber's report on the cause",
+   "when": "always"
+  },
+  {
+   "box": "failed_part",
+   "reads": "The part that failed, kept",
+   "when": "always"
+  },
+  {
+   "box": "estimate",
+   "reads": "Repair estimate or invoice",
+   "when": "always"
+  }
+ ],
+ "Fire": [
+  {
+   "box": "statement",
+   "reads": "Customer's statement",
+   "when": "always"
+  },
+  {
+   "box": "fire_report",
+   "reads": "Fire department report",
+   "when": "always"
+  },
+  {
+   "box": "photos",
+   "reads": "Photos of the damage",
+   "when": "always"
+  },
+  {
+   "box": "estimate",
+   "reads": "Repair estimate or invoice",
+   "when": "always"
+  },
+  {
+   "box": "contents",
+   "reads": "List of damaged things",
+   "when": "always"
+  },
+  {
+   "box": "living_receipts",
+   "reads": "Receipts for living elsewhere, if they moved out",
+   "when": "only if the typed answer 'moved out' is yes"
+  }
+ ],
+ "Car: two cars": [
+  {
+   "box": "driver_statement",
+   "reads": "Our driver's statement",
+   "when": "always"
+  },
+  {
+   "box": "who_was_driving",
+   "reads": "Who was driving our car",
+   "when": "always"
+  },
+  {
+   "box": "who_else_was_in_the_car",
+   "reads": "Who else was in our car",
+   "when": "always"
+  },
+  {
+   "box": "other_driver",
+   "reads": "Other driver's name and phone",
+   "when": "always"
+  },
+  {
+   "box": "other_plate",
+   "reads": "Other car's plate",
+   "when": "always"
+  },
+  {
+   "box": "other_insurer",
+   "reads": "Other driver's insurer and policy number",
+   "when": "always"
+  },
+  {
+   "box": "anyone_hurt",
+   "reads": "Was anyone hurt?",
+   "when": "always"
+  },
+  {
+   "box": "police_or_state",
+   "reads": "Police report, or the state crash report if no officer came",
+   "when": "always"
+  },
+  {
+   "box": "photos",
+   "reads": "Photos of our car",
+   "when": "always"
+  },
+  {
+   "box": "photos_both",
+   "reads": "Photos of the other car, if it was still there",
+   "when": "not if the typed answer 'other car left' is yes"
+  },
+  {
+   "box": "estimate",
+   "reads": "Repair estimate",
+   "when": "always"
+  },
+  {
+   "box": "inspect_where",
+   "reads": "Where the car can be inspected before repair",
+   "when": "always"
+  }
+ ],
+ "Car: something else hit it": [
+  {
+   "box": "driver_statement",
+   "reads": "Customer's statement",
+   "when": "always"
+  },
+  {
+   "box": "photos",
+   "reads": "Photos of the car and what hit it",
+   "when": "always"
+  },
+  {
+   "box": "estimate",
+   "reads": "Repair estimate",
+   "when": "always"
+  },
+  {
+   "box": "inspect_where",
+   "reads": "Where the car can be inspected before repair",
+   "when": "always"
+  }
+ ]
+}

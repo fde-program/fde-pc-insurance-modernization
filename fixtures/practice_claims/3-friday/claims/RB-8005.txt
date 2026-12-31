@@ -1,0 +1,149 @@
+RB-8005. For you to read. Your assistant reads the data files, not this page.
+
+Reported: A hose on the washing machine burst in the downstairs suite and flooded the floor.
+Where: Downstairs suite, laundry corner
+Loss date on the form: 2026-08-19. Received: 2026-08-19.
+Policy number on the form: JVM-HO-76147. 52 Maple Weir Bend, Larchmere Hollow, OR
+Claim type picked: Water from a pipe or appliance. Code from the partner bridge or form: WATR02.
+Typed answers: first noticed: 2026-08-19, about 7 AM, while the machine was filling; moved out: no.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+- tenant: Tobin Wrayburn (rents the downstairs suite)
+- contractor: Orrinfield Plumbing (plumber)
+- contractor: Fenwillow Drying (drying)
+- contractor: Hollinsgate Restoration (floor and walls)
+
+How it was filed:
+- 2026-08-19 09:00  accepted. Filed on the customer form
+
+On file, 25 papers, in the order they arrived:
+
+2026-08-19  JVM-EV-240001  What happened (Message from the customer)  [filed under: Customer's statement. Verified]
+  Tobin, who rents our downstairs suite, banged on my door at seven this morning. The hose behind the washing machine had split while it was filling and the whole floor was wet. We turned the water off at the wall. It was fine last night.
+
+2026-08-19  JVM-EV-240002  First call (Call note, service rep)
+  Water is off. Nobody hurt. Tobin is staying in the suite, using the upstairs bathroom. Told the customer to call a plumber and a drying firm and keep the bills.
+
+2026-08-19  JVM-EV-240003  Job sheet (Report or record, Orrinfield Plumbing)  [filed under: Plumber's report on the cause. Verified]
+  Called 8:05 AM, on site 9:30 AM.
+  Found: cold fill hose to washing machine split along 3 inches near the crimp. Valve and machine fine. No other leaks. Pressure at the valve normal.
+  Wall behind: wet to 4 inches. No old marks, no mold, no rust on the valve.
+  Done: new braided hoses, hot and cold. Ran one full cycle, dry.
+  Left: old hose with the tenant downstairs, who wanted to look up the brand.
+  Time on site 50 minutes.
+
+2026-08-19  JVM-EV-240004  Invoice OP-3140 (Invoice, Orrinfield Plumbing)
+  Invoice OP-3140, Orrinfield Plumbing, dated 2026-08-19. Morning visit.
+  1. Call out: $95
+  2. Braided hoses, pair: $38
+  3. Fit and test: $70
+  Total: $203
+
+2026-08-19  JVM-EV-240005  Photos from this morning, 9 pictures (Photos, written up, policyholder)  [filed under: Photos. Verified]
+  Sent by the policyholder from a phone.
+  1. Laundry corner, water on the floor
+  2. Water up to the edge of the kitchen mat
+  3. Floor by the bed, wet
+  4. Machine pulled out, wall behind it wet at the bottom
+  5. Valve turned off
+  6. Towels on the floor
+  7. Bottom of the dresser, wet edge
+  8. Rug hung over the rail outside
+  9. Doorway to the stairs, dry
+
+2026-08-20  JVM-EV-240006  Plan (Report or record, Fenwillow Drying)
+  Vinyl plank floor with foam under it, so water is held underneath. Lifted 60 square feet by the laundry corner. Four fans and one dehumidifier. We'll read ten points a day until dry.
+
+2026-08-20  JVM-EV-240007  The hose (Message from the customer)
+  I never saw the hose myself. I was upstairs on the phone with you when the plumber took it off, and I don't have it.
+
+2026-08-21  JVM-EV-240008  Hose (Staff note, adjuster)
+  I'd like to see the old hose. If it was faulty we may be able to recover what we pay from the manufacturer. Ask them not to throw it out.
+
+2026-08-21  JVM-EV-240009  Tobin's things (Message from the customer)
+  Tobin is asking who pays for the rug and the bottom of the dresser. They're not mine.
+
+2026-08-21  JVM-EV-240010  Call about the tenant's things (Call note, service rep)
+  Explained that a tenant's own belongings go to the tenant's own insurance. Customer will pass that on. Tobin has a renters policy with another company and has already called them.
+
+2026-08-22  JVM-EV-240011  Rent (Message from the customer)
+  I've taken a week off Tobin's rent for the noise. That's between us, just so you know.
+
+2026-08-22  JVM-EV-240012  Visit note (Report or record, Fenwillow Drying)
+  Fans are loud. Tenant asked for them to go off from 11 PM to 6 AM. Agreed. It adds a day.
+
+2026-08-24  JVM-EV-240013  Key (Staff note, service rep)
+  Hollinsgate has the side door key from the customer.
+
+2026-08-25  JVM-EV-240014  Machine (Message from the customer)
+  The machine works. It's four years old. The hoses came with it.
+
+2026-08-25  JVM-EV-240015  Visit note (Report or record, Fenwillow Drying)
+  Wall behind the machine is nearly there. Tenant has moved the dresser back.
+
+2026-08-26  JVM-EV-240016  Water bill (Message from the customer)
+  The water bill came and it's the same as last month, so I don't think it was leaking for long.
+
+2026-08-27  JVM-EV-240017  Drying log, 8 days, 10 points (Report or record, Fenwillow Drying)
+  Percent wet, by point. 15 or under counts as dry.
+  August 20: laundry corner 98, behind machine 96, kitchen mat 91, bed, left 84, bed, right 80, dresser 77, bathroom door 60, stairs door 22, window wall 48, middle of room 88
+  August 21: laundry corner 71, behind machine 69, kitchen mat 66, bed, left 60, bed, right 58, dresser 55, bathroom door 43, stairs door 16, window wall 35, middle of room 63
+  August 22: laundry corner 51, behind machine 50, kitchen mat 47, bed, left 44, bed, right 41, dresser 40, bathroom door 31, stairs door 11, window wall 25, middle of room 46
+  August 23: laundry corner 37, behind machine 36, kitchen mat 34, bed, left 31, bed, right 30, dresser 29, bathroom door 22, stairs door 11, window wall 18, middle of room 33
+  August 24: laundry corner 26, behind machine 26, kitchen mat 24, bed, left 23, bed, right 21, dresser 21, bathroom door 16, stairs door 11, window wall 13, middle of room 24
+  August 25: laundry corner 19, behind machine 19, kitchen mat 18, bed, left 16, bed, right 15, dresser 15, bathroom door 12, stairs door 11, window wall 9, middle of room 17
+  August 26: laundry corner 14, behind machine 13, kitchen mat 13, bed, left 12, bed, right 11, dresser 11, bathroom door 10, stairs door 11, window wall 8, middle of room 12
+  August 27: laundry corner 10, behind machine 10, kitchen mat 10, bed, left 11, bed, right 8, dresser 9, bathroom door 10, stairs door 11, window wall 8, middle of room 9
+  All points dry on August 27. Equipment collected.
+
+2026-08-27  JVM-EV-240018  Invoice FD-672 (Invoice, Fenwillow Drying)
+  Invoice FD-672, Fenwillow Drying, dated 2026-08-27. Eight days.
+  1. Set up and first visit: $210
+  2. Fans, 4 for 8 days: $512
+  3. Dehumidifier, 8 days: $360
+  4. Daily readings: $280
+  5. Collect: $60
+  Total: $1,422
+
+2026-08-27  JVM-EV-240019  Sudden or slow (Staff note, adjuster)
+  Plumber saw no old marks and no rust. Water bill is flat. First noticed on the day. Nothing here says a slow leak.
+
+2026-08-28  JVM-EV-240023  Repair estimate, 20 lines (Estimate, Hollinsgate Restoration)  [filed under: Repair estimate or invoice. Verified]
+  Estimate HR-1127, Hollinsgate Restoration, dated 2026-08-28. Downstairs suite.
+  1. Protect stairs: $25
+  2. Move furniture out and back: $120
+  3. Lift rest of plank floor, 240 square feet: $180
+  4. Remove foam: $60
+  5. Clean slab: $70
+  6. Damp test of slab, passed: $0
+  7. New foam, 300 square feet: $135
+  8. New plank floor, 300 square feet: $1,140
+  9. Fit floor: $720
+  10. Baseboard, 64 feet: $160
+  11. Fit and paint baseboard: $190
+  12. Cut out wet wallboard, 16 feet by 1 foot: $80
+  13. New wallboard: $96
+  14. Tape and plaster: $140
+  15. Paint two walls: $230
+  16. Refit washing machine: $40
+  17. Waste: $85
+  18. Dump fee: $60
+  19. Travel: $40
+  20. Dresser belongs to the tenant, not priced: $0
+  Total: $3,571
+
+2026-08-28  JVM-EV-240024  Floor choice (Message from the customer)
+  The same floor isn't made anymore. Hollinsgate has shown us the nearest one.
+
+2026-08-29  JVM-EV-240028  Certificate of insurance (Report or record, Hollinsgate Restoration)
+  Shows general liability coverage and workers' compensation until June.
+
+2026-08-30  JVM-EV-240030  Garage (Message from the customer)
+  We put Tobin's bed in the garage for now. The garage is dry.
+
+2026-08-31  JVM-EV-240032  Availability (Message, Hollinsgate Restoration)
+  Four days' work. We'd need the suite empty for two of them.
+
+2026-08-31  JVM-EV-240033  Call about the two nights (Call note, service rep)
+  Customer says Tobin will stay with a friend for the two nights. No cost to anyone.

@@ -1,0 +1,163 @@
+RB-8002. For you to read. Your assistant reads the data files, not this page.
+
+Reported: Wind pulled siding and part of the gutter off the back of the house on Sunday evening.
+Where: Back wall of the house, by the kitchen
+Loss date on the form: 2026-09-27. Received: 2026-09-28.
+Policy number on the form: JVM-HO-76118. 31 Gull Harbor Street, Halden Cove, WA
+Claim type picked: Storm. Code from the partner bridge or form: WIND01.
+Typed answers: storm cause: wind; water inside: no; moved out: no.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+- contractor: Saltmarrow Exteriors (siding and gutter)
+- inspector: Quillbeck Inspections (took the photos for us)
+
+How it was filed:
+- 2026-09-28 09:00  accepted. Filed on the customer form
+
+On file, 24 papers, in the order they arrived:
+
+2026-09-28  JVM-EV-240128  What happened (Message from the customer)  [filed under: Customer's statement. Verified]
+  On Sunday evening the wind got under the siding by the kitchen and peeled it off, and half the back gutter came down with it. Nobody was hurt. The kitchen is dry. That's everything at the house itself. I haven't been out in the yard because of my knee.
+
+2026-09-28  JVM-EV-240129  First call (Call note, service rep)
+  Home is safe. Customer had a knee operation three weeks ago and is staying on the ground floor. Asked us to send someone to take the pictures.
+
+2026-09-28  JVM-EV-240130  Pictures (Staff note, adjuster)
+  Booked Quillbeck Inspections for September 30, since the customer can't get around outside.
+
+2026-09-30  JVM-EV-240135  Photo sheet, 46 pictures (Photos, written up, Quillbeck Inspections)  [filed under: Photos. Verified]
+  Quillbeck Inspections, photo sheet. Visit of September 30, 3:10 PM to 4:05 PM. We photograph what we see and don't comment on cause.
+  1. Front of the house from the road
+  2. House number on the post
+  3. Front elevation, siding whole
+  4. Left side, siding whole
+  5. Right side, one downspout bent
+  6. Right side, close view of the downspout
+  7. Back of the house from the patio
+  8. Back elevation, bare area between the kitchen window and the door
+  9. Bare area, sheathing paper torn
+  10. Bare area with tape, 11 feet wide
+  11. Bare area with tape, 8 feet high
+  12. Siding pieces stacked by the patio
+  13. Close view of a broken siding edge
+  14. Back gutter, pulled away at the right end
+  15. Back gutter, two brackets missing
+  16. Patio, gutter section on the ground
+  17. Kitchen window, glass whole
+  18. Kitchen window, frame whole
+  19. Kitchen window from inside, dry
+  20. Back door from inside, dry
+  21. Kitchen wall inside, no staining
+  22. Kitchen wall inside, meter reading dry
+  23. Crawl space hatch, closed
+  24. Air conditioner on its pad, upright
+  25. Air conditioner, fan turns freely
+  26. Electric meter, cover on
+  27. Outside light by the door, hanging by its wire
+  28. Outside light, power is off at the switch
+  29. Back roof slope from the lawn, no shingles missing
+  30. Ridge from the lawn, straight
+  31. Chimney, upright
+  32. Patio table on its side, not broken, owner says
+  33. Near part of the lawn, looking right, branches down
+  34. Lawn, looking left, neighbor's green shed over the fence
+  35. Fence on the right, standing
+  36. Fence on the left, standing
+  37. Vegetable beds, netting blown off
+  38. From the back fence looking at the house. Small wood building on the left, its roof down at one corner, light showing through
+  39. From the back fence, full width of the house
+  40. Back fence, standing
+  41. Gate, latch working
+  42. Compost barrels, one tipped over
+  43. Oak at the bottom of the yard, one limb down on the grass
+  44. Limb on the grass with tape, 9 feet
+  45. Back of the house, late afternoon light
+  46. Sign-off sheet on the clipboard
+
+2026-09-30  JVM-EV-240136  Visit sheet (Report or record, Quillbeck Inspections)
+  Asked to photograph the back wall and gutter. Customer let us in at the side gate and stayed indoors. Walked the full outside. 46 pictures. No measurements beyond those in the pictures. Dog in the yard, friendly.
+
+2026-09-30  JVM-EV-240137  Invoice QI-0930 (Invoice, Quillbeck Inspections)
+  Invoice QI-0930, Quillbeck Inspections, dated 2026-09-30. Paid by us, not by the customer.
+  1. Photo visit: $145
+  Total: $145
+
+2026-10-02  JVM-EV-240140  Repair estimate, 24 lines (Estimate, Saltmarrow Exteriors)  [filed under: Repair estimate or invoice. Verified]
+  Estimate SE-1182, Saltmarrow Exteriors, dated 2026-10-02. Back wall and gutter, wind damage of September 27.
+  1. Scaffold tower, two days: $180
+  2. Protect patio: $30
+  3. Remove torn sheathing paper: $45
+  4. New sheathing paper, 90 square feet: $63
+  5. Fit sheathing paper: $80
+  6. Check boards under the paper, sound: $0
+  7. Siding, 96 square feet with waste: $408
+  8. Fit siding: $520
+  9. Trim at kitchen window: $60
+  10. Trim at back door: $60
+  11. Seal around window and door: $35
+  12. Paint to match, back wall only: $390
+  13. Gutter, 22 feet: $154
+  14. Brackets, 6: $42
+  15. Fit gutter: $130
+  16. Downspout, right side, straighten: $40
+  17. Refix outside light: $55
+  18. Test light: $0
+  19. Haul away old siding and gutter: $65
+  20. Dump fee: $50
+  21. Travel: $25
+  22. Final clean: $35
+  23. Photos after the work: $0
+  24. Yard branches, not in this price: $0
+  Total: $2,467
+
+2026-10-02  JVM-EV-240141  Dog (Message from the customer)
+  Tell the builders the dog goes out at eight and four. Otherwise they can use the side gate whenever they like.
+
+2026-10-03  JVM-EV-240143  The neighbor's shed (Message from the customer)
+  Next door asked if anything of theirs hit us. It didn't. Their green shed came through fine and so did the fence between us.
+
+2026-10-03  JVM-EV-240144  Call about the light (Call note, service rep)
+  Customer worried about the outside light. Told them to leave it off at the switch until it's been looked at.
+
+2026-10-04  JVM-EV-240152  Estimate (Staff note, adjuster)
+  Read Saltmarrow's estimate against the pictures of the back wall. The sizes agree, 11 by 8. Nothing on the inside.
+
+2026-10-04  JVM-EV-240153  Site note (Report or record, Saltmarrow Exteriors)
+  Held the sheathing paper down with battens so the wall stays dry. No charge. We store the ladder and the tarp in our own van, not at the house.
+
+2026-10-05  JVM-EV-240156  Paint (Message from the customer)
+  I've got half a can of the wall paint in the hall closet if it helps. The label says Harbor Mist.
+
+2026-10-05  JVM-EV-240157  Paint (Staff note, service rep)
+  Passed the paint name to Saltmarrow.
+
+2026-10-06  JVM-EV-240164  Paint (Report or record, Saltmarrow Exteriors)
+  The can is dried up. We'll mix to match from a piece of the old siding.
+
+2026-10-06  JVM-EV-240165  Air conditioner (Message from the customer)
+  The air conditioner is running normally. I had it on yesterday.
+
+2026-10-07  JVM-EV-240169  Weather (Staff note, adjuster)
+  Gusts of 55 on the evening of September 27 at the harbor. Fits.
+
+2026-10-07  JVM-EV-240170  Agent's message (Message, Harbor Road Agency)
+  I look after this customer's policy. They've asked me to keep an eye on things. Copy me on anything they need to sign, please.
+
+2026-10-08  JVM-EV-240175  Call about the start date (Call note, service rep)
+  Customer has physical therapy on Tuesdays and Thursdays. Builders can come any day, a friend will be in.
+
+2026-10-08  JVM-EV-240176  Dates (Report or record, Saltmarrow Exteriors)
+  Two days' work. We can start within a week of being told to go ahead. Siding is in stock.
+
+2026-10-09  JVM-EV-240185  Branches (Message from the customer)
+  My friend cleared the small branches off the lawn. The big one from the oak is too heavy, so it's still there.
+
+2026-10-09  JVM-EV-240186  Branches (Staff note, adjuster)
+  Told the customer that clearing the yard is separate from the wall.
+
+2026-10-10  JVM-EV-240192  Thank you (Message from the customer)
+  The battens have held through two nights of rain. Kitchen is still dry.
+
+2026-10-10  JVM-EV-240193  Certificate of insurance (Report or record, Saltmarrow Exteriors)
+  Shows general liability coverage and workers' compensation until June.

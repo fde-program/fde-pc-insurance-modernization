@@ -1,0 +1,15 @@
+JVM-CL-239107. Water from a pipe or appliance. Closed, paid.
+
+Policy JVM-HO-76104. Loss date 2023-05-16. Opened 2023-05-16.
+Dishwasher leaked under the kitchen floor.
+
+On file:
+
+2023-05-16  JVM-EV-245001  What happened (Message from the customer, policyholder)
+  The dishwasher door seal went and the floor in front of it has lifted.
+
+2023-05-19  JVM-EV-245002  Repair estimate (Estimate, Hollinsgate Restoration)
+  Estimate HR-402, Hollinsgate Restoration, dated 2023-05-19. Kitchen floor.
+  1. Lift and replace floor, 90 square feet: $1,480
+  2. Dry under floor: $420
+  Total: $1,900

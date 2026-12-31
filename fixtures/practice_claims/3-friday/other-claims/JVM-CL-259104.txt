@@ -1,0 +1,27 @@
+JVM-CL-259104. Storm. Closed, paid.
+
+Policy JVM-HO-76104. Loss date 2025-11-04. Opened 2025-11-05.
+A branch hit the bathroom vent pipe on the roof.
+
+On file:
+
+2025-11-05  JVM-EV-245003  What happened (Message from the customer, policyholder)
+  A branch came off the oak and hit the pipe that sticks out of the roof. It's bent over.
+
+2025-11-07  JVM-EV-245004  Vent pipe, visit of November 7 (Report or record, Tarnbeck Roofing)
+  Asked to look at the vent pipe over the bathroom.
+  Pipe: bent at the collar. New collar and a foot of pipe needed.
+  Branch: gone when we got there. No holes.
+  Since we were up there we went over the whole roof, front and rear. One layer, laid 2007. Deck sound at all twelve points we pressed, no soft boards, no staining. Shingles lying flat, seal strips holding on both slopes, light wear for the age. Flashing good at the chimney and the valley. Nothing else needs doing.
+
+2025-11-07  JVM-EV-245005  Repair estimate (Estimate, Tarnbeck Roofing)
+  Estimate TR-377, Tarnbeck Roofing, dated 2025-11-07. Vent pipe.
+  1. Pipe collar: $85
+  2. Pipe, one foot: $40
+  3. Ladders and edge protection: $360
+  4. Fit, seal and re-lay the shingles around it: $890
+  5. Clear branch debris and haul away: $210
+  Total: $1,585
+
+2025-11-20  JVM-EV-245006  Closed (Staff note, adjuster)
+  Paid and closed. Work done on November 18.

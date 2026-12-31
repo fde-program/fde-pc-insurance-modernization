@@ -1,0 +1,253 @@
+RB-8006. For you to read. Your assistant reads the data files, not this page.
+
+Reported: A pan caught fire on the stove. The fire department put it out. Kitchen badly burned, smoke through the first floor.
+Where: Kitchen
+Loss date on the form: 2026-08-26. Received: 2026-08-27.
+Policy number on the form: JVM-HO-76152. 9 Pewter Hollow Road, Coppervale, OR
+Claim type picked: Fire. Code from the partner bridge or form: FIRE04.
+Typed answers: moved out: yes.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+- contractor: Hollinsgate Restoration (kitchen)
+- contractor: Fenwillow Drying (smoke cleaning)
+
+How it was filed:
+- 2026-08-27 09:00  accepted. Filed on the customer form
+
+On file, 25 papers, in the order they arrived:
+
+2026-08-27  JVM-EV-240020  What happened (Message from the customer)  [filed under: Customer's statement. Verified]
+  I was frying on Wednesday evening, went to the front door for a package, and the pan was on fire when I got back. I turned the stove off, got out and called the fire department. We're all fine. We can't live in it, so we're at a motel.
+
+2026-08-27  JVM-EV-240021  Pets (Message from the customer)
+  The cat is with my sister. The motel doesn't take pets.
+
+2026-08-27  JVM-EV-240022  First call (Call note, service rep)
+  Family of four, all safe. Not staying in the home. Told them to keep the motel bill. Breakfast and dinner are included there.
+
+2026-08-28  JVM-EV-240025  Incident report 26-0826-3 (Report or record, Coppervale Fire Department)  [filed under: Fire department report. Verified]
+  Alarm 6:52 PM, on scene 6:59 PM, out by 7:10 PM. Cause: unattended cooking, accidental. Area of origin: stove top. Damage: stove, hood, cabinets above and to the right, ceiling over the stove. Smoke in hall and living room. Smoke alarm in hall sounded. No injuries. Gas shut off at the meter and tagged.
+
+2026-08-28  JVM-EV-240026  Photo sheet, 30 pictures (Photos, written up, Hollinsgate Restoration)  [filed under: Photos. Verified]
+  Hollinsgate Restoration, photo sheet. August 28.
+  1. Front of the house
+  2. Front door, no damage
+  3. Hall, soot on the ceiling
+  4. Hall, smoke alarm
+  5. Kitchen from the doorway
+  6. Stove
+  7. Stove top, pan still on it
+  8. Hood, melted on the right
+  9. Cabinets above the stove, burned through
+  10. Cabinets to the right, scorched
+  11. Cabinets to the left, soot only
+  12. Counter to the right, blistered
+  13. Counter to the left, soot only
+  14. Ceiling over the stove, board down
+  15. Ceiling, joists behind, sooted, not burned
+  16. Window over the sink, cracked by heat
+  17. Sink and faucet, soot
+  18. Refrigerator, soot on the door
+  19. Refrigerator, inside, food spoiled
+  20. Dishwasher, door warped
+  21. Floor in front of the stove, melted marks
+  22. Floor by the door, wet
+  23. Living room ceiling, light soot
+  24. Living room sofa, light soot
+  25. Living room curtains, light soot
+  26. Stairs, clean
+  27. Upstairs hall, clean
+  28. Back door, from the outside, clean
+  29. Garage, attached, clean
+  30. Gas meter, tagged
+
+2026-08-28  JVM-EV-240027  Visit (Staff note, adjuster)
+  Hollinsgate is there today. I'll go by their pictures unless something isn't clear.
+
+2026-08-29  JVM-EV-240029  Neighbor (Message from the customer)
+  Next door had a bit of smoke through their window. They say it's gone and nothing was marked.
+
+2026-08-30  JVM-EV-240031  Second refrigerator (Message from the customer)
+  The old refrigerator in the garage is fine. I only mean the one in the kitchen.
+
+2026-08-31  JVM-EV-240034  Cause (Staff note, adjuster)
+  Cause agrees in both accounts, the customer's and the fire department's.
+
+2026-08-31  JVM-EV-240035  Visit note (Report or record, Fenwillow Drying)
+  Sofa and curtains came up clean. No smell left in the living room after the air cleaner.
+
+2026-09-01  JVM-EV-240036  School (Message from the customer)
+  The kids start school next Tuesday. Is there any chance of somewhere with a kitchen?
+
+2026-09-01  JVM-EV-240037  Place to stay (Staff note, adjuster)
+  Found a short-term rental with a kitchen from September 5. Agreed with the customer. The rental company bills us directly.
+
+2026-09-02  JVM-EV-240038  Repair estimate, 34 lines (Estimate, Hollinsgate Restoration)  [filed under: Repair estimate or invoice. Verified]
+  Estimate HR-1139, Hollinsgate Restoration, dated 2026-09-02. Kitchen, hall and living room.
+  1. Protect floors and stairs: $60
+  2. Strip burned cabinets: $240
+  3. Strip ceiling, 140 square feet: $180
+  4. Clean joists: $210
+  5. Seal joists against smoke smell: $190
+  6. Remove stove and hood: $80
+  7. Remove dishwasher: $40
+  8. Remove floor, 150 square feet: $160
+  9. Two trips to the dump: $190
+  10. Dump fees: $120
+  11. Electrician, make safe and test: $260
+  12. New circuit to stove, not needed: $0
+  13. Gas technician, test and reconnect: $175
+  14. Ceiling board: $196
+  15. Tape and plaster: $280
+  16. Cabinets, base, 9 feet: $1,890
+  17. Cabinets, wall, 11 feet: $1,980
+  18. Fit cabinets: $900
+  19. Counter, 12 feet: $720
+  20. Fit counter: $240
+  21. Window over sink: $410
+  22. Fit window: $160
+  23. Hood: $230
+  24. Stove, like for like: $780
+  25. Dishwasher, like for like: $620
+  26. Fit appliances: $180
+  27. Floor, 150 square feet: $525
+  28. Fit floor: $390
+  29. Paint kitchen: $460
+  30. Clean and paint hall ceiling: $210
+  31. Clean and paint living room ceiling: $280
+  32. Refrigerator, clean, works: $45
+  33. Permit: $110
+  34. Final clean: $150
+  Total: $12,661
+
+2026-09-03  JVM-EV-240041  List of damaged things, 78 items (Report or record, policyholder)  [filed under: List of damaged things. Waiting to be checked]
+  Kitchen. What it was and about what I paid.
+  Cooking:
+  1. Frying pan, 12 inch: $45
+  2. Frying pan, 8 inch: $28
+  3. Saucepans, set of 4: $110
+  4. Stock pot: $55
+  5. Wok: $40
+  6. Baking trays, 3: $36
+  7. Roasting pan: $42
+  8. Casserole dish: $65
+  9. Pizza stone: $30
+  10. Measuring cups, 2: $14
+  Small appliances:
+  11. Kettle: $48
+  12. Toaster: $52
+  13. Microwave: $140
+  14. Stand mixer: $280
+  15. Hand blender: $45
+  16. Coffee machine: $160
+  17. Rice cooker: $60
+  18. Slow cooker: $55
+  19. Radio: $35
+  20. Kitchen scale: $22
+  Plates and glasses:
+  21. Dinner plates, 8: $72
+  22. Side plates, 8: $48
+  23. Bowls, 8: $56
+  24. Mugs, 10: $60
+  25. Glasses, 12: $48
+  26. Wine glasses, 6: $42
+  27. Serving dishes, 3: $66
+  28. Teapot: $30
+  29. Jug: $18
+  30. Kids' cups, 4: $16
+  Knives and tools:
+  31. Knife block, 6 knives: $120
+  32. Cutlery, 24 pieces: $85
+  33. Wooden spoons and spatulas: $25
+  34. Peelers, graters, openers: $32
+  35. Cutting boards, 3: $45
+  36. Mixing bowls, 3: $34
+  37. Colander: $20
+  38. Sieve: $12
+  39. Rolling pin: $14
+  40. Scissors: $15
+  Cloth and paper:
+  41. Tablecloths, 2: $50
+  42. Dish towels, 10: $30
+  43. Oven mitts: $18
+  44. Aprons, 2: $28
+  45. Curtains, kitchen window: $65
+  46. Cookbooks, 14: $210
+  47. Kids' drawings from the fridge door, no value: $0
+  48. Calendar: $12
+  Food:
+  49. Refrigerator, everything in it: $165
+  50. Freezer drawer, everything in it: $120
+  51. Dry goods, two cabinets: $140
+  52. Spices, 22 jars: $88
+  53. Oils and vinegars: $45
+  54. Cans and jars: $70
+  55. Cereal and snacks: $38
+  56. Pet food: $24
+  Other:
+  57. Trash can: $40
+  58. Broom and mop: $28
+  59. Cleaning products: $45
+  60. Light bulbs, spare: $15
+  61. First aid kit: $25
+  62. Fire blanket: $20
+  63. Wall clock: $30
+  64. Two stools: $90
+  65. High shelf, wood: $45
+  66. Plant pots, 3: $24
+  67. Phone charger: $18
+  68. Tablet, used for recipes: $240
+  69. Recipe box: $15
+  70. Lunch boxes, 4: $32
+  71. Water bottles, 5: $60
+  72. Shopping bags: $10
+  73. Vases, 2: $34
+  74. Candles: $16
+  75. Batteries: $14
+  76. Tool kit, small: $38
+  77. Dish rack: $26
+  78. Step stool: $30
+  Total: $4,218
+
+2026-09-03  JVM-EV-240042  The list (Message from the customer)
+  I've gone through the whole kitchen and written down everything with what I paid, as near as I can.
+
+2026-09-04  JVM-EV-240045  Invoice FD-690 (Invoice, Fenwillow Drying)
+  Invoice FD-690, Fenwillow Drying, dated 2026-09-04. Smoke cleaning.
+  1. Wash hall walls: $180
+  2. Clean sofa: $140
+  3. Clean curtains: $85
+  4. Air cleaner, 6 days: $300
+  Total: $705
+
+2026-09-04  JVM-EV-240046  List filed (Staff note, service rep)
+  List of damaged things is in the system.
+
+2026-09-05  JVM-EV-240047  Motel bill, August 26 to September 5 (Invoice, Coppervale Motor Lodge)  [filed under: Receipts for living elsewhere. Verified]
+  Invoice CML-2207, Coppervale Motor Lodge, dated 2026-09-05. Two rooms.
+  1. Room 11, 10 nights: $890
+  2. Room 12, 10 nights: $890
+  3. Parking: $0
+  Total: $1,780
+
+2026-09-05  JVM-EV-240048  Moved (Message from the customer)
+  We're in the short-term rental now. The kids are happier.
+
+2026-09-05  JVM-EV-240049  Cabinets (Report or record, Hollinsgate Restoration)
+  Same line is still made. Six weeks to deliver.
+
+2026-09-06  JVM-EV-240050  Smoke alarm (Message from the customer)
+  The alarm in the hall is new, I put it up in spring. It did its job.
+
+2026-09-07  JVM-EV-240053  Gas (Report or record, Hollinsgate Restoration)
+  Gas company has cleared the meter. It stays off until the new stove is in.
+
+2026-09-07  JVM-EV-240054  Agent's message (Message, Harbor Road Agency)
+  Customer is happy with how it's going. Nothing needed from me.
+
+2026-09-08  JVM-EV-240058  Certificate of insurance (Report or record, Hollinsgate Restoration)
+  Shows general liability coverage and workers' compensation until June.
+
+2026-09-09  JVM-EV-240060  Shed (Message from the customer)
+  We're keeping the spare kitchen chairs in the shed so they're out of the way. They're not damaged.

@@ -1,0 +1,143 @@
+RB-8004. For you to read. Your assistant reads the data files, not this page.
+
+Reported: We came home to hail damage on the front of the roof, the gutter and the garage door. No water inside.
+Where: Front roof slope, gutter and attached garage door
+Loss date on the form: 2026-09-02. Received: 2026-09-03.
+Policy number on the form: JVM-HO-76139. 117 Tidemark Road, Kestrel Bay, WA
+Claim type picked: Storm. Code from the partner bridge or form: HAIL05.
+Typed answers: storm cause: hail; water inside: no; moved out: no.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+- contractor: Osmerby Roofing (roof and gutter)
+- witness: Del Aramore (lives next door)
+
+How it was filed:
+- 2026-09-03 09:00  accepted. Filed on the customer form
+
+On file, 24 papers, in the order they arrived:
+
+2026-09-03  JVM-EV-240039  What happened (Message from the customer)  [filed under: Customer's statement. Verified]
+  We were away from August 28. We got back on the afternoon of September 2 and the garage door was covered in dents. Then we saw the gutter, and bits of shingle grit all over the front step. Nothing had come in. I've put September 2 on the form because that's when we found it.
+
+2026-09-03  JVM-EV-240040  First call (Call note, service rep)
+  Home is safe. Customer wanted to know if the roof has to be covered. Told them to have a roofer look first.
+
+2026-09-04  JVM-EV-240043  Photo sheet, 22 pictures (Photos, written up, Osmerby Roofing)  [filed under: Photos, Photos of what else the hail marked. Verified]
+  Osmerby Roofing, photo sheet. September 4.
+  1. House from the road
+  2. Front slope from the ladder
+  3. Front slope, test square, 10 by 10 feet
+  4. Test square, eleven round bruises
+  5. Bruise, close, with a coin beside it
+  6. Bruise, granules gone, mat showing
+  7. Rear slope, test square, no bruises
+  8. Ridge caps, front side, four bruised
+  9. Attic below the front slope, dry
+  10. Attic, no stains
+  11. Chimney, sound
+  12. Front gutter, a row of dents
+  13. Front gutter, close, with tape
+  14. Downspout, two dents
+  15. Roof vent caps, dented on top
+  16. Garage door, attached garage, dents across the upper sections
+  17. Garage door, close, with tape
+  18. Window screens, front, two torn
+  19. Front window glass, whole
+  20. Front step, shingle granules
+  21. Porch roof, same bruises
+  22. Side walls, no marks
+
+2026-09-04  JVM-EV-240044  Invoice OS-88 (Invoice, Osmerby Roofing)
+  Invoice OS-88, Osmerby Roofing, dated 2026-09-04. Inspection.
+  1. Roof inspection, front and rear: $120
+  Total: $120
+
+2026-09-07  JVM-EV-240051  Repair estimate, 19 lines (Estimate, Osmerby Roofing)  [filed under: Repair estimate or invoice. Verified]
+  Estimate OS-93, Osmerby Roofing, dated 2026-09-07. Hail damage, front of the house.
+  1. Scaffold at the front, three days: $640
+  2. Tear off shingles, front slope, 7 squares: $490
+  3. Check boards, sound: $0
+  4. Felt, 7 squares: $175
+  5. Starter strip: $60
+  6. Shingles, 8 squares with waste: $1,120
+  7. Lay shingles, 7 squares: $1,330
+  8. Ridge caps: $140
+  9. Vent caps, 3: $96
+  10. Porch roof, 1 square: $310
+  11. Front gutter, 38 feet: $342
+  12. Downspout, front: $65
+  13. Garage door, upper two sections: $610
+  14. Window screens, 2: $90
+  15. Rear slope, no work: $0
+  16. Waste: $180
+  17. Dump fee: $95
+  18. Travel: $40
+  19. Two-year workmanship warranty: $0
+  Total: $5,783
+
+2026-09-07  JVM-EV-240052  Message from the neighbor (Message, Del Aramore)
+  Ives asked me to write to you. I was here all that week. We had hail on two nights, close together. One of them went right over us, getting on for midnight. I could hear it hammering on their garage door. The other one stayed more over the harbor. I went back to bed both times.
+
+2026-09-08  JVM-EV-240055  Weather (Staff note, adjuster)
+  Asked the harbor office for that week's readings. No comment from me yet.
+
+2026-09-08  JVM-EV-240056  Weather readings, August 27 to September 4 (Report or record, Kestrel Bay harbor office)
+  Harbor office station. Day, strongest gust in miles per hour, hail.
+  Thu Aug 27: 17, no hail
+  Fri Aug 28: 22, no hail
+  Sat Aug 29: 31, no hail
+  Sun Aug 30: 44, hail from 11:35 PM for 9 minutes, largest 1.5 inches
+  Mon Aug 31: 24, no hail
+  Tue Sep 1: 47, hail from 11:50 PM for 8 minutes, largest 1.5 inches
+  Wed Sep 2: 26, no hail
+  Thu Sep 3: 15, no hail
+  Fri Sep 4: 14, no hail
+
+2026-09-08  JVM-EV-240057  Ferry (Message from the customer)
+  Here's the ferry booking, if you want proof that we were away. Out on Friday, August 28 at 9:15 AM, back on Wednesday, September 2 at 1:40 PM. We had the car with us, so that's fine.
+
+2026-09-09  JVM-EV-240059  Renewal papers (Staff note, service rep)
+  Customer's yearly renewal went out in the last week of July. They asked for a second copy because the first got wet in the mailbox. Sent.
+
+2026-09-10  JVM-EV-240061  Garage (Message from the customer)
+  The garage is joined to the house. Someone asked me on the phone. The door still opens and closes.
+
+2026-09-10  JVM-EV-240062  Site note (Report or record, Osmerby Roofing)
+  No water got in, so there's nothing inside to tell you which night did it. By the 4th the bruises all looked the same age to us.
+
+2026-09-11  JVM-EV-240067  Call about the mail carrier (Call note, service rep)
+  Customer says the mail carrier used the side gate that week and wouldn't have seen the garage door.
+
+2026-09-12  JVM-EV-240069  Hailstones (Message from the customer)
+  No, there were no stones left when we got home. It was sunny.
+
+2026-09-12  JVM-EV-240070  Screens (Staff note, adjuster)
+  Asked them to keep the torn screens until the claim is decided.
+
+2026-09-13  JVM-EV-240072  Shingles (Report or record, Osmerby Roofing)
+  Same maker still sells this shingle. Shade is a near match.
+
+2026-09-14  JVM-EV-240074  House sitter (Message from the customer)
+  No, we didn't have anyone in to look after the house. Del only takes the trash out.
+
+2026-09-14  JVM-EV-240075  Agent's message (Message, Harbor Road Agency)
+  The customer called me about the claim. I've told them it's in your hands.
+
+2026-09-15  JVM-EV-240079  Phone number (Staff note, service rep)
+  Customer's work number has changed. Updated.
+
+2026-09-16  JVM-EV-240083  Gutter (Message from the customer)
+  I've been asked if the gutter was dented before. It wasn't. It was new last year.
+
+2026-09-16  JVM-EV-240084  Certificate of insurance (Report or record, Osmerby Roofing)
+  Shows general liability coverage and workers' compensation until November.
+
+2026-09-17  JVM-EV-240088  Availability (Message, Osmerby Roofing)
+  Three days' work. We can fit it in any dry week.
+
+2026-09-18  JVM-EV-240094  Still dry (Message from the customer)
+  We've had rain since and the attic is still dry.
+
+2026-09-18  JVM-EV-240095  Shed key (Staff note, service rep)
+  Customer dropped off a key by mistake, for their own shed. Mailed it back.

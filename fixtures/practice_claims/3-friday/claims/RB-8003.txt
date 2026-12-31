@@ -1,0 +1,135 @@
+RB-8003. For you to read. Your assistant reads the data files, not this page.
+
+Reported: Wind lifted ridge shingles over the stairs during the night. Water coming in on the landing.
+Where: Primary dwelling roof, over the stairs
+Loss date on the form: 2026-10-07. Received: 2026-10-07.
+Policy number on the form: JVM-HO-76125. 8 Old Orchard Bend, Quillan Falls, PA
+Claim type picked: Storm. Code from the partner bridge or form: WIND01.
+Typed answers: storm cause: wind; water inside: yes; moved out: no.
+
+People the system shows on this claim:
+- policyholder (the customer)
+- partner: Saddle Creek Home Assist (filed the report)
+- contractor: Corrieglen Roofing (roof)
+- contractor: Applewhin Interiors (ceilings)
+
+How it was filed:
+- 2026-10-07 05:12  accepted. Report from the partner, Saddle Creek Home Assist
+- 2026-10-07 07:40  refused. Same report number with different details. The first report stands. The new details were not kept.
+
+On file, 23 papers, in the order they arrived:
+
+2026-10-07  JVM-EV-240171  Call back about parking for the roofers (Call note, service rep)
+  Customer called at 9:20 AM to ask where the roofers can park, since the street is permit only until six. Told them that a loading bay is allowed for a visible job and gave them the town's number.
+  They had nothing to add about the damage. They've told the night line everything.
+  They also asked if the roofers need to see the attic hatch. It's in the smaller bedroom, behind the dresser.
+  Will call again if the parking people say no.
+
+2026-10-07  JVM-EV-240172  What happened (Message from the customer)  [filed under: Customer's statement. Verified]
+  Woke at half past three to a bang and then dripping on the landing. You can see daylight at the ridge from the attic. The night line sent someone to cover it.
+
+2026-10-07  JVM-EV-240173  Night crew sheet (Message, Saddle Creek Home Assist)
+  On site 4:25 AM. Tarp over the ridge above the stairs. Left 5:05 AM. Customer staying in the home.
+
+2026-10-07  JVM-EV-240174  Desk message (Message, Saddle Creek Home Assist)
+  Night crew's invoice will follow tomorrow. By the way, our 7:40 update on this one bounced, so we've sent it in again as a new report.
+
+2026-10-08  JVM-EV-240177  Photo sheet, 18 pictures (Photos, written up, Corrieglen Roofing)  [filed under: Photos. Verified]
+  Corrieglen Roofing, photo sheet. October 8.
+  1. Front from the street
+  2. Ridge from the front, gap above the stairs
+  3. Tarp from the front, holding
+  4. Tarp folded back, gap in the ridge
+  5. Gap with tape, 5 feet
+  6. Boards at the gap, two split
+  7. Ridge caps on the ground, six
+  8. Shingles by the gap, eleven missing
+  9. Rear slope, whole
+  10. Front slope, whole
+  11. Chimney, sound
+  12. Attic, light through the gap
+  13. Attic, wet insulation under the gap
+  14. Attic, wet insulation with tape, 6 by 4 feet
+  15. Attic hatch, in the smaller bedroom
+  16. Gutter, front, fixed
+  17. Gutter, rear, fixed
+  18. Tarp back in place
+
+2026-10-08  JVM-EV-240178  Rooms, 5 pictures (Photos, written up, Applewhin Interiors)  [filed under: Photos of the rooms. Verified]
+  Applewhin Interiors, rooms. October 8.
+  1. Landing ceiling, stain and bulge, 4 by 3 feet
+  2. Landing wall, run marks
+  3. Landing carpet, wet at one side
+  4. Smaller bedroom, no marks
+  5. Stairs, no marks
+
+2026-10-08  JVM-EV-240179  Second report (Staff note, adjuster)
+  The system shows a second report from the partner at 7:40 AM that was refused. It doesn't keep what was in it.
+
+2026-10-08  JVM-EV-240180  Dresser (Message from the customer)
+  We've moved the dresser away from the attic hatch, so they can get up there any time.
+
+2026-10-08  JVM-EV-240181  Invoice SC-7719 (Invoice, Saddle Creek Home Assist)
+  Invoice SC-7719, Saddle Creek Home Assist, dated 2026-10-08. Night visit.
+  1. Night call out: $180
+  2. Tarp and battens: $140
+  Total: $320
+
+2026-10-09  JVM-EV-240187  Repair estimate, roof (Estimate, Corrieglen Roofing)  [filed under: Repair estimate or invoice. Verified]
+  Estimate CG-640, Corrieglen Roofing, dated 2026-10-09. Ridge above the stairs.
+  1. Set up ladders: $120
+  2. Remove tarp: $40
+  3. Replace two split boards: $110
+  4. Felt at the ridge: $60
+  5. Shingles, 1 square: $260
+  6. Ridge caps, 8: $72
+  7. Waste and tip fee: $85
+  8. Travel: $30
+  Total: $777
+
+2026-10-09  JVM-EV-240188  Repair estimate, rooms (Estimate, Applewhin Interiors)  [filed under: Repair estimate or invoice. Verified]
+  Estimate AI-1201, Applewhin Interiors, dated 2026-10-09. Landing.
+  1. Take down landing ceiling, 12 square feet: $70
+  2. New landing ceiling board: $95
+  3. Tape and plaster: $90
+  4. Paint ceiling: $80
+  5. Landing wall, wash and paint: $130
+  6. Dry landing carpet: $90
+  7. Replace wet insulation, 24 square feet: $75
+  Total: $630
+
+2026-10-10  JVM-EV-240194  Neighbor's garage (Message from the customer)
+  The people across the road lost their garage door in the same wind, if that helps you with the date.
+
+2026-10-10  JVM-EV-240195  Weather (Staff note, adjuster)
+  Gusts of 49 between three and four in the morning on October 6 to 7. Several claims in the same street.
+
+2026-10-10  JVM-EV-240196  Site note (Report or record, Corrieglen Roofing)
+  Checked the attic again. Drying. No new water under the tarp.
+
+2026-10-11  JVM-EV-240203  Smell (Message from the customer)
+  There was a damp smell on the landing and it has gone now that the window's been open.
+
+2026-10-12  JVM-EV-240206  Parking (Staff note, service rep)
+  Town says the bay is fine for a van with a card in the window. Told Corrieglen.
+
+2026-10-12  JVM-EV-240207  Readings (Report or record, Applewhin Interiors)
+  Landing wall reads dry at all four points. No need for a dryer.
+
+2026-10-13  JVM-EV-240213  Renters insurance (Message from the customer)
+  My brother's tenant wants to know if you insure renters. I said I'd ask.
+
+2026-10-13  JVM-EV-240214  Renters (Staff note, service rep)
+  Sent the general sales number. Nothing to do with this claim.
+
+2026-10-13  JVM-EV-240215  Availability (Message, Corrieglen Roofing)
+  One day's work. Next free day is within the week.
+
+2026-10-13  JVM-EV-240216  Certificate of insurance (Report or record, Corrieglen Roofing)
+  Shows general liability coverage and workers' compensation until March.
+
+2026-10-14  JVM-EV-240219  Any news (Message from the customer)
+  Just checking you've got everything you need from me, for all of it.
+
+2026-10-14  JVM-EV-240220  Old paint (Report or record, Applewhin Interiors)
+  House is from 1994, so no lead paint test needed for the ceilings.

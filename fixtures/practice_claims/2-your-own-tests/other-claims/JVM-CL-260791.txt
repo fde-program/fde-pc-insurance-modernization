@@ -1,0 +1,25 @@
+JVM-CL-260791. Car: something else hit it. Closed, nothing paid, under the deductible.
+
+Policy JVM-PA-77118. Loss date 2026-07-19. Opened 2026-07-20.
+Nosed into a white concrete post in a parking garage.
+
+On file:
+
+2026-07-20  JVM-EV-245014  What happened (Message from the customer, policyholder)
+  I was parking and touched the white post in front of me. The bottom corner of the bumper has cracked. I'll live with it for now.
+
+2026-07-20  JVM-EV-245015  Photos, 3 pictures (Photos, written up, policyholder)
+  Sent by the policyholder. July 19.
+  1. Front bumper, crack at the lower left, white paint on it
+  2. Grille, small clip broken
+  3. White concrete post, scuff at bumper height
+
+2026-07-22  JVM-EV-245016  Repair estimate (Estimate, Oxwillow Collision Center)
+  Estimate OX-7402, Oxwillow Collision Center, dated 2026-07-22. Front bumper.
+  1. Front bumper cover, cracked lower left: $370
+  2. Front grille clip: $28
+  3. Paint front bumper: $310
+  Total: $708
+
+2026-07-24  JVM-EV-245017  Closed (Staff note, adjuster)
+  Estimate is $708 and the collision deductible is $1,000. Told the customer. They won't have it fixed now. Closed with nothing paid.

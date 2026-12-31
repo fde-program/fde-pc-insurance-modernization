@@ -1,0 +1,76 @@
+RB-8010. For you to read. Your assistant reads the data files, not this page.
+
+Reported: My pickup was in a collision at the ferry road intersection on Sunday.
+Where: Ferry Road and Dock Street
+Loss date on the form: 2026-10-11. Received: 2026-10-12.
+Policy number on the form: JVM-PA-77131. 212 Sandpiper Row, Cedar Reach, WA
+Claim type picked: Car: two cars. Code from the partner bridge or form: AUTO03.
+Typed answers: who was driving: policyholder; who else was in the car: nobody else; anyone hurt: no; police attended: yes; cars involved: 2.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+- other driver: Teal Ransomere (drove the other car)
+- contractor: Marbeck Auto Body (body shop)
+
+How it was filed:
+- 2026-10-12 09:00  accepted. Filed on the customer form
+
+On file, 11 papers, in the order they arrived:
+
+2026-10-12  JVM-EV-240208  What happened (Message from the customer)  [filed under: Our driver's statement. Verified]
+  The pickup was heading for the ferry at about four on Sunday. The light had just gone green and a gray station wagon turned across it. The front corner of the pickup hit the wagon's side. I'm putting this down the way Jory told it to me. Jory is my sister's eldest and had the pickup for the weekend to move some furniture.
+
+2026-10-12  JVM-EV-240209  Details swapped at the roadside (Report or record, policyholder)  [filed under: Other driver's name and phone, Other car's plate, Other driver's insurer and policy number. Verified]
+  Teal Ransomere, phone 555-0128. Gray station wagon, plate SYN-OQ-7719, VIN SYNQ47719IOQ00001. Insurer: Thornmere Casualty, policy TC-61127.
+
+2026-10-12  JVM-EV-240210  Photos of both cars, 10 pictures (Photos, written up, policyholder)  [filed under: Photos, Photos of the other car. Verified]
+  Sent by the policyholder. Taken at the intersection, October 11.
+  1. Pickup, front left corner
+  2. Left headlight, broken
+  3. Left fender, creased
+  4. Pickup plate, SYN-IO-6640
+  5. Pickup bed, a sofa and two lamps
+  6. Gray station wagon, right side doors
+  7. Gray station wagon, plate SYN-OQ-7719
+  8. The intersection from the ferry side
+  9. The signal
+  10. Bits of headlight on the road
+
+2026-10-12  JVM-EV-240211  First call (Call note, service rep)
+  Customer reported it by form, then called to check that it had come through. Nobody hurt.
+
+2026-10-13  JVM-EV-240217  Collision report 26-1190 (Report or record, Cedar Reach Police Department)  [filed under: Police report. Verified]
+  Unit 1: pickup, eastbound on Ferry Road. Unit 2: wagon, turning left. Contact: Unit 1 front left corner to Unit 2 right side. Signals working. No injuries. No citations. Both drivers gave names and insurance.
+
+2026-10-14  JVM-EV-240221  Repair estimate, 14 lines (Estimate, Marbeck Auto Body)  [filed under: Repair estimate or invoice, Where the car can be inspected before repair. Verified]
+  Estimate MA-551, Marbeck Auto Body, dated 2026-10-14. Front left. Pickup is at our shop.
+  1. Left headlight: $420
+  2. Left fender: $360
+  3. Front bumper end: $180
+  4. Bumper bracket: $55
+  5. Paint fender: $390
+  6. Blend door: $180
+  7. Materials: $200
+  8. Labor, body, 9 hours: $666
+  9. Labor, paint, 6 hours: $444
+  10. Aim headlights: $40
+  11. Alignment: $95
+  12. Scan before and after: $120
+  13. Waste: $15
+  14. Trailer hitch, fine: $0
+  Total: $3,165
+
+2026-10-14  JVM-EV-240222  Message from the other driver (Message from the other driver, Teal Ransomere)
+  I had a green arrow. The pickup came through anyway. There was a sofa in the back and it was loud.
+
+2026-10-14  JVM-EV-240223  Two accounts (Staff note, adjuster)
+  The two sides disagree about the signal. Need to read the statements side by side.
+
+2026-10-15  JVM-EV-240225  Letter from the other insurer (Letter from another insurer, Thornmere Casualty)
+  We insure Teal Ransomere under TC-61127, in force on October 11, 2026. Our driver says the arrow was green.
+
+2026-10-15  JVM-EV-240226  Sofa (Message from the customer)
+  The sofa's fine. It wasn't tied down badly, whatever anyone says.
+
+2026-10-16  JVM-EV-240227  Filed (Staff note, service rep)
+  Driver's statement is on file. Police report is on file.

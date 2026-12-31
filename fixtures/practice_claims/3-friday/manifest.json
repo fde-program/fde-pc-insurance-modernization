@@ -1,0 +1,30 @@
+{
+ "files": {
+  "claims/RB-8001.txt": "7f87df6e5ac552fd171e702674caf27508ab48ddaf5854d0c2b0c732e508336c",
+  "claims/RB-8002.txt": "343e8631a1f8daaca0cc8dc41cff1a370dc7a31dbece7c01587f12c4c1ddc1ca",
+  "claims/RB-8003.txt": "be9646ab226c5156c30cefd2cff4386fa24d050b821c0bb52fde67852aece806",
+  "claims/RB-8004.txt": "ba9af942be1d8a955e40fe1548e5a49f34d4178981e13e5e9de4ba570c0906c5",
+  "claims/RB-8005.txt": "ce0b51581e57e99045d40b400f32aa8f56ad0c58bacc04cde9ce2414dddfc38b",
+  "claims/RB-8006.txt": "49a6c9c28cdad3a2ab2a6eb1484f37eea45b897f835ae7685158bf1d236154c8",
+  "data/claims.jsonl": "37a1395326301bb49df5fcfa34b1c3f9d2fdfeb8be832429af7ffaa3fe066f60",
+  "data/documents.jsonl": "f31ef2190c02a6b9546f8f4c668fa459ef60e28ea084aec165d7b13758eecb86",
+  "data/filing.jsonl": "a82c363824682a6ff5c90d807223889a39241da3ad957fac15eb9f17186b691a",
+  "data/other_claims.jsonl": "f8458b6ee74a4e4056502fb0f563d36016587f33b89275b640378596db0d2c88",
+  "data/other_claims_documents.jsonl": "5a6dc586dc8fb2df85bd27e913c600edf3db549f1466a3eea5eaa0e5deeb2f56",
+  "data/people.jsonl": "d69e820bee7de5f891b75f9c5870713c008f64ced68a6263519d31eb14729fc2",
+  "data/policies.jsonl": "943cab9f5dfa8aba7cba2fb5166d1e1605cd374971dc6a4833ad3ea23f932ec6",
+  "data/policy_documents/JVM-DOC-HO-76104-2026.md": "f6bccfdb91096314f0598815f3725fd8b58917fa4ee5f8e5976119d878565dad",
+  "data/policy_documents/JVM-DOC-HO-76118-2026.md": "4d5af8ae94aaaf71e4988788ed8bc2b9abb67ae651966799f3ac2c0d5897e667",
+  "data/policy_documents/JVM-DOC-HO-76125-2026.md": "3d0ebd82b18342de597d8112cf61a02e7fd5c8ac51893d540fff1f40d420d839",
+  "data/policy_documents/JVM-DOC-HO-76139-2025.md": "406735d0708df0e5b3589b237ce7544e45e9a61370312255022e2b89b9d3116a",
+  "data/policy_documents/JVM-DOC-HO-76139-2026.md": "0c9b7fe2e931ce4ffea625e0c3c4d8bd184c7b7f81c8d4ad896603386a35b14a",
+  "data/policy_documents/JVM-DOC-HO-76147-2026.md": "4daaa3d0b9c002dece9c7845efb89c3afee95854c4fcef7a2c7649821dc0287a",
+  "data/policy_documents/JVM-DOC-HO-76152-2026.md": "aa4749c5743a27998ac89862d43846c0d779c50b027896a384f676ff84578dd1",
+  "other-claims/JVM-CL-229119.txt": "579efeec1205140d0adb443bda4886599716fd6e80e69f74b28af7aac0af3c2a",
+  "other-claims/JVM-CL-239107.txt": "972bf30b1c508614b5660582a7f711c6f3a9c669e3e33d21bb7acc393214b7aa",
+  "other-claims/JVM-CL-249113.txt": "3440000a1361853faf76741f226b9a26903f124470d5c6adf705377aef111e4c",
+  "other-claims/JVM-CL-249121.txt": "fe2cb2b7f9fa17786f4eaef072d75f0885cba9073c02a2d61fefb7278ce11889",
+  "other-claims/JVM-CL-259104.txt": "7da96fd7bfa3622975b7c58d795671563eb1c3cb3e44ab6f45e3f29272463591",
+  "other-claims/RB-8021.txt": "396d9a6d01bac43b842926be23f0c384b4298b79bbfd11240ff22d2d321fd05e"
+ }
+}

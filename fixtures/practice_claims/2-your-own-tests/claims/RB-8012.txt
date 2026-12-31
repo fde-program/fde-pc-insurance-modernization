@@ -1,0 +1,66 @@
+RB-8012. For you to read. Your assistant reads the data files, not this page.
+
+Reported: A tree limb came down on the insured vehicle while it was parked in the street.
+Where: Birchlight Close, street parking
+Loss date on the form: 2026-10-09. Received: 2026-10-10.
+Policy number on the form: JVM-PA-77152. 44 Birchlight Close, Marrow Glen, PA
+Claim type picked: Car: two cars. Code from the partner bridge or form: AUTO03.
+Typed answers: who was driving: nobody, it was parked; who else was in the car: nobody else; anyone hurt: no; police attended: no; cars involved: 1.
+
+People the system shows on this claim:
+- policyholder (the customer)
+- partner: Harbor Road Agency (filed the report)
+- contractor: Oxwillow Collision Center (body shop)
+
+How it was filed:
+- 2026-10-10 09:00  accepted. Filed through the partner bridge
+
+On file, 8 papers, in the order they arrived:
+
+2026-10-10  JVM-EV-240197  What happened (Message from the customer)  [filed under: Our driver's statement. Verified]
+  The car was parked outside overnight. In the morning there was a limb from the street tree lying across the roof and the windshield. It was windy all night. Nobody was in it.
+
+2026-10-10  JVM-EV-240198  Photos, 9 pictures (Photos, written up, policyholder)  [filed under: Photos. Verified]
+  Sent by the policyholder. October 10, 7:40 AM.
+  1. Limb across the roof of the car
+  2. Windshield, cracked right across
+  3. Roof, dent in the middle
+  4. Roof rail, bent
+  5. Plate, SYN-OO-2915
+  6. The tree, with the broken place
+  7. The limb on the ground, about ten feet
+  8. Street, other cars not touched
+  9. Inside, glass dust on the seats
+
+2026-10-10  JVM-EV-240199  Agent's message (Message, Harbor Road Agency)
+  Filed this one through the bridge for the customer. I used the vehicle code, since it's a car.
+
+2026-10-10  JVM-EV-240200  Call back (Call note, service rep)
+  Customer asked if the town pays because it was a town tree. Told them that we'd look at our own policy first.
+
+2026-10-10  JVM-EV-240201  Invoice GT-31 (Invoice, Glenside Tree Crew)
+  Invoice GT-31, Glenside Tree Crew, dated 2026-10-10. Town asked us to clear the limb. No charge to the car's owner.
+  1. Clear limb from the street: $0
+  Total: $0
+
+2026-10-12  JVM-EV-240212  Repair estimate, 12 lines (Estimate, Oxwillow Collision Center)  [filed under: Repair estimate or invoice, Where the car can be inspected before repair. Verified]
+  Estimate OX-7760, Oxwillow Collision Center, dated 2026-10-12. Roof and windshield. Car is with us.
+  1. Windshield: $520
+  2. Fit windshield: $160
+  3. Camera behind windshield, recalibrate: $220
+  4. Roof skin, repair: $780
+  5. Roof rail, left: $190
+  6. Paint roof: $560
+  7. Materials: $210
+  8. Labor, body, 10 hours: $740
+  9. Labor, paint, 6 hours: $444
+  10. Clean glass from inside: $90
+  11. Scan before and after: $120
+  12. Waste: $20
+  Total: $4,054
+
+2026-10-13  JVM-EV-240218  Boxes still empty (Staff note, service rep)
+  The list for a two-car claim still wants another driver, a plate, an insurer and a state report. Leaving it open.
+
+2026-10-14  JVM-EV-240224  Other driver? (Message from the customer)
+  Someone called me for the other driver's details. There wasn't another driver. It was a tree.

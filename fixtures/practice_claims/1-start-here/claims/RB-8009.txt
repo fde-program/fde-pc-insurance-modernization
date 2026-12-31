@@ -1,0 +1,64 @@
+RB-8009. For you to read. Your assistant reads the data files, not this page.
+
+Reported: Someone backed into my parked car outside the library and left a note.
+Where: Library parking lot, Alder Street
+Loss date on the form: 2026-09-10. Received: 2026-09-10.
+Policy number on the form: JVM-PA-77123. 5 Lark Quarry Close, Fernwick, OR
+Claim type picked: Car: two cars. Code from the partner bridge or form: AUTO03.
+Typed answers: who was driving: nobody, it was parked; who else was in the car: nobody else; anyone hurt: no; police attended: no; cars involved: 2; other car left: yes.
+
+People the system shows on this claim:
+- policyholder (the customer, who filed the report)
+- other driver: Esk Harrowgate (left a note under the wiper)
+- contractor: Torrenfield Collision (body shop)
+
+How it was filed:
+- 2026-09-10 16:05  accepted. Filed on the customer form
+
+On file, 9 papers, in the order they arrived:
+
+2026-09-10  JVM-EV-240063  What happened (Message from the customer)  [filed under: Our driver's statement. Verified]
+  I parked at two and came back at three. The front was pushed in and there was a note under the wiper. I wasn't in the car and nobody else was.
+
+2026-09-10  JVM-EV-240064  The note (Report or record, policyholder)  [filed under: Other driver's name and phone. Verified]
+  Sorry, I backed into you. My fault. Esk Harrowgate, 555-0166.
+
+2026-09-10  JVM-EV-240065  Photos, 7 pictures (Photos, written up, policyholder)  [filed under: Photos. Verified]
+  Sent by the policyholder. September 10.
+  1. Front of my car, bumper cracked on the right
+  2. Right headlight, fine
+  3. Hood edge, bent up a little
+  4. My plate, SYN-QQ-1186
+  5. The note under the wiper
+  6. The space next to mine, empty
+  7. The parking lot sign
+
+2026-09-10  JVM-EV-240066  First call (Call note, service rep)
+  Customer kept the note. Car drives.
+
+2026-09-11  JVM-EV-240068  State crash report, copy (Report or record, policyholder)  [filed under: Police report. Verified]
+  Copy of the report sent to the Oregon DMV on September 11. Damage over $2,500: yes. Injuries: none.
+
+2026-09-12  JVM-EV-240071  Repair estimate, 11 lines (Estimate, Torrenfield Collision)  [filed under: Repair estimate or invoice, Where the car can be inspected before repair. Verified]
+  Estimate TC-1988, Torrenfield Collision, dated 2026-09-12. Front right. Car is at our yard.
+  1. Front bumper cover: $480
+  2. Bumper bracket, right: $65
+  3. Hood, repair edge: $290
+  4. Charge port cover, sound: $0
+  5. Paint bumper: $340
+  6. Paint hood and blend: $520
+  7. Materials: $190
+  8. Labor, body, 7 hours: $518
+  9. Labor, paint, 6 hours: $444
+  10. Scan before and after: $120
+  11. Waste: $15
+  Total: $2,982
+
+2026-09-13  JVM-EV-240073  Library camera (Message from the customer)
+  I asked at the desk. The library's camera only covers the front door.
+
+2026-09-14  JVM-EV-240076  Body shop (Staff note, service rep)
+  Torrenfield can start when told.
+
+2026-09-15  JVM-EV-240080  Color (Message from the customer)
+  It's the pearl white, not the plain white. The code is on the door.
