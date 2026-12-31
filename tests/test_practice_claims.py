@@ -139,3 +139,29 @@ def test_a_loaded_claim_opens_in_the_desk_with_its_papers(settings):
             partner = claim["channel"].endswith("-BRIDGE")
             assert row["created_by"] == ("fnol.bridge" if partner else "maya.chen")
             assert repositories.get_claim(row["claim_number"]) is not None
+
+
+def test_a_search_index_of_your_own_doesnt_stop_it(settings):
+    with transaction(settings.database_path) as connection:
+        connection.execute("CREATE VIRTUAL TABLE my_search USING fts5(body)")
+        connection.execute("INSERT INTO my_search(body) VALUES ('water damage')")
+        connection.execute("CREATE TABLE my_cache (key TEXT PRIMARY KEY, body TEXT) WITHOUT ROWID")
+        connection.execute("INSERT INTO my_cache VALUES ('roof', 'my saved answer')")
+    before = rows(settings)
+    assert before["my_cache"]
+    load(settings)
+    with connect(settings.database_path) as connection:
+        assert fingerprint(connection, before) == before
+        assert connection.execute("SELECT COUNT(*) AS n FROM my_search").fetchone()["n"] == 1
+    with transaction(settings.database_path) as connection:
+        connection.execute("UPDATE my_cache SET body = 'changed'")
+        assert fingerprint(connection, before) != before
+
+
+def test_a_column_you_added_doesnt_stop_the_next_folder(settings):
+    first, second = list(folders())[:2]
+    load(settings, first)
+    with transaction(settings.database_path) as connection:
+        connection.execute("ALTER TABLE pc_claims ADD COLUMN my_note TEXT")
+    assert load(settings, second)["claims"]
+    assert not any(load(settings, first).values())

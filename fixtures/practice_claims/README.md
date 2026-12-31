@@ -44,7 +44,7 @@ The app gives out claim numbers itself, so they differ from fork to fork. Match 
 
 - `filed_under` says which line of the checklist a paper was filed under. A person chose it.
 - `typed` holds the answers given on the form on the day the claim came in.
-- `picked_type` is what the customer or rep picked. `loss_cause_code` is what a partner's system sent, and is empty when nobody sent one.
+- `picked_type` is what the customer or rep picked. `loss_cause_code` is the cause code on the report, and can be empty. Claims from a customer's form have one too, so look at `channel` to see who sent the report.
 - `status` is `RECEIVED` until an evidence reviewer has checked a paper, then `VERIFIED`. Notes and messages have none in the files, and the app shows them as `RECEIVED`.
 - Photos are written up in words, one line for each picture.
 - `filing` shows each time the report was sent and whether we took it. When we refuse one, we don't keep what was in it.

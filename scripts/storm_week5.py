@@ -246,7 +246,7 @@ def apply(settings: Settings, rows: dict[str, list[dict]]) -> dict[str, int]:
         added["papers"] = add_papers(
             connection, [(p, ids[p["submission_id"]], False) for p in rows["papers"]]
         )
-        list_papers(connection, rows["papers"])
+        added["papers listed"] = list_papers(connection, rows["papers"])
         if fingerprint(connection, before) != before:
             raise Stop("A row you already had would have changed, so the papers weren't added.")
         if any(added.values()):

@@ -15,12 +15,14 @@ Part of what you need is in the records, and part of it is in what somebody wrot
 
 ## Load them
 
+Load [Week 4's extra storm files](../storm_addon/README.md) first. They add the list that says who may open each paper, and these papers go on it too.
+
 ```bash
 uv run python -m scripts.storm_week5 load
 uv run python -m scripts.storm_week5 graph
 ```
 
-`load` puts the claims and their papers in your app's database. It copies your database first, and it only adds. `graph` adds the matching records to Neo4j, so start Neo4j before you run it. Then run your own loader on `fixtures/storm_week5/records/` as well, for the five tables you model yourself.
+`load` puts the claims and their papers in your app's database. It copies your database first, and it only adds. `graph` adds the matching records to Neo4j, so start Neo4j before you run it. Load the main records first with `uv run python -m scripts.graph_load load`: these six claims link to its places, parts and causes, and without them those links are left out. Then run your own loader on `fixtures/storm_week5/records/` as well, for the five tables you model yourself.
 
 ## Where everything is
 

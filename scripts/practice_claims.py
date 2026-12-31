@@ -83,15 +83,24 @@ def tables(connection: sqlite3.Connection) -> list[str]:
 
 
 def fingerprint(connection: sqlite3.Connection, only: dict | None = None) -> dict:
-    """One hash per row of every table. With `only`, just the rows that were there before."""
+    """One hash per row of every table. With `only`, just the rows that were there before.
+
+    A search index you built is left out: SQLite keeps it in virtual tables, which may have no row
+    ids. A table made WITHOUT ROWID has none either, so there the hash stands in for the id."""
     result = {}
+    kinds = connection.execute("SELECT name, wr FROM pragma_table_list WHERE type = 'table'")
+    no_ids = {row["name"]: row["wr"] for row in kinds}
     for table in tables(connection) if only is None else only:
-        rows = connection.execute(f'SELECT rowid AS _row, * FROM "{table}"')  # noqa: S608
-        result[table] = {
-            row["_row"]: hashlib.sha256(repr(tuple(row)).encode()).hexdigest()
-            for row in rows
-            if only is None or row["_row"] in only[table]
-        }
+        if table not in no_ids:
+            continue
+        row_id = "NULL" if no_ids[table] else "rowid"
+        found = {}
+        for row in connection.execute(f'SELECT {row_id} AS _row, * FROM "{table}"'):  # noqa: S608
+            digest = hashlib.sha256(repr(tuple(row)).encode()).hexdigest()
+            key = digest if no_ids[table] else row["_row"]
+            if only is None or key in only[table]:
+                found[key] = digest
+        result[table] = found
     return result
 
 
@@ -123,8 +132,8 @@ def new_tables(connection: sqlite3.Connection) -> None:
         body = ", ".join(f"{name} TEXT NOT NULL" for name in columns.split())
         connection.execute(f"CREATE TABLE IF NOT EXISTS {table} ({body}, PRIMARY KEY ({key}))")
         found = {row["name"] for row in connection.execute(f"PRAGMA table_info({table})")}
-        if found != set(columns.split()):
-            raise Stop(f"A table called {table} is already here with other columns.")
+        if not set(columns.split()) <= found:
+            raise Stop(f"A table called {table} is already here without the columns this needs.")
 
 
 def add_claim(connection: sqlite3.Connection, settings: Settings, claim: dict) -> str:

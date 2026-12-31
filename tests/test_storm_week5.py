@@ -174,3 +174,12 @@ def test_nothing_in_the_new_records_names_a_person_or_a_contractor():
     assert not columns & {"contractor", "customer", "insured", "phone", "flag"}
     names = {home["holder_name"] for home in read_set()["homes"]}
     assert not any(name in json.dumps(records) for name in names)
+
+
+def test_papers_added_to_the_week_4_list_are_counted(settings):
+    from scripts import storm_addon
+
+    load(settings)
+    storm_addon.load(settings)
+    assert load(settings)["papers listed"] == len(read_set()["papers"])
+    assert not any(load(settings).values())

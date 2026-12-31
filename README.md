@@ -95,7 +95,15 @@ Nothing here loads by itself. Each folder has a README with the commands to load
 | 4 | [The storm claims](fixtures/claims_set/README.md), [more storm files to test with](fixtures/storm_addon/README.md), [the storm tools](tools/storm/README.md), and the papers in `fixtures/company_guidelines/week-4/` |
 | 5 | [The records room](fixtures/claims_set/records/README.md), [Neo4j](graph/README.md), [six more storm files](fixtures/storm_week5/README.md), a starter for your look-ups in `app/claim_lookups.py`, and the papers in `fixtures/company_guidelines/week-5/` |
 
-Load Week 4's storm claims before its other files and before Week 5's. Some of these READMEs mention a pack that you download. You already have those files. The storm README also says 1,000 requests a day, and the limit is now 3,000.
+Load them in the order of the table: Week 4's storm claims, then its extra storm files, then Week 5's. Some of these READMEs mention a pack that you download. You already have those files. The storm README also says 1,000 requests a day, and the limit is now 3,000.
+
+Mask the photos in the extra storm files into a folder of their own, because each run of the tool writes a new list of the photos your agents may see:
+
+```bash
+uv run --script tools/storm/mask_photos.py --photos fixtures/storm_addon/data/photos --out .local/storm/masked-addon --facts .local/storm/photo_facts-addon.json
+```
+
+It refuses one photo, `STORM-123-P91`, because nobody has checked it yet. In your code, read these with `agent_photo(photo_id, masked_dir=...)` and `adjuster_photo(photo_id, originals_dir=...)`, since both look in the first set's folders unless you say otherwise. To see how a partner answers, try `uv run python -m scripts.storm_addon reply RB-7905 partner`.
 
 ## Inspect state
 
